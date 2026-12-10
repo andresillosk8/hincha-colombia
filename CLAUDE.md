@@ -294,6 +294,10 @@ base instaladas (Git, Node.js, etc.).
 - **Aún no definida** (colores, logo y tipografía).
 - Se definirá en la **fase de exploración en Artifacts**: prototipos visuales de la portada y de una ficha
   de equipo con distintos estilos, para que el dueño elija antes de construir.
+- **Lienzo de exploración (en curso desde el 10 dic 2026)**: https://claude.ai/artifact/DyCCfJTXVxF9VL7nNgCdyM
+  — tres direcciones para la ficha de equipo: **A · Noche de estadio** (oscuro, titulares condensados),
+  **B · Almanaque** (claro, serif editorial) y **C · Tricolor moderno** (tarjetas limpias, franja tricolor).
+  Pendiente: que el dueño elija una (o una mezcla) y luego diseñar la portada en ese estilo.
 - Debe funcionar bien con los colores de los 20 clubes sin parecer de ninguno (identidad neutral, con
   acentos del color de cada club dentro de su ficha). Esta es una propuesta para validar en la exploración.
 
