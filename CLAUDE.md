@@ -227,8 +227,9 @@ Misma estructura general, adaptada: historia, escudo/insignia de la federación,
 - Las claves (Anthropic, Firebase) se guardan como **"Secrets" de GitHub**, que son privados aunque el repo
   sea público.
 
-### 6.4 Lista blanca de fuentes para noticias (propuesta para revisar)
-El dueño debe revisar y aprobar esta lista. La lista final se guardará como configuración del agente.
+### 6.4 Lista blanca de fuentes para noticias (aprobada el 10 dic 2026)
+El dueño aprobó esta lista tal como está: **únicamente noticias reales, nada de chismes**. Se guardará como
+configuración del agente. Agregar o quitar una fuente requiere la aprobación del dueño.
 
 - **Oficiales**: dimayor.com.co · fcf.com.co · conmebol.com · webs y redes oficiales de los 20 clubes
   (se recopilan durante la construcción y el dueño las verifica).
@@ -410,14 +411,16 @@ que el diseño pueda acomodar espacios publicitarios más adelante sin rehacerlo
 - Prioridad de equipos: Atlético Nacional, Millonarios, América de Cali.
 - El agente correrá en **GitHub Actions**, pero primero se construye y prueba **en local sin gastar dinero**.
 - Estilo visual: revista, modo oscuro por defecto con botón a claro, Montserrat, franja tricolor.
+- Lista blanca de fuentes **aprobada** (6.4): solo medios oficiales y serios, nada de chismes.
 
 ## 13. Preguntas abiertas
 
-1. Revisar y aprobar la **lista blanca de fuentes**. (6.4)
-2. Confirmar la lista final de los 20 equipos de 2027 cuando Dimayor publique el segundo ascendido. (3.1)
+Ninguna bloquea la construcción.
+
+1. Confirmar la lista final de los 20 equipos de 2027 cuando Dimayor publique el segundo ascendido. (3.1)
    No bloquea la construcción: se deja un cupo por definir.
-3. Definir la fuente de las fotografías para el sitio real. El prototipo usa Wikimedia Commons (gratis,
+2. Definir la fuente de las fotografías para el sitio real. El prototipo usa Wikimedia Commons (gratis,
    con crédito al autor), pero hay pocas fotos recientes y casi ninguna de ídolos ni de noticias del día.
    El dueño puede buscar escudos y fotos en la prensa oficial de los clubes. Cinco escudos solo están en
    Wikipedia como "uso legítimo" (ver `CREDITOS-IMAGENES.md`). (9 y 11)
-4. Modelo de IA y tope de gasto: se deciden después de la fase local, con el consumo medido. (6.1, 6.5)
+3. Modelo de IA y tope de gasto: se deciden después de la fase local, con el consumo medido. (6.1, 6.5)
