@@ -306,7 +306,9 @@ base instaladas (Git, Node.js, etc.).
   - Tipografía: **Montserrat** (Poppins como alternativa; pendiente de elegir), una sola familia en varios
     grosores. Sin mayúsculas sostenidas en títulos.
   - Franja amarilla, azul y roja arriba de cada página y al cierre del bloque de la Selección.
-  - **Modo oscuro y modo claro** diseñados con los mismos colores base; el dueño está evaluando el oscuro.
+  - **Dos modos con botón (decidido):** el sitio abre en **modo oscuro** y un botón en el encabezado
+    ("Modo claro" / "Modo oscuro") permite cambiar. Al construir: recordar la elección del visitante en su
+    navegador y aplicarla antes de pintar la página, para que no parpadee.
   - En la ficha, la franja principal (encabezado) y la de "Historia" usan el color del club.
   - **Depende de fotografías** de jugadores, estadios y escudos: hay que definir de dónde salen con licencia
     (ver sección 11) antes de construir.
@@ -391,7 +393,7 @@ que el diseño pueda acomodar espacios publicitarios más adelante sin rehacerlo
    (propuesta: $100 USD/mes). (6.1)
 3. Revisar y aprobar la **lista blanca de fuentes**. (6.4)
 4. Confirmar la lista final de los 20 equipos de 2027 cuando Dimayor publique el segundo ascendido. (3.1)
-5. Elegir modo oscuro o claro por defecto (o ambos con selector) y tipografía Montserrat o Poppins. (9)
+5. Elegir tipografía: Montserrat o Poppins. (9)
 6. Definir la fuente de las fotografías con licencia (Wikimedia Commons, agencia de pago o prensa oficial
    de los clubes). (9 y 11)
 
