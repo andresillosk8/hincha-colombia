@@ -318,6 +318,10 @@ base instaladas (Git, Node.js, etc.).
   Debajo, "¿Cómo se define el campeón?" explicado en simple (confirmar formato con Dimayor).
 - **Calendario y resultados**: botones para cambiar de fecha, partidos agrupados por día (hora o marcador,
   escudos, estadio) y una sección aparte con los partidos internacionales de equipos colombianos.
+- **Acerca de**: qué es el sitio, que es independiente, cómo se actualizan los datos (las 3 revisiones del
+  día), reglas (sin rumores, siempre con fuente, palabras propias, imparcial), fuentes consultadas, y enlaces
+  a contacto para reportar errores, créditos de imágenes y términos y privacidad. Falta definir el correo de
+  contacto.
 - **Imágenes del prototipo**: escudos de los 19 clubes conocidos y de la FCF, y fotos libres de estadios y
   partidos, tomados de Wikipedia / Wikimedia Commons. Autores y licencias en `CREDITOS-IMAGENES.md`.
 - **Colores por club (decidido)**: **todas las fichas tienen la misma estructura**, y cada una toma los
