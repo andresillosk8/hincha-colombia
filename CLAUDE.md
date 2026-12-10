@@ -145,7 +145,8 @@ Misma estructura general, adaptada: historia, escudo/insignia de la federación,
     hora. La de la noche captura los partidos nocturnos.
 - Escribe los resultados en la base de datos que alimenta la web (probablemente **Firestore**).
 - Después de cada corrida se reconstruye y publica el sitio (opción A, sección 8).
-- **Dónde corre**: GitHub Actions recomendado, falta la confirmación del dueño (ver 6.3).
+- **Dónde corre**: **GitHub Actions (confirmado)**, pero solo cuando el agente esté listo. Primero se
+  construye y se prueba en local, sin gasto (ver 6.5).
 
 ### Requisitos de diseño
 1. **Solo noticias reales y confirmadas, sin rumores**: buscar únicamente en la lista blanca de fuentes
@@ -208,7 +209,7 @@ Misma estructura general, adaptada: historia, escudo/insignia de la federación,
   Si el sitio se reconstruye 3 veces al día (opción A de la sección 8), las lecturas a Firestore son mínimas.
 - **Si el agente corre en la nube**: ver opciones en 6.3.
 
-### 6.3 ¿Dónde corre el agente? (recomendado: GitHub Actions; pendiente de confirmar)
+### 6.3 ¿Dónde corre el agente? (decidido: GitHub Actions, después de la fase local)
 | Opción | Ventajas | Desventajas | Costo |
 |---|---|---|---|
 | **Local** (Task Scheduler en el PC) | Control total, nada extra que configurar en la nube | El PC debe estar prendido a las 3 horas; si se apaga, no hay actualización | $0 extra |
@@ -238,6 +239,17 @@ El dueño debe revisar y aprobar esta lista. La lista final se guardará como co
   (Valle) · elheraldo.co (Caribe) · vanguardia.com (Santander) · laopinion.com (Norte de Santander).
 - **Excluidos**: portales de chismes o de títulos exagerados para atraer clics, agregadores sin redacción
   propia y cuentas no oficiales de redes sociales.
+
+### 6.5 Fase local sin gasto (decidido 10 dic 2026)
+- **Todavía no se gasta dinero.** No se elige modelo de pago ni tope mensual por ahora.
+- El agente se construye y se **prueba en el PC del dueño** hasta que sus resultados sean confiables.
+- Ojo: el agente no se "entrena" como un modelo; se **ajustan sus instrucciones, la lista de fuentes y las
+  validaciones** comparando su salida con los datos reales.
+- Cualquier llamada a una API de IA cuesta algo, aunque sea poco. Para no gastar durante el desarrollo:
+  - Guardar páginas reales de ejemplo (tablas, resultados, noticias) y probar el agente contra esas copias
+    locales, sin búsquedas en internet.
+  - Hacer pocas pruebas reales y con el modelo más barato cuando haga falta.
+  - El costo de las pruebas se mide en los logs antes de decidir el modelo y el tope (6.1).
 
 ---
 
@@ -320,8 +332,8 @@ base instaladas (Git, Node.js, etc.).
   escudos, estadio) y una sección aparte con los partidos internacionales de equipos colombianos.
 - **Acerca de**: qué es el sitio, que es independiente, cómo se actualizan los datos (las 3 revisiones del
   día), reglas (sin rumores, siempre con fuente, palabras propias, imparcial), fuentes consultadas, y enlaces
-  a contacto para reportar errores, créditos de imágenes y términos y privacidad. Falta definir el correo de
-  contacto.
+  a contacto para reportar errores, créditos de imágenes y términos y privacidad. Correo de contacto: el
+  personal del dueño por ahora (decidido 10 dic 2026); a futuro, uno exclusivo del sitio para evitar spam.
 - **Imágenes del prototipo**: escudos de los 19 clubes conocidos y de la FCF, y fotos libres de estadios y
   partidos, tomados de Wikipedia / Wikimedia Commons. Autores y licencias en `CREDITOS-IMAGENES.md`.
 - **Colores por club (decidido)**: **todas las fichas tienen la misma estructura**, y cada una toma los
@@ -396,17 +408,16 @@ que el diseño pueda acomodar espacios publicitarios más adelante sin rehacerlo
 - **Antes de construir**: fase de exploración de estilo visual en Artifacts.
 - Monetización con publicidad más adelante, cuando haya tráfico; no en v1.
 - Prioridad de equipos: Atlético Nacional, Millonarios, América de Cali.
+- El agente correrá en **GitHub Actions**, pero primero se construye y prueba **en local sin gastar dinero**.
+- Estilo visual: revista, modo oscuro por defecto con botón a claro, Montserrat, franja tricolor.
 
 ## 13. Preguntas abiertas
 
-1. Confirmar **GitHub Actions** como lugar de ejecución del agente (gratis con el repo público). (6.3)
-2. Confirmar **Claude Sonnet 5.5** para empezar (comparando con Haiku 5.5) y el **tope de gasto**
-   (propuesta: $100 USD/mes). (6.1)
-3. Revisar y aprobar la **lista blanca de fuentes**. (6.4)
-4. Confirmar la lista final de los 20 equipos de 2027 cuando Dimayor publique el segundo ascendido. (3.1)
-5. Definir la fuente de las fotografías para el sitio real. El prototipo usa Wikimedia Commons (gratis,
+1. Revisar y aprobar la **lista blanca de fuentes**. (6.4)
+2. Confirmar la lista final de los 20 equipos de 2027 cuando Dimayor publique el segundo ascendido. (3.1)
+   No bloquea la construcción: se deja un cupo por definir.
+3. Definir la fuente de las fotografías para el sitio real. El prototipo usa Wikimedia Commons (gratis,
    con crédito al autor), pero hay pocas fotos recientes y casi ninguna de ídolos ni de noticias del día.
-   Para noticias diarias hará falta una agencia de pago o la prensa oficial de los clubes. Cinco escudos solo
-   están en Wikipedia como "uso legítimo" (ver `CREDITOS-IMAGENES.md`). (9 y 11)
-
-> Estos puntos no bloquean la fase 2 (exploración visual en Artifacts); se pueden cerrar en paralelo.
+   El dueño puede buscar escudos y fotos en la prensa oficial de los clubes. Cinco escudos solo están en
+   Wikipedia como "uso legítimo" (ver `CREDITOS-IMAGENES.md`). (9 y 11)
+4. Modelo de IA y tope de gasto: se deciden después de la fase local, con el consumo medido. (6.1, 6.5)
