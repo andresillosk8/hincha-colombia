@@ -303,8 +303,7 @@ base instaladas (Git, Node.js, etc.).
   (sin copiar marca ni diseño):
   - **Fotos grandes** con cortes en diagonal, **franjas de color** que separan las secciones, tarjetas con
     sombra suave, títulos gruesos y cortos, **poca información por sección** para no saturar.
-  - Tipografía: **Montserrat** (Poppins como alternativa; pendiente de elegir), una sola familia en varios
-    grosores. Sin mayúsculas sostenidas en títulos.
+  - Tipografía: **Montserrat** (decidido), una sola familia en varios grosores (400 a 800). Sin mayúsculas sostenidas en títulos.
   - Franja amarilla, azul y roja arriba de cada página y al cierre del bloque de la Selección.
   - **Dos modos con botón (decidido):** el sitio abre en **modo oscuro** y un botón en el encabezado
     ("Modo claro" / "Modo oscuro") permite cambiar. Al construir: recordar la elección del visitante en su
@@ -393,8 +392,7 @@ que el diseño pueda acomodar espacios publicitarios más adelante sin rehacerlo
    (propuesta: $100 USD/mes). (6.1)
 3. Revisar y aprobar la **lista blanca de fuentes**. (6.4)
 4. Confirmar la lista final de los 20 equipos de 2027 cuando Dimayor publique el segundo ascendido. (3.1)
-5. Elegir tipografía: Montserrat o Poppins. (9)
-6. Definir la fuente de las fotografías con licencia (Wikimedia Commons, agencia de pago o prensa oficial
+5. Definir la fuente de las fotografías con licencia (Wikimedia Commons, agencia de pago o prensa oficial
    de los clubes). (9 y 11)
 
 > Estos puntos no bloquean la fase 2 (exploración visual en Artifacts); se pueden cerrar en paralelo.
