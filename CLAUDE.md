@@ -16,7 +16,7 @@
 |---|---|
 | Nombre | **Hincha Colombia** |
 | Dominio planeado | `hinchacolombia.co` — aún no comprado (ver 1.1) |
-| Repositorio | https://github.com/andresillosk8/hincha-colombia (rama `main`) |
+| Repositorio | https://github.com/andresillosk8/hincha-colombia (rama `main`, **público**: nunca subir claves ni credenciales) |
 | Dueño | Persona natural (el creador del proyecto), no una empresa |
 | Tipo | Sitio web de contenido (fichas de equipos + datos en vivo) |
 | Idioma | Español (Colombia) |
@@ -82,7 +82,7 @@ Internacional de Bogotá · Cúcuta Deportivo · Alianza FC · Deportes Quindío
 - Fútbol femenino (Liga Femenina y Selección femenina).
 - Interacción con usuarios: elegir "mi equipo", notificaciones, comentarios. **Al dueño le gusta la idea**
   → queda en el backlog para una fase posterior.
-- Monetización / publicidad (ver sección 9).
+- Monetización / publicidad (ver sección 10).
 
 ---
 
@@ -110,13 +110,16 @@ Se investiga y escribe **una vez**, se actualiza poco. **No lo genera el agente 
 Por ejemplo, cada ídolo tiene un párrafo breve: quién es, en qué época jugó, por qué es importante para el
 club y sus logros principales. Nada enciclopédico.
 
+**Quién lo produce**: Claude investiga y redacta cada texto **citando sus fuentes**. El dueño revisa y
+verifica que los datos sean reales antes de publicar. Nada editorial se publica sin esa revisión.
+
 ### 5.2 Contenido DINÁMICO (vía agente de IA, 3 veces al día)
 - Torneos que está jugando actualmente
 - Posición actual en la tabla
 - **Últimos 5 partidos** (resultados)
-- Próximos partidos
-- Noticias reales y **confirmadas** del equipo
-- Rumores y movimientos de fichajes (ver pregunta abierta sobre rumores)
+- **Próximos 3 partidos**
+- Noticias reales y **confirmadas** del equipo, incluidos los fichajes y las salidas **ya confirmados**
+- **No se publican rumores.** Un fichaje solo aparece cuando un club o un medio confiable lo confirma.
 
 ### 5.3 Torneos cubiertos
 - **Siempre**: torneos colombianos de liga y copa (Liga BetPlay y Copa BetPlay; también Superliga cuando se juegue).
@@ -127,7 +130,7 @@ club y sus logros principales. Nada enciclopédico.
 ### 5.4 Ficha de la Selección Colombia
 Misma estructura general, adaptada: historia, escudo/insignia de la federación, ídolos, títulos
 (Copa América, participaciones en Mundiales), torneos actuales (Eliminatorias, Copa América, Mundial),
-últimos 5 partidos, próximos partidos, noticias, convocatorias (en lugar de "fichajes").
+últimos 5 partidos, próximos 3 partidos, noticias, convocatorias (en lugar de "fichajes").
 
 ---
 
@@ -136,17 +139,18 @@ Misma estructura general, adaptada: historia, escudo/insignia de la federación,
 ### Concepto
 - Un **agente de IA** investiga con búsqueda web los datos actuales: tablas, resultados, calendario,
   noticias y fichajes.
-- **Frecuencia: 3 veces al día.** Propuesta de horarios (hora Colombia, a confirmar):
+- **Frecuencia: 3 veces al día.** Horarios **confirmados** (hora Colombia):
   - **Mañana (~7:00): corrida completa**: noticias y fichajes de los 21 equipos, tablas y calendario.
   - **Tarde (~15:00) y noche (~23:30): corridas ligeras**: resultados del día, tablas y noticias de última
     hora. La de la noche captura los partidos nocturnos.
 - Escribe los resultados en la base de datos que alimenta la web (probablemente **Firestore**).
-- **Dónde corre** (en la nube o en el computador local): **decisión pendiente**, ver 6.3.
+- Después de cada corrida se reconstruye y publica el sitio (opción A, sección 8).
+- **Dónde corre**: GitHub Actions recomendado, falta la confirmación del dueño (ver 6.3).
 
 ### Requisitos de diseño
-1. **Solo noticias reales y confirmadas**: buscar únicamente en fuentes confiables (lista blanca de
-   dominios: medios deportivos reconocidos y cuentas o webs oficiales de los clubes, Dimayor y la FCF).
-   Cada noticia guarda su fuente y enlace. Si no hay una fuente confiable, no se publica.
+1. **Solo noticias reales y confirmadas, sin rumores**: buscar únicamente en la lista blanca de fuentes
+   (sección 6.4). Cada noticia guarda su fuente y enlace. Si no hay una fuente confiable que la confirme,
+   no se publica. Si una noticia es especulativa ("estaría cerca de", "suena para"), se descarta.
 2. **Eficiente en tokens**: agrupar llamadas (una consulta para la tabla completa en vez de una por equipo,
    resultados de toda la fecha en bloque, noticias de varios equipos por llamada). La corrida completa es
    una sola vez al día.
@@ -187,9 +191,15 @@ Misma estructura general, adaptada: historia, escudo/insignia de la federación,
   búsquedas. Por eso agrupar llamadas y limitar las fuentes ahorra más que cualquier otra cosa.
 - **Ahorros posibles**: caché de prompts (las instrucciones fijas se cobran mucho más barato al repetirse)
   y combinar modelos (uno barato para extraer datos y uno más capaz solo para redactar los resúmenes).
-- **Recomendación inicial**: empezar con **Claude Haiku 5.5** o **Sonnet 5.5**, medir la calidad de los
-  datos durante 1–2 semanas y subir de modelo solo si hay errores. Poner un **tope mensual de gasto** en la
-  consola del proveedor.
+- **Recomendación (el dueño delegó la elección)**: usar **Claude (Anthropic)**. Su búsqueda web permite
+  **restringir los resultados a una lista de dominios permitidos**, que es justo lo que pide el requisito
+  de "solo noticias confirmadas de fuentes confiables".
+  - Arrancar con **Claude Sonnet 5.5** (≈ $90/mes estimado) por precisión.
+  - Durante la construcción, comparar con **Claude Haiku 5.5** (≈ $20/mes) usando datos reales. Si Haiku no
+    comete errores en tablas, resultados y noticias, quedarse con Haiku, o usar Haiku para las corridas
+    ligeras y Sonnet para la completa (≈ $65/mes estimado).
+  - Configurar un **tope mensual de gasto** en la consola de Anthropic (propuesta: $100 USD; pendiente de
+    confirmar).
 - Estas cifras son estimaciones antes de construir. Se recalcularán con el consumo real que registren
   los logs.
 
@@ -198,12 +208,36 @@ Misma estructura general, adaptada: historia, escudo/insignia de la federación,
   Si el sitio se reconstruye 3 veces al día (opción A de la sección 8), las lecturas a Firestore son mínimas.
 - **Si el agente corre en la nube**: ver opciones en 6.3.
 
-### 6.3 ¿Dónde corre el agente? (decisión pendiente)
+### 6.3 ¿Dónde corre el agente? (recomendado: GitHub Actions; pendiente de confirmar)
 | Opción | Ventajas | Desventajas | Costo |
 |---|---|---|---|
 | **Local** (Task Scheduler en el PC) | Control total, nada extra que configurar en la nube | El PC debe estar prendido a las 3 horas; si se apaga, no hay actualización | $0 extra |
-| **GitHub Actions** (tareas programadas en el mismo repositorio) — **recomendada** | No depende del PC; el mismo flujo corre el agente, reconstruye el sitio y lo publica en Firebase; logs visibles en GitHub | Configuración inicial un poco mayor; los horarios programados pueden retrasarse unos minutos | Gratis dentro de los minutos incluidos para repos privados (≈ 2.000 min/mes; 90 corridas de ~10 min ≈ 900 min) — verificar el límite vigente |
+| **GitHub Actions** (tareas programadas en el mismo repositorio) — **recomendada** | No depende del PC; el mismo flujo corre el agente, reconstruye el sitio y lo publica en Firebase; logs visibles en GitHub | Configuración inicial un poco mayor; los horarios programados pueden retrasarse unos minutos | **$0** (ver nota) |
 | **Firebase Cloud Functions** programadas | Todo dentro de Firebase | Requiere el plan Blaze (pago por uso) y es más complejo de depurar | Bajo, pero variable |
+
+**Costo de GitHub Actions (verificado el 10 dic 2026):**
+- El repositorio es **público**, y en repos públicos los runners estándar de GitHub son **gratis y sin
+  límite de minutos**.
+- Si algún día el repo pasa a privado, el plan gratuito incluye una cuota mensual. Antes eran 2.000 minutos;
+  fuentes no oficiales dicen que ahora es un crédito de ≈ $12/mes. Las ~900 min/mes estimadas caben en esa
+  cuota.
+- GitHub **no cobra nada sin que el dueño active un método de pago**: si se acaba la cuota, las tareas
+  se detienen; no se generan cargos.
+- Las claves (Anthropic, Firebase) se guardan como **"Secrets" de GitHub**, que son privados aunque el repo
+  sea público.
+
+### 6.4 Lista blanca de fuentes para noticias (propuesta para revisar)
+El dueño debe revisar y aprobar esta lista. La lista final se guardará como configuración del agente.
+
+- **Oficiales**: dimayor.com.co · fcf.com.co · conmebol.com · webs y redes oficiales de los 20 clubes
+  (se recopilan durante la construcción y el dueño las verifica).
+- **Medios deportivos nacionales**: winsports.co · futbolred.com · golcaracol (noticiascaracol.com) ·
+  deportesrcn.com · eltiempo.com · elespectador.com · semana.com · as.com (edición Colombia) ·
+  espn.com.co / espndeportes.espn.com.
+- **Medios regionales** (útiles para clubes de su región): elcolombiano.com (Antioquia) · elpais.com.co
+  (Valle) · elheraldo.co (Caribe) · vanguardia.com (Santander) · laopinion.com (Norte de Santander).
+- **Excluidos**: portales de chismes o de títulos exagerados para atraer clics, agregadores sin redacción
+  propia y cuentas no oficiales de redes sociales.
 
 ---
 
@@ -232,8 +266,8 @@ base instaladas (Git, Node.js, etc.).
 | Agente | **Node.js + TypeScript** con el SDK oficial del proveedor de IA elegido | Mismo lenguaje que la web. |
 | Control de versiones | **Git + GitHub** | Ya configurado. |
 
-### Cómo llegan los datos dinámicos a la página (decisión pendiente)
-- **Opción A (recomendada): reconstruir y publicar después de cada corrida del agente.** El agente
+### Cómo llegan los datos dinámicos a la página — **DECIDIDO: Opción A**
+- **Opción A (elegida): reconstruir y publicar después de cada corrida del agente.** El agente
   actualiza los datos, se regenera el sitio y se publica. Páginas 100% estáticas: máximo SEO, carga
   instantánea, costo mínimo.
 - **Opción B: leer Firestore desde el navegador.** La página carga y luego pide los datos. Más simple de
@@ -253,7 +287,7 @@ base instaladas (Git, Node.js, etc.).
   enciclopedia.
 - **Simple y para todos**: sin jerga innecesaria.
 - **Rápido**, pensado primero para celular.
-- **Fuentes visibles** en noticias; los rumores, si se publican, siempre marcados como tales.
+- **Fuentes visibles** en noticias. **Sin rumores**: solo información confirmada.
 - **Independiente**: dejar claro que no es un sitio oficial de ningún club, de Dimayor ni de la FCF.
 
 ### Identidad visual
@@ -289,10 +323,12 @@ que el diseño pueda acomodar espacios publicitarios más adelante sin rehacerlo
 ## 12. Decisiones tomadas
 
 - v1 = 20 equipos de Liga BetPlay + Selección Colombia masculina absoluta.
-- Contenido estático curado una vez, en textos **cortos y concisos**.
-- Contenido dinámico por un **agente de IA con búsqueda web, 3 veces al día**, solo con **noticias
-  confirmadas de fuentes confiables**.
-- Últimos **5** partidos por equipo.
+- Contenido estático curado una vez, en textos **cortos y concisos**; Claude investiga y redacta con
+  fuentes, el dueño revisa y verifica.
+- Contenido dinámico por un **agente de IA con búsqueda web, 3 veces al día** (7:00, 15:00 y 23:30, hora
+  Colombia), solo con **noticias confirmadas de fuentes confiables. Sin rumores.**
+- Datos a la página: **opción A**, reconstruir y publicar el sitio después de cada corrida.
+- Últimos **5** partidos y próximos **3** por equipo.
 - Torneos: liga y copas colombianas siempre; internacionales solo los partidos y la tabla o el grupo del
   equipo colombiano que participe.
 - Tono **imparcial, informativo y no aburrido**.
@@ -306,13 +342,10 @@ que el diseño pueda acomodar espacios publicitarios más adelante sin rehacerlo
 
 ## 13. Preguntas abiertas
 
-1. ¿Cómo llegan los datos a la página: reconstruir el sitio en cada corrida (A, recomendada) o leer los
-   datos desde el navegador (B)? (Sección 8)
-2. ¿El agente corre en GitHub Actions (recomendado), localmente o en Cloud Functions? (Sección 6.3)
-3. ¿Qué proveedor y modelo de IA se usa, y cuál es el tope de gasto mensual? (Sección 6.1)
-4. ¿Se mantiene la sección de **rumores de fichajes**, o solo se publican noticias confirmadas?
-5. Lista blanca de fuentes confiables para las noticias.
-6. ¿Quién escribe el contenido editorial (historia, ídolos, títulos): Claude investiga y el dueño revisa,
-   o el dueño lo escribe?
-7. ¿Cuántos próximos partidos se muestran? (propuesta: 3)
-8. Confirmar los horarios de las 3 corridas.
+1. Confirmar **GitHub Actions** como lugar de ejecución del agente (gratis con el repo público). (6.3)
+2. Confirmar **Claude Sonnet 5.5** para empezar (comparando con Haiku 5.5) y el **tope de gasto**
+   (propuesta: $100 USD/mes). (6.1)
+3. Revisar y aprobar la **lista blanca de fuentes**. (6.4)
+4. Confirmar la lista final de los 20 equipos de 2027 cuando Dimayor publique el segundo ascendido. (3.1)
+
+> Estos puntos no bloquean la fase 2 (exploración visual en Artifacts); se pueden cerrar en paralelo.
