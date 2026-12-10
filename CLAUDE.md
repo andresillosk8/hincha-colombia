@@ -311,7 +311,20 @@ base instaladas (Git, Node.js, etc.).
   - Las portadas, la tabla general y las páginas comunes usan la paleta neutra, sin color de ningún club.
   - Los colores de los clubes del prototipo son aproximados: **verificar los oficiales de los 20 clubes**
     antes de construir.
-- Pendiente: diseñar la portada en el estilo A.
+- **Portada (primera versión, 10 dic 2026)**, en el mismo lienzo, en versión escritorio y celular (390 px).
+  Orden de arriba a abajo:
+  1. Franja tricolor delgada + encabezado con menú (en celular el menú pasa a una segunda línea).
+  2. **Noticia principal del día** en grande + 3 noticias destacadas al lado (debajo en celular).
+  3. **Partidos de la fecha** de la Liga BetPlay en tarjetas que se deslizan de lado (finalizados y próximos).
+  4. **Noticias confirmadas** del fútbol colombiano (con la etiqueta del equipo y la fuente) + **tabla
+     resumida** (top 8, zona de clasificación resaltada).
+  5. **"Elige tu equipo"**: los 20 clubes en orden alfabético (sin destacar a ninguno).
+  6. **Selección Colombia**: bloque amarillo con su próximo partido.
+  7. Pie: fecha de actualización y aviso de sitio independiente.
+  - La portada usa la paleta neutra con **amarillo (#FCD116) como color de acento** del sitio; los colores de
+    los clubes solo aparecen como pequeñas marcas en las noticias de cada equipo.
+  - Diseño responsivo sin "saltos": las secciones se reacomodan solas según el ancho (escritorio, tableta,
+    celular).
 - Debe funcionar bien con los colores de los 20 clubes sin parecer de ninguno (identidad neutral, con
   acentos del color de cada club dentro de su ficha). Esta es una propuesta para validar en la exploración.
 
