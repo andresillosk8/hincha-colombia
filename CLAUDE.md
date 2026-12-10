@@ -311,7 +311,15 @@ base instaladas (Git, Node.js, etc.).
   - En la ficha, la franja principal (encabezado) y la de "Historia" usan el color del club.
   - **Depende de fotografías** de jugadores, estadios y escudos: hay que definir de dónde salen con licencia
     (ver sección 11) antes de construir.
-- Las portadas anteriores (A oscura, "nueva" clara y oscura) quedan en el lienzo solo como referencia.
+- **Lienzo limpio (10 dic 2026)**: quedan solo las páginas del estilo final, cada una en escritorio y celular:
+  portada, ficha de equipo, tabla de posiciones y calendario/resultados. Las versiones descartadas se borraron.
+- **Tabla de posiciones**: tabla completa de los 20 equipos con escudo, PJ, G, E, P, GF, GC, DG, puntos y
+  últimos 5 resultados; franja amarilla en la zona de clasificación; en celular la tabla se desliza de lado.
+  Debajo, "¿Cómo se define el campeón?" explicado en simple (confirmar formato con Dimayor).
+- **Calendario y resultados**: botones para cambiar de fecha, partidos agrupados por día (hora o marcador,
+  escudos, estadio) y una sección aparte con los partidos internacionales de equipos colombianos.
+- **Imágenes del prototipo**: escudos de los 19 clubes conocidos y de la FCF, y fotos libres de estadios y
+  partidos, tomados de Wikipedia / Wikimedia Commons. Autores y licencias en `CREDITOS-IMAGENES.md`.
 - **Colores por club (decidido)**: **todas las fichas tienen la misma estructura**, y cada una toma los
   colores de su club. Reglas:
   - El **encabezado** de la ficha usa el color principal del club de fondo, con texto blanco, y una franja
@@ -392,7 +400,9 @@ que el diseño pueda acomodar espacios publicitarios más adelante sin rehacerlo
    (propuesta: $100 USD/mes). (6.1)
 3. Revisar y aprobar la **lista blanca de fuentes**. (6.4)
 4. Confirmar la lista final de los 20 equipos de 2027 cuando Dimayor publique el segundo ascendido. (3.1)
-5. Definir la fuente de las fotografías con licencia (Wikimedia Commons, agencia de pago o prensa oficial
-   de los clubes). (9 y 11)
+5. Definir la fuente de las fotografías para el sitio real. El prototipo usa Wikimedia Commons (gratis,
+   con crédito al autor), pero hay pocas fotos recientes y casi ninguna de ídolos ni de noticias del día.
+   Para noticias diarias hará falta una agencia de pago o la prensa oficial de los clubes. Cinco escudos solo
+   están en Wikipedia como "uso legítimo" (ver `CREDITOS-IMAGENES.md`). (9 y 11)
 
 > Estos puntos no bloquean la fase 2 (exploración visual en Artifacts); se pueden cerrar en paralelo.
