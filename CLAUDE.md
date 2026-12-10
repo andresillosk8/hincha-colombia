@@ -297,7 +297,21 @@ base instaladas (Git, Node.js, etc.).
 - **Lienzo de exploración (en curso desde el 10 dic 2026)**: https://claude.ai/artifact/DyCCfJTXVxF9VL7nNgCdyM
   — tres direcciones para la ficha de equipo: **A · Noche de estadio** (oscuro, titulares condensados),
   **B · Almanaque** (claro, serif editorial) y **C · Tricolor moderno** (tarjetas limpias, franja tricolor).
-  Pendiente: que el dueño elija una (o una mezcla) y luego diseñar la portada en ese estilo.
+- **Elegida: A · Noche de estadio** (10 dic 2026).
+- **Colores por club (decidido)**: **todas las fichas tienen la misma estructura**, y cada una toma los
+  colores de su club. Reglas:
+  - El **encabezado** de la ficha usa el color principal del club de fondo, con texto blanco, y una franja
+    inferior con el color secundario.
+  - El **resto de la página** mantiene la base oscura común (#0E1116), para que el sitio siga siendo uno
+    solo y neutral.
+  - Cada club tiene un **color de acento claro** para resaltar en el fondo oscuro: su fila en la tabla, las
+    fechas de los partidos y el logo. Es una versión más clara de su color, para que se lea bien.
+  - Todo color debe cumplir contraste mínimo 4.5:1 (texto blanco sobre el color del club, acento sobre el
+    fondo oscuro).
+  - Las portadas, la tabla general y las páginas comunes usan la paleta neutra, sin color de ningún club.
+  - Los colores de los clubes del prototipo son aproximados: **verificar los oficiales de los 20 clubes**
+    antes de construir.
+- Pendiente: diseñar la portada en el estilo A.
 - Debe funcionar bien con los colores de los 20 clubes sin parecer de ninguno (identidad neutral, con
   acentos del color de cada club dentro de su ficha). Esta es una propuesta para validar en la exploración.
 
