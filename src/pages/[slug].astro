@@ -40,9 +40,9 @@ const ultimos = await ultimosPartidos(e.slug, 5);
 const proximos = await proximosPartidos(e.slug, 3);
 const noticias = await noticiasDe(e.slug, 6);
 const torneos = await torneosDe(e.slug);
-const filaTabla = din.tabla.filas.findIndex((f) => f.equipo === e.slug);
+const filaTabla = din.tabla ? din.tabla.filas.findIndex((f) => f.equipo === e.slug) : -1;
 // Entre torneos no se muestra la posición ni la tabla (solo el aviso en /tabla y la portada).
-const fila = filaTabla >= 0 && !din.entreTorneos ? din.tabla.filas[filaTabla] : undefined;
+const fila = din.tabla && filaTabla >= 0 && !din.entreTorneos ? din.tabla.filas[filaTabla] : undefined;
 const fotoHero = foto(e.foto);
 const ed = e.editorial;
 // Borradores: en `npm run dev` se ve el texto aún sin revisar (con aviso) para que el dueño lo lea; en la construcción, nunca.
@@ -324,7 +324,7 @@ const vars = `--club:${c.principal};--club-oscuro:${c.oscuro};--club-sec:${c.sec
 
     {/* Tabla resumida con la fila del club resaltada */}
     {
-      fila && (
+      fila && din.tabla && (
         <section class="bg-alt">
           <div class="wrap pt-13 pb-14">
             <h2 class="sec">Tabla de la {din.tabla.torneo}</h2>

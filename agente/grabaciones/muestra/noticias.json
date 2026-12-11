@@ -1,0 +1,38 @@
+{
+  "noticias": [
+    {
+      "titulo": "[Titular principal de muestra sobre Millonarios]",
+      "resumen": "[Resumen breve y con palabras propias de una noticia confirmada. Dos o tres líneas como máximo.]",
+      "fuente": "Win Sports",
+      "url": "https://www.winsports.co/muestra/noticia-1",
+      "fecha": "2026-12-10T13:00:00.000Z",
+      "categoria": "general",
+      "equipos": [
+        "millonarios"
+      ]
+    },
+    {
+      "titulo": "[Atlético Nacional confirma la llegada de un jugador]",
+      "resumen": "[Resumen de un fichaje confirmado por el club. Sin rumores.]",
+      "fuente": "Win Sports",
+      "url": "https://www.winsports.co/muestra/noticia-2",
+      "fecha": "2026-12-10T12:00:00.000Z",
+      "categoria": "fichaje",
+      "equipos": [
+        "atletico-nacional"
+      ]
+    },
+    {
+      "titulo": "[La Selección Colombia anuncia su convocatoria]",
+      "resumen": "[Resumen de la lista de convocados confirmada por la FCF.]",
+      "fuente": "Blog sin verificar",
+      "url": "https://example.com/rumor",
+      "fecha": "2026-12-10T11:00:00.000Z",
+      "categoria": "convocatoria",
+      "equipos": [
+        "seleccion-colombia"
+      ]
+    }
+  ],
+  "notas": "GRABACIÓN DE MUESTRA: la tercera noticia es de una fuente fuera de la lista blanca y debe descartarse."
+}

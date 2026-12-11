@@ -7,7 +7,8 @@ import type { DatosDinamicos, Lado } from './esquemas';
 
 export function validarCoherencia(d: DatosDinamicos, slugsValidos: Set<string>): string[] {
   const errores: string[] = [];
-  const t = d.tabla;
+  if (!d.tabla && !d.entreTorneos) errores.push('Sin tabla: entre torneos hay que indicar el próximo torneo (entreTorneos).');
+  const t = d.tabla ?? { filas: [] };
 
   // Tabla: equipos únicos y conocidos.
   const vistos = new Set<string>();

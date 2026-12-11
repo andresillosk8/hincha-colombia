@@ -437,6 +437,10 @@ npm run muestra      # regenera los datos de muestra (fechas relativas a hoy)
 npm run colores      # verifica el contraste 4.5:1 de los colores de los clubes
 npm run fotos:buscar -- millonarios   # busca fotos libres (sin equipo = todos); hojas en fotos-candidatas/
 npm run fotos:elegir -- millonarios 3 # usa la candidata 3 en la ficha y registra el crédito
+npm run agente                        # agente sin costo: repite respuestas grabadas (ver 14.6)
+npm run agente -- --fuente=local --modelo=haiku   # agente con páginas guardadas, sin búsquedas
+npm run agente -- --fuente=web --tipo=ligera --modelo=haiku   # búsqueda real, con tu plan de Claude (sin créditos de API)
+npm run agente:guardar -- tabla <url> # guarda una página de una fuente aprobada para las pruebas locales
 ```
 
 ### 14.2 Estructura
@@ -453,6 +457,7 @@ npm run fotos:elegir -- millonarios 3 # usa la candidata 3 en la ficha y registr
 | `src/pages/` | Portada, `/[equipo]` (fichas: `/millonarios`, `/seleccion-colombia`…), `/tabla`, `/calendario`, `/equipos`, `/acerca`, 404. |
 | `public/escudos/` | Escudos (de Wikimedia, ver `CREDITOS-IMAGENES.md`). |
 | `firebase.json` | Configuración de Firebase Hosting (publica `dist/`). Aún sin proyecto de Firebase creado. |
+| `agente/` | Agente de datos (ver 14.6). |
 
 Decisiones de construcción:
 - **Astro 7 + TypeScript + Tailwind 4**, sitio 100% estático. Montserrat servida desde el propio sitio (sin Google Fonts).
@@ -482,7 +487,7 @@ Decisiones de construcción:
 ### 14.4 Próximos pasos
 1. Revisión del sitio por el dueño (`npm run dev`).
 2. Contenido editorial: empezar por Atlético Nacional, Millonarios y América de Cali.
-3. Agente de datos en local (sección 6.5), escribiendo `src/data/dinamico.json` con el esquema de `src/lib/esquemas.ts`.
+3. Agente de datos en local (sección 6.5): **construido el 11 dic 2026** (ver 14.6). Falta: credenciales del dueño, guardar páginas reales y las primeras pruebas con Haiku.
 4. Crear el proyecto de Firebase y hacer la primera publicación de prueba.
 5. GitHub Actions: agente → construcción → publicación, 3 veces al día.
 
@@ -500,3 +505,36 @@ Decisiones de construcción:
 - Bug corregido: entre 900 y 960 px de ancho (p. ej. con zoom en el navegador) el encabezado de la ficha se partía. Ahora el cambio entre
   escritorio y celular es exacto en 900 px.
 
+
+### 14.6 Agente de datos (11 dic 2026)
+- **Node + TypeScript con el SDK oficial de Anthropic** (`@anthropic-ai/sdk`), en `agente/`. Corre con `node` directamente (Node 26 entiende TypeScript).
+- Es un **flujo controlado por código**, no un agente libre: 3 tareas fijas (tabla, partidos, noticias), cada una es una llamada a la API
+  que termina entregando un JSON con formato garantizado (herramienta con `strict: true`). Así es predecible, barato y fácil de revisar.
+  No usa Managed Agents porque se decidió correrlo en GitHub Actions (sección 6.3) y probarlo en local sin internet.
+- **Tres modos (`--fuente`)**:
+  - `grabado` (por defecto): repite respuestas guardadas en `agente/grabaciones/<nombre>/`. **Costo cero.** Sirve para probar todo el flujo.
+  - `local`: le pasa al modelo las páginas guardadas en `agente/paginas/<tarea>/` (con `npm run agente:guardar`). Sin búsquedas, solo tokens.
+  - `web`: búsqueda y lectura web **restringidas a la lista blanca** (`agente/config.ts`, `allowed_domains`).
+- **Corridas** (`--tipo`): `completa` (mañana: partidos de -7 a +21 días, noticias de los 20 en 3 lotes) y `ligera` (tarde/noche: ventana corta, un lote).
+- **Salvaguardas**: cada sección se valida con `src/lib/esquemas.ts` + `src/lib/validar.ts`; si una falla se conservan sus datos anteriores.
+  Noticias con enlace fuera de la lista blanca se descartan. Un marcador ya finalizado no se cambia entre corridas (queda como aviso para
+  revisar). Partidos incoherentes se descartan uno a uno. Los datos de muestra nunca se mezclan con reales. Tope de gasto por corrida
+  (US$1 por defecto, `AGENTE_TOPE_USD`).
+- **Por defecto no toca la web**: escribe `agente/salida/dinamico.json` para revisar. Con `--escribir` reemplaza `src/data/dinamico.json`.
+- **Logs** en `agente/logs/` (no se suben): inicio y fin, qué se actualizó o rechazó, tokens, búsquedas, costo estimado, avisos y errores.
+- **Modelo** (`--modelo`): por defecto Sonnet 5.5 (recomendación de 6.1); para pruebas, `--modelo=haiku`. Sonnet y Opus llevan respaldo automático
+  del servidor si el modelo declina una solicitud.
+- **Motor (`--motor`, decidido 11 dic 2026)**: en local se usa **`suscripcion`** (por defecto): corre Claude Code sin pantalla (`claude -p`) con
+  la sesión del **plan Pro del dueño**, así que no gasta créditos de API, pero sí consume de los límites de uso del plan (los mismos de esta
+  conversación). Cada llamada apaga MCP, skills, ajustes y CLAUDE.md para gastar poco. El ejecutable se busca solo (el de la extensión de
+  VS Code) o con `CLAUDE_BIN`. `WebFetch` solo puede abrir dominios de la lista blanca (con y sin `www.`); `WebSearch` no se puede
+  restringir por permiso, pero las noticias con enlace fuera de la lista se descartan igual. En el log, el costo es "lo que costaría con la API".
+  `--motor=api` queda para GitHub Actions.
+- **Primera prueba real (11 dic 2026, Haiku, corrida ligera)**: el flujo funcionó de punta a punta (≈ 100 s). La tabla salió bien
+  ("entre torneos": la 2026-II está en cuadrangulares). Partidos y noticias salieron vacíos: Haiku fue muy estricto (descartó notas sin hora
+  confirmada y la ventana ligera de noticias es de 10 h) y no encontró la final de la Copa BetPlay. Falta comparar con Sonnet en una corrida completa.
+- **Credenciales**: nunca en el código ni en Git. Con `--motor=suscripcion` basta la sesión de Claude Code. Con `--motor=api`: `ant auth login` (CLI de Anthropic) o `ANTHROPIC_API_KEY` en `.env` (ignorado por Git).
+  En GitHub Actions: un Secret.
+- **Entre torneos** la tabla queda en `null` y la web muestra el aviso (`entreTorneos`). Hoy (dic 2026) la tabla real incluye a Chicó y Jaguares,
+  que no tienen ficha: el agente debe responder "entre torneos" hasta que arranque la Liga 2027-I.
+- Pendiente: las webs oficiales de los clubes en la lista blanca (el dueño las verifica); el segundo ascendido necesita ficha para entrar en la tabla.

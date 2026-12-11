@@ -22,3 +22,8 @@ Thumbs.db
 
 # Fotos candidatas (se revisan en local, no se suben)
 fotos-candidatas/
+
+# Agente: copias de páginas de medios, salidas para revisar y grabaciones de corridas reales (solo en local)
+agente/paginas/
+agente/salida/
+agente/grabaciones/ultima/

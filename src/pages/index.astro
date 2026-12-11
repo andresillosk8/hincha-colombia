@@ -6,7 +6,7 @@ import Escudo from '../components/Escudo.astro';
 import TarjetaPartido from '../components/TarjetaPartido.astro';
 import TarjetaNoticia from '../components/TarjetaNoticia.astro';
 import TablaPosiciones from '../components/TablaPosiciones.astro';
-import { avisoEntreTorneos, datos, clubes, fechaActual, proximosPartidos, nombreLado, diaLargo, hora, hace } from '../lib/datos';
+import { avisoEntreTorneos, torneoActual, datos, clubes, fechaActual, proximosPartidos, nombreLado, diaLargo, hora, hace } from '../lib/datos';
 import { foto } from '../lib/fotos';
 
 const { din, porSlug } = await datos();
@@ -91,7 +91,7 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
       <div class="min-w-0 flex-[1_1_260px]">
         <h2 class="mt-0 mb-2.5 text-[clamp(28px,3.2vw,36px)] leading-[1.1] font-extrabold">Partidos de la fecha</h2>
         <p class="mt-0 mb-5.5 max-w-[34ch] text-[15px] leading-relaxed text-[#C9D4EA]">
-          Fecha {nFecha} de la {din.tabla.torneo}. Resultados de lo que ya se jugó y horarios de lo que viene.
+          Fecha {nFecha} de la {torneoActual(din)}. Resultados de lo que ya se jugó y horarios de lo que viene.
         </p>
         <a href="/calendario" class="btn-w">Ver calendario</a>
       </div>
@@ -137,7 +137,7 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
       <section id="tabla" class="min-w-0 flex-[1_1_320px]" aria-labelledby="t-tabla">
         <h2 id="t-tabla" class="sec">Tabla de posiciones</h2>
         {
-          aviso ? (
+          aviso || !din.tabla ? (
             <div class="card mt-4 p-5">
               <p class="m-0 font-extrabold">Ahora no hay torneo en juego.</p>
               <p class="mt-1.5 mb-0 text-[15px] leading-normal text-ink2">{aviso}</p>

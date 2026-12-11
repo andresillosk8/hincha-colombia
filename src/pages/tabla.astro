@@ -1,22 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
 import TablaPosiciones from '../components/TablaPosiciones.astro';
-import { avisoEntreTorneos, datos, fechaHoraLarga } from '../lib/datos';
+import { avisoEntreTorneos, datos, fechaHoraLarga, torneoActual } from '../lib/datos';
 
 const { din, porSlug } = await datos();
 const t = din.tabla;
 const aviso = avisoEntreTorneos(din);
+const torneo = torneoActual(din);
 ---
 
 <Base
-  titulo={`Tabla de posiciones de la ${t.torneo}`}
-  descripcion={`Tabla de posiciones actualizada de la ${t.torneo}: puntos, partidos jugados, goles y últimos resultados de los 20 equipos.`}
+  titulo={`Tabla de posiciones de la ${torneo}`}
+  descripcion={`Tabla de posiciones actualizada de la ${torneo}: puntos, partidos jugados, goles y últimos resultados de los 20 equipos.`}
   seccion="tabla"
 >
   <section class="wrap pt-12 pb-14">
     <h1 class="mt-0 mb-2 text-[clamp(32px,4vw,48px)] leading-[1.08] font-extrabold">Tabla de posiciones</h1>
     {
-      aviso ? (
+      aviso || !t ? (
         <div class="card mt-6 max-w-[640px] p-6">
           <p class="m-0 text-lg font-extrabold">Ahora no hay torneo en juego.</p>
           <p class="mt-2 mb-0 text-[15px] leading-relaxed text-ink2">{aviso} Cuando arranque, aquí verás la tabla actualizada tres veces al día.</p>
@@ -49,7 +50,7 @@ const aviso = avisoEntreTorneos(din);
         </li>
         <li class="card p-5">
           <span class="text-sm font-extrabold text-mute">2</span>
-          <h3 class="mt-1 mb-2 text-lg font-extrabold">Los {t.clasifican} mejores siguen</h3>
+          <h3 class="mt-1 mb-2 text-lg font-extrabold">Los {t?.clasifican ?? 8} mejores siguen</h3>
           <p class="m-0 text-[15px] leading-normal text-ink2">Los equipos en la franja amarilla pasan a la fase final del torneo.</p>
         </li>
         <li class="card p-5">

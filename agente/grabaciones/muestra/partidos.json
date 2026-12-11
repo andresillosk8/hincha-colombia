@@ -1,0 +1,4121 @@
+{
+  "partidos": [
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-02T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-02T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-03T00:20:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-03T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-03T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-04T01:30:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-04T20:00:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-05T00:20:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-05T01:30:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-05T22:10:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-09T20:00:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-09T22:10:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-10T00:20:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-10T20:00:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-10T22:10:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-11T01:30:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-11T20:00:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-12T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-12T01:30:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-12T22:10:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-16T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-16T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-17T00:20:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-17T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-17T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 4
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-18T01:30:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-18T20:00:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-19T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-19T01:30:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-19T22:10:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-23T20:00:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-23T22:10:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-24T00:20:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-24T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-24T22:10:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-25T01:30:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-25T20:00:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-26T00:20:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-26T01:30:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-26T22:10:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-09-30T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-09-30T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-01T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-01T20:00:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-01T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-02T01:30:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-02T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-03T00:20:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-03T01:30:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-03T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-07T20:00:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-07T22:10:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-08T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-08T20:00:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-08T22:10:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-09T01:30:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-09T20:00:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-10T00:20:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-10T01:30:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-10T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-14T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-14T22:10:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-15T00:20:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-15T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-15T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-16T01:30:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 4
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-16T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-17T00:20:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-17T01:30:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-17T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-21T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-21T22:10:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-22T00:20:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-22T20:00:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-22T22:10:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-23T01:30:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-23T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-24T00:20:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-24T01:30:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-24T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-28T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-28T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-29T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-29T20:00:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-29T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-30T01:30:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-30T20:00:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-31T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-31T01:30:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-31T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-04T20:00:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-04T22:10:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-05T00:20:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-05T20:00:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-05T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-06T01:30:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-06T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-07T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-07T01:30:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-07T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-11T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-11T22:10:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 4
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-12T00:20:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-12T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-12T22:10:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-13T01:30:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-13T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-14T00:20:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-14T01:30:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-14T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-18T20:00:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-18T22:10:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-19T00:20:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-19T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-19T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-20T01:30:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Amistoso internacional",
+      "fase": "Fecha FIFA",
+      "fecha": null,
+      "internacional": true,
+      "fechaHora": "2026-11-20T14:00:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "finalizado",
+      "local": {
+        "equipo": "seleccion-colombia",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": null,
+        "nombre": "[Selección rival]",
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-20T20:00:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-21T00:20:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-21T01:30:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-21T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-25T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-25T22:10:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-26T00:20:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-26T20:00:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-26T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-27T01:30:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-27T20:00:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-28T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-28T01:30:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-28T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-02T20:00:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-02T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-03T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-03T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-03T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-04T01:30:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-04T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-05T00:20:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-05T01:30:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": 3
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Copa Libertadores",
+      "fase": "Grupo C, fecha 1",
+      "fecha": null,
+      "internacional": true,
+      "fechaHora": "2026-12-05T14:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": null,
+        "nombre": "[Rival internacional]",
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-05T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": 1
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-09T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-09T22:10:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": 2
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-10T00:20:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": 0
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-10T20:00:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-10T22:10:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-11T01:30:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-11T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-12T00:20:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-12T01:30:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-12T22:10:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Copa Libertadores",
+      "fase": "Grupo C, fecha 2",
+      "fecha": null,
+      "internacional": true,
+      "fechaHora": "2026-12-13T15:00:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "programado",
+      "local": {
+        "equipo": null,
+        "nombre": "[Rival internacional]",
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Copa Sudamericana",
+      "fase": "Grupo F, fecha 2",
+      "fecha": null,
+      "internacional": true,
+      "fechaHora": "2026-12-14T16:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": null,
+        "nombre": "[Rival internacional]",
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-16T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-16T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-17T00:20:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-17T20:00:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "programado",
+      "local": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-17T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "programado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-18T01:30:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "programado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-18T20:00:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "programado",
+      "local": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-19T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-19T01:30:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "programado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-19T22:10:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-23T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "programado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-23T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-24T00:20:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "programado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-24T20:00:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-24T22:10:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-25T01:30:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-25T20:00:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-26T00:20:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-26T01:30:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-26T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-30T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-30T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "programado",
+      "local": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-31T00:20:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "programado",
+      "local": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-31T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-31T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "programado",
+      "local": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-01T01:30:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "programado",
+      "local": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-01T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-02T00:20:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "programado",
+      "local": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-02T01:30:00.000Z",
+      "estadio": null,
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-02T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-06T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "programado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-06T22:10:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "america-de-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-07T00:20:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-07T20:00:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "programado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-07T22:10:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "junior",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-08T01:30:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-08T20:00:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-09T00:20:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-09T01:30:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-09T22:10:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Amistoso internacional",
+      "fase": "Fecha FIFA",
+      "fecha": null,
+      "internacional": true,
+      "fechaHora": "2027-01-19T14:00:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "programado",
+      "local": {
+        "equipo": "seleccion-colombia",
+        "nombre": null,
+        "goles": null
+      },
+      "visitante": {
+        "equipo": null,
+        "nombre": "[Selección rival]",
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    },
+    {
+      "torneo": "Amistoso internacional",
+      "fase": "Fecha FIFA",
+      "fecha": null,
+      "internacional": true,
+      "fechaHora": "2027-01-23T14:00:00.000Z",
+      "estadio": null,
+      "ciudad": null,
+      "estado": "programado",
+      "local": {
+        "equipo": null,
+        "nombre": "[Selección rival]",
+        "goles": null
+      },
+      "visitante": {
+        "equipo": "seleccion-colombia",
+        "nombre": null,
+        "goles": null
+      },
+      "fuente": "https://dimayor.com.co/"
+    }
+  ],
+  "notas": "GRABACIÓN DE MUESTRA."
+}

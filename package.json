@@ -11,9 +11,12 @@
     "muestra": "node scripts/generar-muestra.mjs",
     "colores": "node scripts/verificar-colores.mjs",
     "fotos:buscar": "node scripts/fotos.mjs buscar",
-    "fotos:elegir": "node scripts/fotos.mjs elegir"
+    "fotos:elegir": "node scripts/fotos.mjs elegir",
+    "agente": "node --env-file-if-exists=.env agente/correr.ts",
+    "agente:guardar": "node agente/guardar-pagina.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
     "@fontsource-variable/montserrat": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.0",
@@ -21,6 +24,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
     "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   }

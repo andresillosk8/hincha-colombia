@@ -139,6 +139,11 @@ export function hace(iso: string, referencia: string) {
 /** "Fecha 15" -> "fecha 15"; respeta siglas y letras de grupo ("Grupo C" -> "grupo C"). */
 export const fase = (f: string) => (/^[A-ZÁÉÍÓÚ][a-záéíóúñ]/.test(f) ? f.charAt(0).toLowerCase() + f.slice(1) : f);
 
+/** Nombre del torneo de liga en juego, o del próximo si estamos entre torneos. */
+export function torneoActual(d: { tabla: { torneo: string } | null; entreTorneos: { proximoTorneo: string } | null }): string {
+  return d.tabla?.torneo ?? d.entreTorneos?.proximoTorneo ?? 'Liga BetPlay';
+}
+
 /** Texto del aviso entre torneos, o null si hay un torneo en juego. */
 export function avisoEntreTorneos(d: { entreTorneos: { proximoTorneo: string; inicio: string | null } | null }): string | null {
   const e = d.entreTorneos;

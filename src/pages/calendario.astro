@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import FilaPartido from '../components/FilaPartido.astro';
-import { datos, fechaActual, claveDia, diaLargo } from '../lib/datos';
+import { datos, fechaActual, claveDia, diaLargo, torneoActual } from '../lib/datos';
 import type { Partido } from '../lib/esquemas';
 
 const { din, porSlug } = await datos();
@@ -25,13 +25,13 @@ const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finaliza
 ---
 
 <Base
-  titulo={`Calendario y resultados de la ${din.tabla.torneo}`}
-  descripcion={`Resultados y horarios de todos los partidos de la ${din.tabla.torneo}, fecha por fecha, y los partidos internacionales de los equipos colombianos.`}
+  titulo={`Calendario y resultados de la ${torneoActual(din)}`}
+  descripcion={`Resultados y horarios de todos los partidos de la ${torneoActual(din)}, fecha por fecha, y los partidos internacionales de los equipos colombianos.`}
   seccion="resultados"
 >
   <section class="wrap pt-12 pb-14">
     <h1 class="mt-0 mb-2 text-[clamp(32px,4vw,48px)] leading-[1.08] font-extrabold">Calendario y resultados</h1>
-    <p class="mt-0 mb-7 text-[15px] text-ink2">{din.tabla.torneo}. Horarios en hora de Colombia.</p>
+    <p class="mt-0 mb-7 text-[15px] text-ink2">{torneoActual(din)}. Horarios en hora de Colombia.</p>
 
     <div class="mb-6 flex flex-wrap items-center gap-3" id="control-fechas" hidden>
       <button type="button" id="fecha-ant" class="min-h-11 min-w-11 cursor-pointer rounded-lg border-2 border-ink px-3 text-lg font-bold disabled:cursor-default disabled:opacity-35" aria-label="Fecha anterior">‹</button>

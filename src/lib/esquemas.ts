@@ -127,7 +127,8 @@ export type EntreTorneos = z.infer<typeof EntreTorneos>;
 
 export const DatosDinamicos = z.object({
   meta: Meta,
-  tabla: Tabla,
+  /** null entre torneos (entonces entreTorneos es obligatorio). */
+  tabla: Tabla.nullable(),
   entreTorneos: EntreTorneos.nullable().default(null),
   partidos: z.array(Partido),
   noticias: z.array(Noticia),
