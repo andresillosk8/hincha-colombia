@@ -17,7 +17,7 @@ Reglas que nunca se rompen:
 4. Escribe en español de Colombia, claro y neutral, sin favorecer a ningún equipo. Los titulares van en frase normal, sin mayúsculas sostenidas.
 5. Nunca copies párrafos de un artículo: los resúmenes van con palabras propias, en una o dos frases.
 6. Fechas y horas en ISO 8601 con la zona de Colombia, por ejemplo 2027-02-14T19:30:00-05:00.
-7. Para nombrar equipos usa exactamente estos slugs. Un club que no esté en la lista solo puede aparecer como rival extranjero en un partido internacional (con "nombre" y equipo null).
+7. Para nombrar equipos usa exactamente estos slugs. Un club que no esté en la lista solo puede aparecer, con "nombre" y equipo null, como rival extranjero en un partido internacional o como rival en un partido nacional YA JUGADO (por ejemplo, equipos que descendieron o de la Primera B).
 ${listaEquipos}
 8. Cuando termines, llama una sola vez a la herramienta de entrega de la tarea. No escribas el resultado como texto.`;
 
@@ -44,6 +44,22 @@ Incluye: Liga BetPlay, Copa BetPlay y Superliga; partidos de equipos colombianos
 - Partidos por jugar: estado "programado", sin goles (null), con la hora oficial. Si la hora aún no está confirmada, no incluyas el partido.
 - Partidos aplazados: estado "aplazado".
 - En partidos internacionales, el rival extranjero va con su nombre y equipo null.
+- Herramienta de entrega: entregar_partidos.`;
+}
+
+export function pedidoHistorial(ahora: Date, slugs: string[]): string {
+  const nombres = EQUIPOS.filter((e) => slugs.includes(e.slug)).map((e) => `${e.nombre} (${e.slug})`).join(', ');
+  return `Hoy es ${ahoraColombia(ahora)}
+
+Tarea: los últimos 5 partidos oficiales YA JUGADOS por cada uno de estos equipos, sin importar hace cuánto fueron: ${nombres}.
+Cuentan Liga BetPlay (todos contra todos, cuadrangulares y finales), Copa BetPlay, Superliga y torneos internacionales; para los equipos que vienen de la segunda división, también el Torneo BetPlay (Primera B); para la Selección, también amistosos y Eliminatorias.
+- Todos van con estado "finalizado" y el marcador final de los dos lados. No incluyas partidos por jugar.
+- Si un partido es entre dos equipos de la lista, entrégalo una sola vez.
+- En "fase" pon la etapa ("Fecha 17", "Cuadrangulares, fecha 6", "Cuartos de final, vuelta"…). En "fecha" pon el número solo para la fase de todos contra todos de la liga; si no, null.
+- Excepción a la regla de la hora: en partidos ya jugados, si no encuentras la hora exacta, usa la fecha con las 12:00 (por ejemplo 2026-11-14T12:00:00-05:00). La fecha y el marcador sí deben estar confirmados.
+- Rivales sin ficha (descendidos, Primera B): van con su nombre y equipo null.
+- Ahorra búsquedas: en vez de buscar equipo por equipo, busca las notas de resultados de cada fecha o jornada ("resultados fecha 18 Liga BetPlay 2026-II"), que traen todos los partidos de una vez, y úsalas para todos los equipos del lote.
+- Haz primero la lista de qué partidos le faltan a cada equipo y busca solo eso.
 - Herramienta de entrega: entregar_partidos.`;
 }
 

@@ -456,7 +456,7 @@ npm run agente:guardar -- tabla <url> # guarda una página de una fuente aprobad
 | `scripts/fotos.mjs` | Buscador de fotos libres (ver 14.5). |
 | `src/pages/` | Portada, `/[equipo]` (fichas: `/millonarios`, `/seleccion-colombia`…), `/tabla`, `/calendario`, `/equipos`, `/acerca`, 404. |
 | `public/escudos/` | Escudos (de Wikimedia, ver `CREDITOS-IMAGENES.md`). |
-| `firebase.json` | Configuración de Firebase Hosting (publica `dist/`). Aún sin proyecto de Firebase creado. |
+| `firebase.json` + `.firebaserc` | Firebase Hosting (publica `dist/`). Proyecto **`hincha-colombia`** (creado el 11 dic 2026, plan gratuito Spark). |
 | `agente/` | Agente de datos (ver 14.6). |
 
 Decisiones de construcción:
@@ -488,7 +488,9 @@ Decisiones de construcción:
 1. Revisión del sitio por el dueño (`npm run dev`).
 2. Contenido editorial: empezar por Atlético Nacional, Millonarios y América de Cali.
 3. Agente de datos en local (sección 6.5): **construido el 11 dic 2026** (ver 14.6). Falta: credenciales del dueño, guardar páginas reales y las primeras pruebas con Haiku.
-4. Crear el proyecto de Firebase y hacer la primera publicación de prueba.
+4. Firebase: **proyecto creado y primera publicación de prueba hecha (11 dic 2026)** en un canal temporal (vence a los 7 días,
+   Firebase le pone `noindex`). La dirección definitiva (`hincha-colombia.web.app`) se publica cuando el dueño lo decida (ver 14.3).
+   Comandos: `npm run build` y luego `firebase hosting:channel:deploy prueba --expires 7d` (prueba) o `firebase deploy --only hosting` (definitiva).
 5. GitHub Actions: agente → construcción → publicación, 3 veces al día.
 
 ### 14.5 Fotos (11 dic 2026)
@@ -539,6 +541,14 @@ Decisiones de construcción:
   15 o 16 dic según el medio). Sin avisos ni rechazos. **Sonnet queda como modelo recomendado**; Haiku no sirve para partidos ni noticias.
   El dueño aprobó escribir ese resultado en el sitio. Las finales y la Copa (partidos sin número de fecha) se ven en "Finales y copas" del
   calendario y en "Próximos partidos" de la portada.
+- **Últimos 5 partidos (11 dic 2026)**: la ventana de fechas no alcanza entre torneos (muchos equipos jugaron su último partido en noviembre).
+  La corrida completa ahora pide además los **últimos 5 de cada equipo**, solo para los que aún tienen menos de 5, en lotes de 10, buscando
+  páginas de resultados por fecha (una página trae los 10 partidos). Se aceptan rivales sin ficha (descendidos, Primera B) solo en partidos
+  ya jugados, con su nombre. Dos corridas con Sonnet (≈ 8 min y ≈ US$3,5 equivalentes cada una) dejaron 11 de 20 equipos con 5 o más;
+  los clubes pequeños tienen poca cobertura en la prensa permitida y el modelo descarta partidos sin día o marcador confirmados.
+- **Choques entre corridas**: si el mismo partido llega con otro día o con local y visitante al revés, y los dos ya se jugaron, se quitan
+  ambos con un aviso (5 casos en la prueba). Si uno no se ha jugado, es una reprogramación y gana el más reciente.
+- Las etiquetas de "torneos que juega" en la ficha solo cuentan partidos de los últimos 30 días o próximos.
 - **Credenciales**: nunca en el código ni en Git. Con `--motor=suscripcion` basta la sesión de Claude Code. Con `--motor=api`: `ant auth login` (CLI de Anthropic) o `ANTHROPIC_API_KEY` en `.env` (ignorado por Git).
   En GitHub Actions: un Secret.
 - **Entre torneos** la tabla queda en `null` y la web muestra el aviso (`entreTorneos`). Hoy (dic 2026) la tabla real incluye a Chicó y Jaguares,

@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import FilaPartido from '../components/FilaPartido.astro';
-import { datos, fechaActual, claveDia, diaLargo, torneoActual, partidosSinFecha } from '../lib/datos';
+import { datos, fechaActual, claveDia, diaLargo, torneoActual, partidosSinFecha, deLaFecha } from '../lib/datos';
 import type { Partido } from '../lib/esquemas';
 
 const { din, porSlug } = await datos();
@@ -16,7 +16,7 @@ const porDia = (ps: Partido[]) => {
   return [...g.values()];
 };
 
-const liga = din.partidos.filter((p) => !p.internacional && p.fecha);
+const liga = din.partidos.filter((p) => deLaFecha(p, din));
 const numeros = [...new Set(liga.map((p) => p.fecha!))].sort((a, b) => a - b);
 const fechas = numeros.map((n) => ({ n, dias: porDia(liga.filter((p) => p.fecha === n)) }));
 const otrasFases = porDia(await partidosSinFecha());

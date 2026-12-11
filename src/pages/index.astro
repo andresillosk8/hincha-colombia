@@ -6,7 +6,7 @@ import Escudo from '../components/Escudo.astro';
 import TarjetaPartido from '../components/TarjetaPartido.astro';
 import TarjetaNoticia from '../components/TarjetaNoticia.astro';
 import TablaPosiciones from '../components/TablaPosiciones.astro';
-import { avisoEntreTorneos, torneoActual, datos, clubes, fechaActual, partidosSinFecha, proximosPartidos, nombreLado, diaLargo, hora, hace } from '../lib/datos';
+import { avisoEntreTorneos, torneoActual, datos, clubes, fechaActual, partidosSinFecha, deLaFecha, proximosPartidos, nombreLado, diaLargo, hora, hace } from '../lib/datos';
 import { foto } from '../lib/fotos';
 
 const { din, porSlug } = await datos();
@@ -14,7 +14,7 @@ const aviso = avisoEntreTorneos(din);
 const equipos = await clubes();
 const nFecha = await fechaActual();
 // Con fechas numeradas se muestra la fecha actual; en fases finales y copas, lo reciente y lo próximo.
-const partidosFecha = nFecha !== null ? din.partidos.filter((p) => !p.internacional && p.fecha === nFecha) : await partidosSinFecha();
+const partidosFecha = nFecha !== null ? din.partidos.filter((p) => deLaFecha(p, din) && p.fecha === nFecha) : await partidosSinFecha();
 const [principal, ...resto] = din.noticias;
 const destacadas = resto.slice(0, 3);
 const ultimas = resto.slice(3, 9);

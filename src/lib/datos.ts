@@ -89,7 +89,11 @@ export async function proximosPartidos(slug: string, n = 3) {
 
 /** Torneos que juega un equipo según sus partidos recientes y próximos. */
 export async function torneosDe(slug: string) {
-  const ps = [...(await ultimosPartidos(slug, 10)), ...(await proximosPartidos(slug, 10))];
+  // Solo cuenta lo jugado en los últimos 30 días: un torneo que el equipo terminó hace semanas ya no es "actual".
+  const { din } = await datos();
+  const desde = new Date(din.meta.actualizado).getTime() - 30 * 864e5;
+  const recientes = (await ultimosPartidos(slug, 10)).filter((p) => new Date(p.fechaHora).getTime() >= desde);
+  const ps = [...recientes, ...(await proximosPartidos(slug, 10))];
   return [...new Set(ps.map((p) => (p.internacional && p.fase.startsWith('Grupo') ? `${p.torneo}, ${fase(p.fase.split(',')[0])}` : p.torneo)))];
 }
 
@@ -101,10 +105,15 @@ export async function noticiasDe(slug: string, n = 6): Promise<Noticia[]> {
 /** Fecha de la liga que se está jugando: la primera con partidos pendientes. Null si no hay fechas numeradas (fases finales, copas). */
 export async function fechaActual(): Promise<number | null> {
   const { din } = await datos();
-  const liga = din.partidos.filter((p) => !p.internacional && p.fecha);
+  const liga = din.partidos.filter((p) => deLaFecha(p, din));
   if (!liga.length) return null;
   const pendiente = liga.find((p) => p.estado !== 'finalizado');
   return pendiente?.fecha ?? Math.max(...liga.map((p) => p.fecha ?? 0));
+}
+
+/** Partido de la fase de todos contra todos del torneo que se está jugando (los de torneos anteriores no cuentan). */
+export function deLaFecha(p: Partido, d: { tabla: { torneo: string } | null }): boolean {
+  return !p.internacional && !!p.fecha && !!d.tabla && p.torneo === d.tabla.torneo;
 }
 
 /** Partidos nacionales sin número de fecha (finales, cuadrangulares, Copa BetPlay, Superliga): lo reciente y lo que viene. */
@@ -112,7 +121,7 @@ export async function partidosSinFecha(diasAtras = 7) {
   const { din } = await datos();
   const desde = new Date(din.meta.actualizado).getTime() - diasAtras * 864e5;
   return din.partidos
-    .filter((p) => !p.internacional && !p.fecha && (p.estado !== 'finalizado' || new Date(p.fechaHora).getTime() >= desde))
+    .filter((p) => !p.internacional && !deLaFecha(p, din) && (p.estado !== 'finalizado' || new Date(p.fechaHora).getTime() >= desde))
     .sort((a, b) => a.fechaHora.localeCompare(b.fechaHora));
 }
 

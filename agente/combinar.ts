@@ -53,7 +53,8 @@ export function convertirPartidos(s: SalidaPartidos, avisos: string[]): Partido[
     const problema =
       p.estado === 'finalizado' && !conGoles ? 'finalizado sin marcador'
       : p.estado === 'programado' && (p.local.goles !== null || p.visitante.goles !== null) ? 'programado con goles'
-      : !p.internacional && (!p.local.equipo || !p.visitante.equipo) ? 'partido nacional con un equipo fuera de la lista'
+      : !p.internacional && !p.local.equipo && !p.visitante.equipo ? 'partido nacional sin equipos de la lista'
+      : !p.internacional && (!p.local.equipo || !p.visitante.equipo) && (p.estado !== 'finalizado' || !(p.local.equipo ? p.visitante.nombre : p.local.nombre)) ? 'rival sin ficha en un partido no jugado o sin nombre'
       : !p.local.equipo && !p.visitante.equipo ? 'ningún equipo de la lista'
       : Number.isNaN(Date.parse(p.fechaHora)) ? 'fecha inválida'
       : null;
@@ -97,6 +98,42 @@ export function convertirNoticias(s: SalidaNoticias, avisos: string[]): Noticia[
 }
 
 /** Mezcla partidos nuevos con los anteriores (por id). Los marcadores ya finalizados no se cambian sin revisión. */
+/**
+ * El mismo partido contado dos veces con datos distintos (otro día, o local y visitante al revés): mismos dos equipos y torneo,
+ * a menos de 2 días, o a menos de 4 días en la misma fase (la ida y la vuelta tienen fases distintas).
+ * Si alguno no se ha jugado, es una reprogramación y gana el de esta corrida. Si los dos ya se jugaron, no se sabe cuál es
+ * el correcto: se quitan ambos y queda un aviso (regla del proyecto: si hay duda, no se publica).
+ */
+function quitarChoques(porId: Map<string, Partido>, deEstaCorrida: Set<string>, avisos: string[]) {
+  const nombre = (l: Lado) => l.equipo ?? l.nombre ?? '?';
+  const par = (p: Partido) => [nombre(p.local), nombre(p.visitante)].sort().join('|');
+  const fase = (p: Partido) => p.fase.trim().toLowerCase();
+  const lista = [...porId.values()];
+  for (let i = 0; i < lista.length; i++) {
+    for (let j = i + 1; j < lista.length; j++) {
+      const a = lista[i];
+      const b = lista[j];
+      if (!porId.has(a.id) || !porId.has(b.id) || a.torneo !== b.torneo || par(a) !== par(b)) continue;
+      const dias = Math.abs(Date.parse(a.fechaHora) - Date.parse(b.fechaHora)) / 864e5;
+      if (!(dias < 2 || (dias < 4 && fase(a) === fase(b)))) continue;
+      if (a.estado === 'finalizado' && b.estado === 'finalizado') {
+        porId.delete(a.id);
+        porId.delete(b.id);
+        avisos.push(`Datos contradictorios del mismo partido, se quitan los dos hasta confirmarlo: ${a.id} (${a.local.goles}-${a.visitante.goles}) y ${b.id} (${b.local.goles}-${b.visitante.goles}).`);
+      } else {
+        // Si uno ya se jugó, gana ese; si ninguno, gana el de esta corrida.
+        const perdedor =
+          a.estado === 'finalizado' ? b
+          : b.estado === 'finalizado' ? a
+          : deEstaCorrida.has(a.id) && !deEstaCorrida.has(b.id) ? b
+          : a;
+        porId.delete(perdedor.id);
+        avisos.push(`Partido reprogramado o repetido, se conserva el más reciente: se quita ${perdedor.id}.`);
+      }
+    }
+  }
+}
+
 export function mezclarPartidos(anteriores: Partido[], nuevos: Partido[], ahora: Date, avisos: string[]): Partido[] {
   const porId = new Map(anteriores.map((p) => [p.id, p]));
   for (const p of nuevos) {
@@ -107,6 +144,7 @@ export function mezclarPartidos(anteriores: Partido[], nuevos: Partido[], ahora:
     }
     porId.set(p.id, p);
   }
+  quitarChoques(porId, new Set(nuevos.map((p) => p.id)), avisos);
   const limite = ahora.getTime() - RETENCION.diasPartidos * 864e5;
   const margen = ahora.getTime() - 4 * 36e5;
   return [...porId.values()]

@@ -68,8 +68,8 @@ export const TOPE_USD_POR_CORRIDA = Number(process.env.AGENTE_TOPE_USD ?? '1');
 
 /** Límites de búsquedas por tarea (eficiencia en tokens, sección 6). */
 export const BUSQUEDAS = {
-  completa: { tabla: 4, partidos: 8, noticias: 6 },
-  ligera: { tabla: 3, partidos: 5, noticias: 5 },
+  completa: { tabla: 4, partidos: 8, historial: 16, noticias: 6 },
+  ligera: { tabla: 3, partidos: 5, historial: 0, noticias: 5 },
 } as const;
 
 /** Ventana de partidos que se piden en cada corrida (días hacia atrás y hacia adelante). */

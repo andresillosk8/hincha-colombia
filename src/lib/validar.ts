@@ -52,8 +52,10 @@ export function validarCoherencia(d: DatosDinamicos, slugsValidos: Set<string>):
     if (p.estado === 'programado' && conMarcador) errores.push(`Partido ${p.id}: programado pero con marcador.`);
     if (p.estado === 'programado' && new Date(p.fechaHora) < new Date(d.meta.actualizado))
       errores.push(`Partido ${p.id}: figura como programado pero su fecha ya pasó.`);
-    if (!p.internacional && (!p.local.equipo || !p.visitante.equipo))
-      errores.push(`Partido ${p.id}: un partido nacional debe usar slugs de equipo en ambos lados.`);
+    // Un rival nacional sin ficha (descendido o de la Primera B) solo se acepta en partidos ya jugados, con su nombre.
+    const sinFicha = [p.local, p.visitante].filter((l) => !l.equipo);
+    if (!p.internacional && (sinFicha.length > 1 || (sinFicha.length === 1 && (p.estado !== 'finalizado' || !sinFicha[0].nombre))))
+      errores.push(`Partido ${p.id}: un partido nacional debe usar slugs de equipo (salvo un rival sin ficha, con nombre, en un partido ya jugado).`);
   }
 
   // Noticias: equipos conocidos e ids únicos.

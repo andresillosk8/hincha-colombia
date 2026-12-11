@@ -26,7 +26,7 @@ import { costo, ejecutarTarea, ErrorTarea, sumarUso, usoVacio, type Documento, t
 import { combinar, convertirNoticias, convertirPartidos, convertirTabla, type Registro } from './combinar.ts';
 import { EQUIPOS } from './equipos.ts';
 import { ejecutarConSuscripcion } from './suscripcion.ts';
-import { pedidoNoticias, pedidoPartidos, pedidoTabla } from './prompts.ts';
+import { pedidoHistorial, pedidoNoticias, pedidoPartidos, pedidoTabla } from './prompts.ts';
 import type { Salida, Tarea } from './salida.ts';
 
 const raiz = new URL('../', import.meta.url);
@@ -130,8 +130,28 @@ if (tareas.includes('tabla')) {
 }
 if (tareas.includes('partidos')) {
   const v = VENTANA_PARTIDOS[tipo];
+  const juntos: Salida['partidos'] = { partidos: [], notas: '' };
   const s = await tarea('partidos', pedidoPartidos(ahora, v.atras, v.adelante), b.partidos);
-  if (s) salidas.partidos = s;
+  if (s) {
+    juntos.partidos.push(...s.partidos);
+    juntos.notas += s.notas ? `${s.notas}\n` : '';
+  }
+  // Corrida completa: además, los últimos 5 partidos de cada equipo aunque sean viejos (entre torneos la ventana no alcanza).
+  // Solo los equipos a los que aún les faltan partidos en los datos actuales, para gastar menos.
+  const actuales = leerJSON<DatosDinamicos>(ruta('src/data/dinamico.json'));
+  const jugados = (s: string) =>
+    actuales.meta.muestra ? 0 : actuales.partidos.filter((p) => p.estado === 'finalizado' && (p.local.equipo === s || p.visitante.equipo === s)).length;
+  const faltan = EQUIPOS.map((e) => e.slug).filter((s) => jugados(s) < 5);
+  if (tipo === 'completa' && fuente !== 'grabado' && faltan.length) {
+    for (const g of lotes(faltan, 10)) {
+      const h = await tarea('partidos', pedidoHistorial(ahora, g), b.historial);
+      if (h) {
+        juntos.partidos.push(...h.partidos);
+        juntos.notas += h.notas ? `[últimos 5] ${h.notas}\n` : '';
+      }
+    }
+  }
+  if (juntos.partidos.length || juntos.notas) salidas.partidos = juntos;
 }
 if (tareas.includes('noticias')) {
   // Completa: los 20 equipos en 3 lotes, últimas 24 h. Ligera: un solo lote, solo lo de última hora.
