@@ -139,4 +139,13 @@ export function hace(iso: string, referencia: string) {
 /** "Fecha 15" -> "fecha 15"; respeta siglas y letras de grupo ("Grupo C" -> "grupo C"). */
 export const fase = (f: string) => (/^[A-ZÁÉÍÓÚ][a-záéíóúñ]/.test(f) ? f.charAt(0).toLowerCase() + f.slice(1) : f);
 
+/** Texto del aviso entre torneos, o null si hay un torneo en juego. */
+export function avisoEntreTorneos(d: { entreTorneos: { proximoTorneo: string; inicio: string | null } | null }): string | null {
+  const e = d.entreTorneos;
+  if (!e) return null;
+  return e.inicio
+    ? `La ${e.proximoTorneo} empieza el ${fmt({ day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(e.inicio))}.`
+    : `La ${e.proximoTorneo} aún no tiene fecha de inicio confirmada.`;
+}
+
 export const nombreResultado: Record<Resultado, string> = { G: 'Ganó', E: 'Empató', P: 'Perdió' };

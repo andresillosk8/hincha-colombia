@@ -114,9 +114,21 @@ export const Meta = z.object({
 });
 export type Meta = z.infer<typeof Meta>;
 
+/**
+ * Entre un torneo y otro (p. ej. diciembre y enero) la web no muestra tabla, solo un aviso
+ * con el próximo torneo (decidido por el dueño el 11 dic 2026). null mientras haya torneo en juego.
+ */
+export const EntreTorneos = z.object({
+  proximoTorneo: z.string().min(1),
+  /** Fecha de inicio confirmada; null si Dimayor aún no la anuncia. */
+  inicio: FechaISO.nullable(),
+});
+export type EntreTorneos = z.infer<typeof EntreTorneos>;
+
 export const DatosDinamicos = z.object({
   meta: Meta,
   tabla: Tabla,
+  entreTorneos: EntreTorneos.nullable().default(null),
   partidos: z.array(Partido),
   noticias: z.array(Noticia),
 });

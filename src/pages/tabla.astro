@@ -1,10 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import TablaPosiciones from '../components/TablaPosiciones.astro';
-import { datos, fechaHoraLarga } from '../lib/datos';
+import { avisoEntreTorneos, datos, fechaHoraLarga } from '../lib/datos';
 
 const { din, porSlug } = await datos();
 const t = din.tabla;
+const aviso = avisoEntreTorneos(din);
 ---
 
 <Base
@@ -14,15 +15,26 @@ const t = din.tabla;
 >
   <section class="wrap pt-12 pb-14">
     <h1 class="mt-0 mb-2 text-[clamp(32px,4vw,48px)] leading-[1.08] font-extrabold">Tabla de posiciones</h1>
-    <p class="mt-0 mb-7 text-[15px] text-ink2">
-      {t.torneo}. Actualizado: <time datetime={din.meta.actualizado}>{fechaHoraLarga(din.meta.actualizado)}</time>.
-    </p>
-    <TablaPosiciones filas={t.filas} porSlug={porSlug} clasifican={t.clasifican} completa titulo={`Tabla de posiciones, ${t.torneo}`} />
-    <p class="mt-2 mb-0 text-[13px] text-mute sm:hidden">Desliza la tabla de lado para ver todas las columnas.</p>
-    <p class="mt-4 mb-0 text-[13px] leading-relaxed text-mute">
-      PJ: partidos jugados · G: ganados · E: empatados · P: perdidos · GF: goles a favor · GC: goles en contra · DG: diferencia de gol · Pts: puntos.
-      Empate en puntos: se ordena por diferencia de gol y luego por goles a favor.
-    </p>
+    {
+      aviso ? (
+        <div class="card mt-6 max-w-[640px] p-6">
+          <p class="m-0 text-lg font-extrabold">Ahora no hay torneo en juego.</p>
+          <p class="mt-2 mb-0 text-[15px] leading-relaxed text-ink2">{aviso} Cuando arranque, aquí verás la tabla actualizada tres veces al día.</p>
+        </div>
+      ) : (
+        <>
+          <p class="mt-0 mb-7 text-[15px] text-ink2">
+            {t.torneo}. Actualizado: <time datetime={din.meta.actualizado}>{fechaHoraLarga(din.meta.actualizado)}</time>.
+          </p>
+          <TablaPosiciones filas={t.filas} porSlug={porSlug} clasifican={t.clasifican} completa titulo={`Tabla de posiciones, ${t.torneo}`} />
+          <p class="mt-2 mb-0 text-[13px] text-mute sm:hidden">Desliza la tabla de lado para ver todas las columnas.</p>
+          <p class="mt-4 mb-0 text-[13px] leading-relaxed text-mute">
+            PJ: partidos jugados · G: ganados · E: empatados · P: perdidos · GF: goles a favor · GC: goles en contra · DG: diferencia de gol · Pts: puntos.
+            Empate en puntos: se ordena por diferencia de gol y luego por goles a favor.
+          </p>
+        </>
+      )
+    }
   </section>
 
   <section class="bg-alt">

@@ -16,7 +16,7 @@
   },
   "identidadVerificada": false,
   "editorial": {
-    "revisado": false,
+    "revisado": true,
     "historia": "Su origen es el Cali Football Club, fundado el 23 de noviembre de 1912 por los hermanos Lalinde, uno de los clubes más antiguos del país. Hoy juega en su propio estadio, en Palmira, inaugurado en 2010.\n\nEn 1956 fue desafiliado del campeonato y quedó en quiebra; se reorganizó en 1959 como Asociación Deportivo Cali y en 1965 ganó su primera liga. En 1978 fue el primer club colombiano en jugar una final de Copa Libertadores, y volvió a disputarla en 1999.\n\nTiene 10 ligas, la última en el segundo semestre de 2021, además de una Copa Colombia (2010) y una Superliga (2014).",
     "titulos": [
       {
@@ -47,14 +47,6 @@
         "cantidad": 1,
         "anios": [
           2014
-        ]
-      },
-      {
-        "nombre": "Finales de Libertadores",
-        "cantidad": 2,
-        "anios": [
-          1978,
-          1999
         ]
       }
     ],

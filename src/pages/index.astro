@@ -6,10 +6,11 @@ import Escudo from '../components/Escudo.astro';
 import TarjetaPartido from '../components/TarjetaPartido.astro';
 import TarjetaNoticia from '../components/TarjetaNoticia.astro';
 import TablaPosiciones from '../components/TablaPosiciones.astro';
-import { datos, clubes, fechaActual, proximosPartidos, nombreLado, diaLargo, hora, hace } from '../lib/datos';
+import { avisoEntreTorneos, datos, clubes, fechaActual, proximosPartidos, nombreLado, diaLargo, hora, hace } from '../lib/datos';
 import { foto } from '../lib/fotos';
 
 const { din, porSlug } = await datos();
+const aviso = avisoEntreTorneos(din);
 const equipos = await clubes();
 const nFecha = await fechaActual();
 const partidosFecha = din.partidos.filter((p) => !p.internacional && p.fecha === nFecha);
@@ -135,9 +136,20 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
       </section>
       <section id="tabla" class="min-w-0 flex-[1_1_320px]" aria-labelledby="t-tabla">
         <h2 id="t-tabla" class="sec">Tabla de posiciones</h2>
-        <p class="sub">{din.tabla.torneo}</p>
-        <TablaPosiciones filas={din.tabla.filas} porSlug={porSlug} clasifican={din.tabla.clasifican} limite={8} titulo={`Tabla resumida, ${din.tabla.torneo}`} />
-        <a href="/tabla" class="btn-o mt-4.5">Ver la tabla completa</a>
+        {
+          aviso ? (
+            <div class="card mt-4 p-5">
+              <p class="m-0 font-extrabold">Ahora no hay torneo en juego.</p>
+              <p class="mt-1.5 mb-0 text-[15px] leading-normal text-ink2">{aviso}</p>
+            </div>
+          ) : (
+            <>
+              <p class="sub">{din.tabla.torneo}</p>
+              <TablaPosiciones filas={din.tabla.filas} porSlug={porSlug} clasifican={din.tabla.clasifican} limite={8} titulo={`Tabla resumida, ${din.tabla.torneo}`} />
+              <a href="/tabla" class="btn-o mt-4.5">Ver la tabla completa</a>
+            </>
+          )
+        }
       </section>
     </div>
   </div>

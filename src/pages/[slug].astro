@@ -41,7 +41,8 @@ const proximos = await proximosPartidos(e.slug, 3);
 const noticias = await noticiasDe(e.slug, 6);
 const torneos = await torneosDe(e.slug);
 const filaTabla = din.tabla.filas.findIndex((f) => f.equipo === e.slug);
-const fila = filaTabla >= 0 ? din.tabla.filas[filaTabla] : undefined;
+// Entre torneos no se muestra la posición ni la tabla (solo el aviso en /tabla y la portada).
+const fila = filaTabla >= 0 && !din.entreTorneos ? din.tabla.filas[filaTabla] : undefined;
 const fotoHero = foto(e.foto);
 const ed = e.editorial;
 // Borradores: en `npm run dev` se ve el texto aún sin revisar (con aviso) para que el dueño lo lea; en la construcción, nunca.

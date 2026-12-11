@@ -16,7 +16,7 @@
   },
   "identidadVerificada": false,
   "editorial": {
-    "revisado": false,
+    "revisado": true,
     "historia": "Fue fundado en Cali el 13 de febrero de 1927 y juega de local en el estadio Pascual Guerrero. Esperó más de 50 años su primera liga, que llegó en 1979 con Gabriel Ochoa Uribe como técnico.\n\nCon Ochoa ganó cinco ligas seguidas, de 1982 a 1986, un récord en Colombia, y jugó tres finales consecutivas de Copa Libertadores (1985, 1986 y 1987) y una cuarta en 1996, aunque no logró el título. Su principal trofeo internacional es la Copa Merconorte de 1999.\n\nEntre 1996 y 2013 estuvo en la Lista Clinton de Estados Unidos, lo que le cerró cuentas bancarias y patrocinios. En 2011 descendió y pasó cinco años en la Primera B; volvió en 2016 y fue campeón de nuevo en 2019 y 2020, para un total de 15 ligas.",
     "titulos": [
       {
@@ -45,16 +45,6 @@
         "cantidad": 1,
         "anios": [
           1999
-        ]
-      },
-      {
-        "nombre": "Finales de Libertadores",
-        "cantidad": 4,
-        "anios": [
-          1985,
-          1986,
-          1987,
-          1996
         ]
       }
     ],

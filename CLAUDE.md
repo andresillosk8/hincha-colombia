@@ -408,6 +408,8 @@ que el diseño pueda acomodar espacios publicitarios más adelante sin rehacerlo
 - El agente correrá en **GitHub Actions**, pero primero se construye y prueba **en local sin gastar dinero**.
 - Estilo visual: revista, modo oscuro por defecto con botón a claro, Montserrat, franja tricolor.
 - Lista blanca de fuentes **aprobada** (6.4): solo medios oficiales y serios, nada de chismes.
+- **Entre torneos** (p. ej. diciembre y enero) la web no muestra tabla, solo un aviso con el próximo torneo y su fecha de inicio
+  (11 dic 2026). El agente lo activa con `entreTorneos` en `src/data/dinamico.json` (ver `src/lib/esquemas.ts`).
 
 ## 13. Preguntas abiertas
 
@@ -462,7 +464,7 @@ Decisiones de construcción:
 - [ ] **Colores de los 20 clubes**: todos están marcados `verificados: false`. Sin colores propios aún (usan la paleta neutra): Alianza FC, Fortaleza CEIF, Internacional de Bogotá y Llaneros.
 - [ ] **Ciudad y estadio** de cada club (`identidadVerificada: false`). Falta el estadio de Fortaleza CEIF e Internacional de Bogotá. Año de fundación vacío en todos.
 - [ ] **Formato del campeonato** en `/tabla` ("¿Cómo se define el campeón?"): texto genérico, confirmar con el reglamento de Dimayor.
-- [ ] Historia, títulos e ídolos de las 21 fichas (Claude redacta con fuentes, el dueño revisa).
+- [x] Historia, títulos e ídolos de las 21 fichas (Claude redacta con fuentes, el dueño revisa). **El dueño revisó y aprobó las 20 el 11 dic 2026** (`revisado: true`). Once Caldas muestra 1961 como fundación; junto a los títulos solo van títulos ganados (sin "finales de Libertadores").
   - **Borradores listos (11 dic 2026) de las 20 fichas** (19 clubes + Selección; `por-definir` no tiene), con `revisado: false`.
     Fuente principal: Wikipedia en español, más sitios oficiales y prensa de la lista blanca. Los clubes pequeños (Fortaleza, Llaneros,
     Internacional, Alianza) no tienen ídolos: Wikipedia no los documenta. En `npm run dev` se ven
