@@ -17,9 +17,64 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Jugó su primer partido oficial el 10 de febrero de 1938, en los Juegos Centroamericanos y del Caribe en Panamá. Su primer Mundial fue Chile 1962, donde empató 4-4 con la Unión Soviética con un gol olímpico de Marcos Coll.\n\nDespués de 28 años volvió al Mundial en Italia 1990 con la generación de Valderrama, Higuita y Rincón, y jugó también Estados Unidos 1994 y Francia 1998. En 2001, como local, ganó su único título: la Copa América.\n\nSu mejor Mundial fue Brasil 2014, donde llegó a cuartos de final y James Rodríguez fue el goleador del torneo. Fue subcampeona de la Copa América 2024 y en el Mundial de 2026 terminó primera de su grupo y cayó por penales ante Suiza en octavos de final.",
+    "titulos": [
+      {
+        "nombre": "Copa América",
+        "cantidad": 1,
+        "anios": [
+          2001
+        ]
+      },
+      {
+        "nombre": "Mundiales jugados",
+        "cantidad": 7,
+        "anios": [
+          1962,
+          1990,
+          1994,
+          1998,
+          2014,
+          2018,
+          2026
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Carlos Valderrama",
+        "epoca": "1985–1998",
+        "texto": "El «Pibe» fue el capitán y cerebro de la generación que llevó a Colombia a los Mundiales de 1990, 1994 y 1998.",
+        "foto": null
+      },
+      {
+        "nombre": "Freddy Rincón",
+        "epoca": "1990–2001",
+        "texto": "Volante de gran despliegue, autor del recordado empate ante Alemania en el Mundial de Italia 1990.",
+        "foto": null
+      },
+      {
+        "nombre": "Radamel Falcao",
+        "epoca": "2007–2023",
+        "texto": "Máximo goleador de la historia de la Selección, con 36 goles.",
+        "foto": null
+      },
+      {
+        "nombre": "James Rodríguez",
+        "epoca": "Desde 2011",
+        "texto": "Goleador del Mundial 2014 con 6 goles, ganador del Premio Puskás por su gol a Uruguay y el jugador con más partidos en la Selección.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Selección de fútbol de Colombia",
+        "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Colombia"
+      },
+      {
+        "titulo": "Wikipedia: Copa América 2001",
+        "url": "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2001"
+      }
+    ]
   }
 }

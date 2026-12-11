@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Bogotá",
   "estadio": null,
-  "fundacion": null,
+  "fundacion": 2010,
   "escudo": "/escudos/fortaleza-ceif.svg",
   "foto": "fortaleza-ceif",
   "colores": {
@@ -17,9 +17,23 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
+    "historia": "Fue fundado en Bogotá el 15 de noviembre de 2010. Se llamó Fortaleza FC hasta 2014 y Fortaleza CEIF desde 2015 (CEIF: Centro de Entrenamiento Integrado para el Fútbol), y se ha destacado por formar jugadores jóvenes.\n\nSubió a primera en 2013, pero ha alternado entre la A y la B: jugó en primera en 2014 y 2016, y desde 2024 está de nuevo en la máxima categoría tras ganar el Torneo Finalización de la Primera B en 2023.",
+    "titulos": [
+      {
+        "nombre": "Títulos de Primera B",
+        "cantidad": 2,
+        "anios": [
+          2013,
+          2023
+        ]
+      }
+    ],
     "idolos": [],
-    "fuentes": []
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Fortaleza Fútbol Club",
+        "url": "https://es.wikipedia.org/wiki/Fortaleza_F%C3%BAtbol_Club"
+      }
+    ]
   }
 }

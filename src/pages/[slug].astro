@@ -47,7 +47,7 @@ const ed = e.editorial;
 // Borradores: en `npm run dev` se ve el texto aún sin revisar (con aviso) para que el dueño lo lea; en la construcción, nunca.
 const borrador = !ed.revisado && import.meta.env.DEV;
 const verEd = ed.revisado || borrador;
-const ligas = verEd ? ed.titulos.find((t) => /liga/i.test(t.nombre)) : undefined;
+const ligas = verEd ? ed.titulos.find((t) => t.nombre === 'Ligas') : undefined;
 
 const lugar = [e.ciudad, e.fundacion ? `fundado en ${e.fundacion}` : null].filter(Boolean).join(', ');
 const subtitulo = esSel

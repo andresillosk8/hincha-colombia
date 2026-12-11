@@ -463,13 +463,19 @@ Decisiones de construcción:
 - [ ] **Ciudad y estadio** de cada club (`identidadVerificada: false`). Falta el estadio de Fortaleza CEIF e Internacional de Bogotá. Año de fundación vacío en todos.
 - [ ] **Formato del campeonato** en `/tabla` ("¿Cómo se define el campeón?"): texto genérico, confirmar con el reglamento de Dimayor.
 - [ ] Historia, títulos e ídolos de las 21 fichas (Claude redacta con fuentes, el dueño revisa).
-  - **Borradores listos (11 dic 2026)**: Atlético Nacional, Millonarios y América de Cali, con `revisado: false`. En `npm run dev` se ven
+  - **Borradores listos (11 dic 2026) de las 20 fichas** (19 clubes + Selección; `por-definir` no tiene), con `revisado: false`.
+    Fuente principal: Wikipedia en español, más sitios oficiales y prensa de la lista blanca. Los clubes pequeños (Fortaleza, Llaneros,
+    Internacional, Alianza) no tienen ídolos: Wikipedia no los documenta. En `npm run dev` se ven
     con el aviso amarillo "Borrador sin revisar"; en `npm run build` no aparecen. Para publicar una ficha: el dueño revisa y se cambia a
     `revisado: true`.
-  - América juega la final de la Copa BetPlay 2026 contra Once Caldas (15 y 19 dic): si gana, sumar el título en su ficha.
+  - Finales pendientes que cambian títulos: Copa BetPlay 2026, América vs Once Caldas (15 y 19 dic); Liga 2026-II, Santa Fe vs
+    Bucaramanga (desde el 16 dic). Sumar el título al ganador.
+  - Datos de identidad que Wikipedia contradice o cambió: Águilas Doradas (¿Rionegro o Medellín, Alberto Grisales o Cincuentenario?);
+    estadio de Fortaleza (Techo o Cota); Alianza FC se llama "Alianza Valledupar" desde 2025; Fortaleza CEIF sería solo "Fortaleza" desde 2026.
+    Internacional de Bogotá: estadio de Techo confirmado (así que su foto sí es de su sede).
 - [ ] Segundo ascendido de 2027 (`por-definir`).
 - [ ] El correo de contacto personal queda escrito en `src/lib/sitio.ts`, que es público en GitHub (el dueño aprobó subirlo así el 11 dic 2026).
-- [ ] Fotos sin la sede propia: la de **Alianza FC** es de un partido suyo en Bucaramanga (no hay fotos libres de su estadio en Valledupar) y la de **Internacional de Bogotá** es del estadio de Techo (confirmar que es su sede).
+- [ ] Foto sin la sede propia: la de **Alianza FC** es de un partido suyo en Bucaramanga (no hay fotos libres de su estadio en Valledupar).
 
 ### 14.4 Próximos pasos
 1. Revisión del sitio por el dueño (`npm run dev`).

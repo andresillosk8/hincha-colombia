@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Manizales",
   "estadio": "Estadio Palogrande",
-  "fundacion": null,
+  "fundacion": 1961,
   "escudo": "/escudos/once-caldas.svg",
   "foto": "once-caldas",
   "colores": {
@@ -17,9 +17,57 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Su historia empieza con Deportes Caldas, fundado el 16 de abril de 1947 y campeón en 1950. En 1961, tras una fusión, nació Once Caldas. Juega de local en el estadio Palogrande de Manizales.\n\nTras 53 años sin liga, ganó la del primer semestre de 2003, y al año siguiente logró la mayor hazaña de su historia: la Copa Libertadores 2004 ante Boca Juniors, definida por penales en Manizales. Fue el segundo club colombiano en ganarla.\n\nSumó también las ligas de 2009 y 2010, para un total de 4.",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 4,
+        "anios": [
+          1950,
+          2003,
+          2009,
+          2010
+        ]
+      },
+      {
+        "nombre": "Copa Libertadores",
+        "cantidad": 1,
+        "anios": [
+          2004
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Juan Carlos Henao",
+        "epoca": "2004",
+        "texto": "Arquero de la Libertadores 2004: en la definición por penales de la final, Boca Juniors falló sus cobros.",
+        "foto": null
+      },
+      {
+        "nombre": "Jhon Viáfara",
+        "epoca": "2004",
+        "texto": "Volante que marcó en la final de la Copa Libertadores 2004.",
+        "foto": null
+      },
+      {
+        "nombre": "Sergio Galván Rey",
+        "epoca": "Años 2000",
+        "texto": "Delantero argentino con más de 170 goles para el club. Campeón de la Libertadores y de liga.",
+        "foto": null
+      },
+      {
+        "nombre": "Dayro Moreno",
+        "epoca": "Años 2000 a 2020",
+        "texto": "Máximo goleador de la historia del club, con más de 180 goles.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Once Caldas",
+        "url": "https://es.wikipedia.org/wiki/Once_Caldas"
+      }
+    ]
   }
 }

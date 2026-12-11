@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Armenia",
   "estadio": "Estadio Centenario",
-  "fundacion": null,
+  "fundacion": 1951,
   "escudo": "/escudos/deportes-quindio.png",
   "foto": "deportes-quindio",
   "colores": {
@@ -17,9 +17,41 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Fue fundado en Armenia el 8 de enero de 1951 a partir de un equipo argentino, el Rosario Wanders. Desde 1988 juega en el estadio Centenario.\n\nEn 1956 ganó su única liga, con figuras como Jaime «el Manco» Gutiérrez. El terremoto de 1999 dejó inservible su antiguo estadio, el San José.\n\nJugó la Copa Conmebol en 1998 y 1999. Tras varios años en la Primera B, fue campeón de esa categoría en 2026 y vuelve a la Primera A en 2027.",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 1,
+        "anios": [
+          1956
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Roberto «Benitín» Urruti",
+        "epoca": "Años cincuenta",
+        "texto": "Marcó dos goles en el primer partido de local del club, en 1951, y es su máximo goleador histórico.",
+        "foto": null
+      },
+      {
+        "nombre": "Jaime «el Manco» Gutiérrez",
+        "epoca": "Años cincuenta",
+        "texto": "Figura del equipo campeón de 1956.",
+        "foto": null
+      },
+      {
+        "nombre": "Carlos Medrano",
+        "epoca": "Años sesenta",
+        "texto": "Arquero argentino apodado «Antipenal» por la cantidad de penales que atajó.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Deportes Quindío",
+        "url": "https://es.wikipedia.org/wiki/Deportes_Quind%C3%ADo"
+      }
+    ]
   }
 }

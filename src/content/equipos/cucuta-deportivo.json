@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Cúcuta",
   "estadio": "Estadio General Santander",
-  "fundacion": null,
+  "fundacion": 1924,
   "escudo": "/escudos/cucuta-deportivo.svg",
   "foto": "cucuta-deportivo",
   "colores": {
@@ -17,9 +17,41 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Nació el 10 de septiembre de 1924 como Cúcuta Foot-ball Club y entró al profesionalismo en 1950. Juega de local en el estadio General Santander.\n\nEn el segundo semestre de 2006 ganó su única liga, y en 2007 hizo historia en la Copa Libertadores: llegó a semifinales, donde lo eliminó Boca Juniors.\n\nEn 2020 fue liquidado y Dimayor lo desafilió. Volvió a la Primera B en 2022, ganó esa categoría a finales de 2025 y regresó a primera en 2026.",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 1,
+        "anios": [
+          2006
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Rolando Serrano",
+        "epoca": "Años cincuenta y sesenta",
+        "texto": "Primer gran ídolo local; fue parte de la Selección que jugó el primer Mundial de Colombia, en 1962.",
+        "foto": null
+      },
+      {
+        "nombre": "Juan Ramón Verón",
+        "epoca": "1978",
+        "texto": "Goleador del equipo esa temporada, con 21 goles.",
+        "foto": null
+      },
+      {
+        "nombre": "Blas Pérez",
+        "epoca": "2006–2007",
+        "texto": "Delantero panameño, con goles en el título de 2006 y en la Libertadores 2007.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Cúcuta Deportivo",
+        "url": "https://es.wikipedia.org/wiki/C%C3%BAcuta_Deportivo"
+      }
+    ]
   }
 }

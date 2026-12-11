@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Pereira",
   "estadio": "Estadio Hernán Ramírez Villegas",
-  "fundacion": null,
+  "fundacion": 1944,
   "escudo": "/escudos/deportivo-pereira.svg",
   "foto": "deportivo-pereira",
   "colores": {
@@ -17,9 +17,43 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Fue fundado el 12 de febrero de 1944 y debutó en el profesionalismo en 1949. Juega de local en el estadio Hernán Ramírez Villegas, inaugurado en 1971.\n\nPasó largas temporadas entre la Primera A y la B, y en 2013 estuvo cerca de desaparecer: perdió el reconocimiento deportivo hasta que saldó sus deudas en 2014.\n\nEn el segundo semestre de 2022 ganó su primera liga, en penales ante el Independiente Medellín, y en 2023 jugó por primera vez la Copa Libertadores.",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 1,
+        "anios": [
+          2022
+        ]
+      },
+      {
+        "nombre": "Títulos de Primera B",
+        "cantidad": 2,
+        "anios": [
+          2000,
+          2019
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Harlen Castillo",
+        "epoca": "2022",
+        "texto": "Arquero que atajó dos penales en la final de 2022, la de la primera estrella.",
+        "foto": null
+      },
+      {
+        "nombre": "Leonardo Castro",
+        "epoca": "2022",
+        "texto": "Goleador del torneo del segundo semestre de 2022 con 15 goles.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Deportivo Pereira",
+        "url": "https://es.wikipedia.org/wiki/Deportivo_Pereira"
+      }
+    ]
   }
 }

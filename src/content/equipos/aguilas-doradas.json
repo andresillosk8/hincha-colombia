@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Rionegro",
   "estadio": "Estadio Alberto Grisales",
-  "fundacion": null,
+  "fundacion": 2008,
   "escudo": "/escudos/aguilas-doradas.png",
   "foto": "aguilas-doradas",
   "colores": {
@@ -17,9 +17,35 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Es un club joven: nació el 16 de julio de 2008 en Itagüí como Itagüí Ditaires, y desde entonces ha cambiado de nombre y de sede varias veces, con pasos por Pereira y Rionegro.\n\nEn 2010 ganó la Primera B y fue el primer club de esa categoría en llegar a una final de Copa Colombia, que perdió con el Deportivo Cali. Debutó en primera en 2011.\n\nEn 2013 llegó a los cuartos de final de la Copa Sudamericana, su mejor resultado internacional.",
+    "titulos": [
+      {
+        "nombre": "Títulos de Primera B",
+        "cantidad": 1,
+        "anios": [
+          2010
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Jorge Aguirre",
+        "epoca": "2013",
+        "texto": "Goleador del equipo que llegó a los cuartos de final de la Copa Sudamericana.",
+        "foto": null
+      },
+      {
+        "nombre": "Lionard Pajoy",
+        "epoca": "2011",
+        "texto": "Marcó 10 goles en el segundo semestre de 2011, el primer año en primera.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Águilas Doradas",
+        "url": "https://es.wikipedia.org/wiki/%C3%81guilas_Doradas"
+      }
+    ]
   }
 }

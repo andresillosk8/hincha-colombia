@@ -3,7 +3,7 @@
   "nombreCorto": "Internacional",
   "tipo": "club",
   "ciudad": "Bogotá",
-  "estadio": null,
+  "estadio": "Estadio Metropolitano de Techo",
   "fundacion": null,
   "escudo": "/escudos/internacional-de-bogota.png",
   "foto": "internacional-de-bogota",
@@ -17,9 +17,26 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
+    "historia": "Es el heredero de La Equidad, el club bogotano que en 2008 ganó la Copa Colombia. En 2025 un grupo inversor estadounidense compró el equipo, y el 10 de diciembre de ese año nació como Internacional de Bogotá.\n\nDebutó en enero de 2026 y juega de local en el estadio Metropolitano de Techo. En su primer año llegó a las semifinales de la Copa Colombia.",
+    "titulos": [
+      {
+        "nombre": "Copa Colombia (como La Equidad)",
+        "cantidad": 1,
+        "anios": [
+          2008
+        ]
+      }
+    ],
     "idolos": [],
-    "fuentes": []
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Internacional de Bogotá",
+        "url": "https://es.wikipedia.org/wiki/Internacional_de_Bogot%C3%A1"
+      },
+      {
+        "titulo": "Wikipedia: Club Deportivo La Equidad",
+        "url": "https://es.wikipedia.org/wiki/Club_Deportivo_La_Equidad"
+      }
+    ]
   }
 }

@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Barranquilla",
   "estadio": "Estadio Metropolitano Roberto Meléndez",
-  "fundacion": null,
+  "fundacion": 1924,
   "escudo": "/escudos/junior.svg",
   "foto": "junior",
   "colores": {
@@ -17,9 +17,78 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Nació el 7 de agosto de 1924 en Barranquilla como Juventud Infantil, un equipo de niños de los barrios Rebolo y San Roque, y en 1929 pasó a llamarse Juventud Junior. Juega de local en el estadio Metropolitano Roberto Meléndez, inaugurado en 1986.\n\nSu primera liga llegó en 1977 y la segunda en 1980. En los noventa, con Carlos Valderrama e Iván René Valenciano, ganó las de 1993 y 1995, y en 1994 llegó a semifinales de la Copa Libertadores.\n\nEn este siglo se volvió uno de los grandes ganadores del país: suma 12 ligas, la última en el primer semestre de 2026, cuando fue bicampeón tras ganar también la de 2025-II.",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 12,
+        "anios": [
+          1977,
+          1980,
+          1993,
+          1995,
+          2004,
+          2010,
+          2011,
+          2018,
+          2019,
+          2023,
+          2025,
+          2026
+        ]
+      },
+      {
+        "nombre": "Copas Colombia",
+        "cantidad": 2,
+        "anios": [
+          2015,
+          2017
+        ]
+      },
+      {
+        "nombre": "Superligas",
+        "cantidad": 2,
+        "anios": [
+          2019,
+          2020
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Carlos Valderrama",
+        "epoca": "Años noventa",
+        "texto": "Llegó en 1993 y fue campeón en 1993 y 1995. FIFA lo incluyó entre los mejores jugadores de la historia.",
+        "foto": null
+      },
+      {
+        "nombre": "Iván René Valenciano",
+        "epoca": "Años noventa",
+        "texto": "Máximo goleador de la historia del club. Fue goleador de la liga en 1991 y 1995.",
+        "foto": null
+      },
+      {
+        "nombre": "Teófilo Gutiérrez",
+        "epoca": "Años 2000 y 2010",
+        "texto": "Llegó desconocido en 2007, fue goleador del Apertura 2009 con 16 goles y volvió años después para seguir ganando títulos.",
+        "foto": null
+      },
+      {
+        "nombre": "Sebastián Viera",
+        "epoca": "Años 2010 y 2020",
+        "texto": "Arquero uruguayo que llegó en 2011 y estuvo en la mayoría de las estrellas de esta época.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Junior de Barranquilla",
+        "url": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla"
+      },
+      {
+        "titulo": "El País: Junior, bicampeón de la Liga BetPlay 2026-I",
+        "url": "https://www.elpais.com.co/deportes/junior-es-bicampeon-de-la-liga-betplay-su-estrella-12-conquistada-en-casa-ajena-0843.html"
+      }
+    ]
   }
 }

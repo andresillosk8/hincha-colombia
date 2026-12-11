@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Pasto",
   "estadio": "Estadio Departamental Libertad",
-  "fundacion": null,
+  "fundacion": 1949,
   "escudo": "/escudos/deportivo-pasto.png",
   "foto": "deportivo-pasto",
   "colores": {
@@ -17,9 +17,41 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Fue fundado el 12 de octubre de 1949 con el nombre de Oro Rojo y juega de local en el estadio Departamental Libertad.\n\nSubió a la Primera A el 8 de diciembre de 1998, al vencer 2-1 a Itagüí Ditaires en el Libertad, con un plantel que la afición recuerda con cariño.\n\nEn el primer semestre de 2006 ganó su única liga, la primera de un club ascendido desde la Primera B, y en 2007 jugó la Copa Libertadores. Fue subcampeón de la Copa Colombia en 2009 y 2012.",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 1,
+        "anios": [
+          2006
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "César Zape",
+        "epoca": "1998",
+        "texto": "Arquero del equipo que consiguió el ascenso a la Primera A.",
+        "foto": null
+      },
+      {
+        "nombre": "Julio Romaña",
+        "epoca": "1998",
+        "texto": "Defensa y capitán del ascenso de 1998.",
+        "foto": null
+      },
+      {
+        "nombre": "Óscar Echeverry",
+        "epoca": "1998",
+        "texto": "Goleador de la campaña del ascenso, con 12 goles.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Deportivo Pasto",
+        "url": "https://es.wikipedia.org/wiki/Deportivo_Pasto"
+      }
+    ]
   }
 }

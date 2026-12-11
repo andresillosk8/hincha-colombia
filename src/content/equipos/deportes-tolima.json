@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Ibagué",
   "estadio": "Estadio Manuel Murillo Toro",
-  "fundacion": null,
+  "fundacion": 1954,
   "escudo": "/escudos/deportes-tolima.svg",
   "foto": "deportes-tolima",
   "colores": {
@@ -17,9 +17,57 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Sus raíces están en el Boca Juniors de Ibagué, creado en 1947; el 18 de diciembre de 1954 nació como Deportes Tolima. Juega de local en el estadio Manuel Murillo Toro.\n\nEn 1957 fue subcampeón por primera vez y en 1982 llegó a semifinales de la Copa Libertadores, su mejor resultado internacional. Esperó hasta el segundo semestre de 2003 su primera liga, con Luis Augusto «el Chiqui» García como técnico.\n\nDespués ganó las ligas de 2018-I y 2021-I, la Copa Colombia 2014 y la Superliga 2022. También ha sido subcampeón diez veces, la última a finales de 2025.",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 3,
+        "anios": [
+          2003,
+          2018,
+          2021
+        ]
+      },
+      {
+        "nombre": "Copa Colombia",
+        "cantidad": 1,
+        "anios": [
+          2014
+        ]
+      },
+      {
+        "nombre": "Superliga",
+        "cantidad": 1,
+        "anios": [
+          2022
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Marcos Coll",
+        "epoca": "1956–1959 y 1965–1969",
+        "texto": "Ocho temporadas en el club. Con la Selección marcó el primer gol olímpico de la historia de los Mundiales, ante la Unión Soviética en 1962.",
+        "foto": null
+      },
+      {
+        "nombre": "Luis Augusto «el Chiqui» García",
+        "epoca": "Jugador y técnico",
+        "texto": "Jugó en el club hasta 1975 y, como técnico, le dio su primera liga en 2003.",
+        "foto": null
+      },
+      {
+        "nombre": "Jorge Luis Bernal",
+        "epoca": "Años setenta",
+        "texto": "Jugó en 1977 y 1978 y años después volvió como técnico.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Club Deportes Tolima",
+        "url": "https://es.wikipedia.org/wiki/Club_Deportes_Tolima"
+      }
+    ]
   }
 }
