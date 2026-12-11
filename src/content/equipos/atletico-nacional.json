@@ -1,0 +1,25 @@
+{
+  "nombre": "Atlético Nacional",
+  "nombreCorto": "Nacional",
+  "tipo": "club",
+  "ciudad": "Medellín",
+  "estadio": "Estadio Atanasio Girardot",
+  "fundacion": null,
+  "escudo": "/escudos/atletico-nacional.svg",
+  "foto": "atletico-nacional",
+  "colores": {
+    "principal": "#00843D",
+    "oscuro": "#004D24",
+    "secundario": "#FFFFFF",
+    "acento": "#4ADE80",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

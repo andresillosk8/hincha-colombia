@@ -1,0 +1,25 @@
+{
+  "nombre": "Águilas Doradas",
+  "nombreCorto": "Águilas",
+  "tipo": "club",
+  "ciudad": "Rionegro",
+  "estadio": "Estadio Alberto Grisales",
+  "fundacion": null,
+  "escudo": "/escudos/aguilas-doradas.png",
+  "foto": "aguilas-doradas",
+  "colores": {
+    "principal": "#7A5C00",
+    "oscuro": "#3D2E00",
+    "secundario": "#F2C200",
+    "acento": "#F5C842",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

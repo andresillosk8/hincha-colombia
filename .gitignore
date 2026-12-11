@@ -16,3 +16,9 @@ logs/
 .DS_Store
 Thumbs.db
 .claude/settings.local.json
+
+# Firebase (caché local)
+.firebase/
+
+# Fotos candidatas (se revisan en local, no se suben)
+fotos-candidatas/

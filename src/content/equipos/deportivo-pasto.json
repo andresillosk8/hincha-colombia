@@ -1,0 +1,25 @@
+{
+  "nombre": "Deportivo Pasto",
+  "nombreCorto": "Pasto",
+  "tipo": "club",
+  "ciudad": "Pasto",
+  "estadio": "Estadio Departamental Libertad",
+  "fundacion": null,
+  "escudo": "/escudos/deportivo-pasto.png",
+  "foto": "deportivo-pasto",
+  "colores": {
+    "principal": "#B30F27",
+    "oscuro": "#5C0714",
+    "secundario": "#FCD116",
+    "acento": "#FF7A8A",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

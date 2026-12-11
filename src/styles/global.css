@@ -1,0 +1,257 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/montserrat';
+
+/* Modo oscuro por defecto: <html class="dark">. El botón quita o pone la clase. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------ Paleta */
+:root {
+  --bg: #ffffff;
+  --alt: #f5f6f8;
+  --card: #ffffff;
+  --ink: #12151a;
+  --ink2: #4a515c;
+  --mute: #6b7380;
+  --soft: #eef0f3;
+  --line: #e5e8ec;
+  --sh: 0 8px 24px rgba(18, 21, 26, 0.09);
+  --foot: #f2f3f5;
+  --band: #0a2a66;
+  --ph1: #3a4656;
+  --ph2: #1a2029;
+  --amarillo: #fcd116;
+  --azul: #003893;
+  --rojo: #ce1126;
+  --gano: #1f7a45;
+  --perdio: #ce1126;
+  color-scheme: light;
+}
+.dark {
+  --bg: #0e1116;
+  --alt: #131820;
+  --card: #1a2029;
+  --ink: #f2f4f7;
+  --ink2: #c3cad3;
+  --mute: #9aa3ae;
+  --soft: #262e39;
+  --line: #2a323d;
+  --sh: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --foot: #0a0d11;
+  --band: #0b2453;
+  --ph1: #2e3846;
+  --ph2: #151a22;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Montserrat Variable', system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-alt: var(--alt);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink2: var(--ink2);
+  --color-mute: var(--mute);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-foot: var(--foot);
+  --color-band: var(--band);
+  --color-amarillo: var(--amarillo);
+  --shadow-card: var(--sh);
+}
+
+/* ------------------------------------------------------------- Base */
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+a {
+  color: inherit;
+}
+a:focus-visible,
+button:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+h1,
+h2,
+h3 {
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+/* --------------------------------------------------------- Componentes */
+@layer components {
+  .wrap {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 20px;
+  }
+  .franja {
+    display: flex;
+    height: 5px;
+  }
+  .franja i {
+    display: block;
+  }
+  .sec {
+    margin: 0 0 6px;
+    font-size: clamp(26px, 3vw, 34px);
+    font-weight: 800;
+    line-height: 1.1;
+  }
+  .sub {
+    margin: 0 0 20px;
+    font-size: 14px;
+    color: var(--mute);
+  }
+  .card {
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: var(--sh);
+  }
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: var(--soft);
+    color: var(--ink);
+  }
+  .punto {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex: none;
+  }
+  .btn-o {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px 20px;
+    border: 2px solid var(--ink);
+    border-radius: 8px;
+  }
+  .btn-o:hover {
+    background: var(--ink);
+    color: var(--bg);
+  }
+  .btn-w {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px 20px;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    color: #fff;
+  }
+  .btn-w:hover {
+    background: #fff;
+    color: #0a2a66;
+  }
+  .btn-y {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 22px;
+    border-radius: 8px;
+    background: var(--amarillo);
+    color: #12151a;
+  }
+  .btn-y:hover {
+    filter: brightness(1.06);
+  }
+  .ttl-hover:hover .ttl {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+  /* Marcador de posición para fotos que aún no tienen licencia. */
+  .ph {
+    background: linear-gradient(150deg, var(--ph1), var(--ph2));
+    position: relative;
+    overflow: hidden;
+  }
+  .ph::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(50% 60% at 70% 20%, rgba(255, 255, 255, 0.14), transparent 70%);
+  }
+  /* Chips de resultado G / E / P */
+  .res {
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 13px;
+  }
+  .res-G {
+    background: var(--gano);
+    color: #fff;
+  }
+  .res-E {
+    background: var(--soft);
+    color: var(--ink);
+  }
+  .res-P {
+    background: var(--perdio);
+    color: #fff;
+  }
+  /* Tabla de posiciones */
+  .t {
+    border-collapse: collapse;
+    width: 100%;
+    font-variant-numeric: tabular-nums;
+  }
+  .t th,
+  .t td {
+    padding: 11px 6px;
+    font-size: 15px;
+    border-bottom: 1px solid var(--line);
+    color: inherit;
+    white-space: nowrap;
+  }
+  .t thead th {
+    font-size: 13px;
+    color: var(--mute);
+    font-weight: 600;
+  }
+  .t tbody tr:last-child td,
+  .t tbody tr:last-child th {
+    border-bottom: none;
+  }
+  .nav a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 2px;
+    border-bottom: 3px solid transparent;
+    color: var(--ink2);
+    white-space: nowrap;
+  }
+  .nav a[aria-current='page'] {
+    color: var(--ink);
+    border-bottom-color: var(--amarillo);
+  }
+  .nav a:hover {
+    color: var(--ink);
+  }
+}

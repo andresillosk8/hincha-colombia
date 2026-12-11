@@ -1,0 +1,25 @@
+{
+  "nombre": "Independiente Santa Fe",
+  "nombreCorto": "Santa Fe",
+  "tipo": "club",
+  "ciudad": "Bogotá",
+  "estadio": "Estadio El Campín",
+  "fundacion": null,
+  "escudo": "/escudos/independiente-santa-fe.svg",
+  "foto": "independiente-santa-fe",
+  "colores": {
+    "principal": "#C4001D",
+    "oscuro": "#62000E",
+    "secundario": "#FFFFFF",
+    "acento": "#FF7A8A",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "nombre": "Junior",
+  "nombreCorto": "Junior",
+  "tipo": "club",
+  "ciudad": "Barranquilla",
+  "estadio": "Estadio Metropolitano Roberto Meléndez",
+  "fundacion": null,
+  "escudo": "/escudos/junior.svg",
+  "foto": "junior",
+  "colores": {
+    "principal": "#C8102E",
+    "oscuro": "#7A0A1C",
+    "secundario": "#1D4ED8",
+    "acento": "#FF7A8A",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

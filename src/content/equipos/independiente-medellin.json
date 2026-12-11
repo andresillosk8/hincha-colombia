@@ -1,0 +1,25 @@
+{
+  "nombre": "Independiente Medellín",
+  "nombreCorto": "Medellín",
+  "tipo": "club",
+  "ciudad": "Medellín",
+  "estadio": "Estadio Atanasio Girardot",
+  "fundacion": null,
+  "escudo": "/escudos/independiente-medellin.svg",
+  "foto": "independiente-medellin",
+  "colores": {
+    "principal": "#C8102E",
+    "oscuro": "#6E0717",
+    "secundario": "#0033A0",
+    "acento": "#FF7A8A",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

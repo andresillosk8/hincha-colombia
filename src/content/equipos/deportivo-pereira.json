@@ -1,0 +1,25 @@
+{
+  "nombre": "Deportivo Pereira",
+  "nombreCorto": "Pereira",
+  "tipo": "club",
+  "ciudad": "Pereira",
+  "estadio": "Estadio Hernán Ramírez Villegas",
+  "fundacion": null,
+  "escudo": "/escudos/deportivo-pereira.svg",
+  "foto": "deportivo-pereira",
+  "colores": {
+    "principal": "#B5121B",
+    "oscuro": "#5A080D",
+    "secundario": "#FCD116",
+    "acento": "#FF6B6B",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

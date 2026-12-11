@@ -1,0 +1,25 @@
+{
+  "nombre": "Atlético Bucaramanga",
+  "nombreCorto": "Bucaramanga",
+  "tipo": "club",
+  "ciudad": "Bucaramanga",
+  "estadio": "Estadio Américo Montanini",
+  "fundacion": null,
+  "escudo": "/escudos/atletico-bucaramanga.svg",
+  "foto": "atletico-bucaramanga",
+  "colores": {
+    "principal": "#00703C",
+    "oscuro": "#003D20",
+    "secundario": "#FCD116",
+    "acento": "#5BD98A",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

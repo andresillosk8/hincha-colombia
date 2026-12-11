@@ -1,0 +1,4040 @@
+{
+  "meta": {
+    "actualizado": "2026-12-10T14:00:00.000Z",
+    "muestra": true,
+    "temporada": "2027"
+  },
+  "tabla": {
+    "torneo": "Liga BetPlay 2027-I",
+    "clasifican": 8,
+    "filas": [
+      {
+        "equipo": "atletico-nacional",
+        "pj": 15,
+        "g": 7,
+        "e": 6,
+        "p": 2,
+        "gf": 19,
+        "gc": 12,
+        "pts": 27,
+        "ultimos": [
+          "G",
+          "G",
+          "E",
+          "E",
+          "E"
+        ]
+      },
+      {
+        "equipo": "millonarios",
+        "pj": 14,
+        "g": 8,
+        "e": 3,
+        "p": 3,
+        "gf": 22,
+        "gc": 16,
+        "pts": 27,
+        "ultimos": [
+          "E",
+          "G",
+          "P",
+          "E",
+          "P"
+        ]
+      },
+      {
+        "equipo": "independiente-medellin",
+        "pj": 14,
+        "g": 7,
+        "e": 3,
+        "p": 4,
+        "gf": 22,
+        "gc": 15,
+        "pts": 24,
+        "ultimos": [
+          "G",
+          "E",
+          "E",
+          "G",
+          "P"
+        ]
+      },
+      {
+        "equipo": "once-caldas",
+        "pj": 14,
+        "g": 6,
+        "e": 5,
+        "p": 3,
+        "gf": 18,
+        "gc": 12,
+        "pts": 23,
+        "ultimos": [
+          "E",
+          "G",
+          "G",
+          "E",
+          "G"
+        ]
+      },
+      {
+        "equipo": "deportes-quindio",
+        "pj": 15,
+        "g": 7,
+        "e": 2,
+        "p": 6,
+        "gf": 19,
+        "gc": 16,
+        "pts": 23,
+        "ultimos": [
+          "P",
+          "P",
+          "G",
+          "E",
+          "P"
+        ]
+      },
+      {
+        "equipo": "fortaleza-ceif",
+        "pj": 14,
+        "g": 7,
+        "e": 2,
+        "p": 5,
+        "gf": 15,
+        "gc": 16,
+        "pts": 23,
+        "ultimos": [
+          "P",
+          "G",
+          "P",
+          "G",
+          "P"
+        ]
+      },
+      {
+        "equipo": "cucuta-deportivo",
+        "pj": 15,
+        "g": 6,
+        "e": 4,
+        "p": 5,
+        "gf": 19,
+        "gc": 17,
+        "pts": 22,
+        "ultimos": [
+          "P",
+          "G",
+          "G",
+          "G",
+          "G"
+        ]
+      },
+      {
+        "equipo": "deportivo-cali",
+        "pj": 14,
+        "g": 6,
+        "e": 3,
+        "p": 5,
+        "gf": 20,
+        "gc": 15,
+        "pts": 21,
+        "ultimos": [
+          "P",
+          "P",
+          "G",
+          "G",
+          "G"
+        ]
+      },
+      {
+        "equipo": "aguilas-doradas",
+        "pj": 15,
+        "g": 5,
+        "e": 6,
+        "p": 4,
+        "gf": 17,
+        "gc": 18,
+        "pts": 21,
+        "ultimos": [
+          "G",
+          "G",
+          "G",
+          "P",
+          "G"
+        ]
+      },
+      {
+        "equipo": "deportivo-pasto",
+        "pj": 14,
+        "g": 5,
+        "e": 4,
+        "p": 5,
+        "gf": 23,
+        "gc": 20,
+        "pts": 19,
+        "ultimos": [
+          "E",
+          "P",
+          "G",
+          "P",
+          "G"
+        ]
+      },
+      {
+        "equipo": "alianza-fc",
+        "pj": 14,
+        "g": 5,
+        "e": 3,
+        "p": 6,
+        "gf": 19,
+        "gc": 22,
+        "pts": 18,
+        "ultimos": [
+          "G",
+          "E",
+          "G",
+          "E",
+          "E"
+        ]
+      },
+      {
+        "equipo": "deportes-tolima",
+        "pj": 15,
+        "g": 4,
+        "e": 5,
+        "p": 6,
+        "gf": 29,
+        "gc": 29,
+        "pts": 17,
+        "ultimos": [
+          "G",
+          "P",
+          "P",
+          "P",
+          "P"
+        ]
+      },
+      {
+        "equipo": "junior",
+        "pj": 14,
+        "g": 4,
+        "e": 5,
+        "p": 5,
+        "gf": 12,
+        "gc": 15,
+        "pts": 17,
+        "ultimos": [
+          "E",
+          "P",
+          "P",
+          "E",
+          "E"
+        ]
+      },
+      {
+        "equipo": "america-de-cali",
+        "pj": 14,
+        "g": 3,
+        "e": 7,
+        "p": 4,
+        "gf": 17,
+        "gc": 17,
+        "pts": 16,
+        "ultimos": [
+          "E",
+          "E",
+          "G",
+          "G",
+          "P"
+        ]
+      },
+      {
+        "equipo": "deportivo-pereira",
+        "pj": 14,
+        "g": 3,
+        "e": 7,
+        "p": 4,
+        "gf": 19,
+        "gc": 21,
+        "pts": 16,
+        "ultimos": [
+          "E",
+          "E",
+          "E",
+          "P",
+          "E"
+        ]
+      },
+      {
+        "equipo": "independiente-santa-fe",
+        "pj": 14,
+        "g": 3,
+        "e": 6,
+        "p": 5,
+        "gf": 19,
+        "gc": 21,
+        "pts": 15,
+        "ultimos": [
+          "E",
+          "E",
+          "G",
+          "P",
+          "E"
+        ]
+      },
+      {
+        "equipo": "llaneros",
+        "pj": 14,
+        "g": 4,
+        "e": 3,
+        "p": 7,
+        "gf": 21,
+        "gc": 25,
+        "pts": 15,
+        "ultimos": [
+          "E",
+          "P",
+          "G",
+          "P",
+          "P"
+        ]
+      },
+      {
+        "equipo": "internacional-de-bogota",
+        "pj": 14,
+        "g": 4,
+        "e": 3,
+        "p": 7,
+        "gf": 13,
+        "gc": 20,
+        "pts": 15,
+        "ultimos": [
+          "E",
+          "G",
+          "P",
+          "E",
+          "P"
+        ]
+      },
+      {
+        "equipo": "atletico-bucaramanga",
+        "pj": 15,
+        "g": 3,
+        "e": 5,
+        "p": 7,
+        "gf": 17,
+        "gc": 24,
+        "pts": 14,
+        "ultimos": [
+          "P",
+          "E",
+          "P",
+          "P",
+          "E"
+        ]
+      },
+      {
+        "equipo": "por-definir",
+        "pj": 14,
+        "g": 3,
+        "e": 4,
+        "p": 7,
+        "gf": 17,
+        "gc": 26,
+        "pts": 13,
+        "ultimos": [
+          "P",
+          "P",
+          "P",
+          "E",
+          "E"
+        ]
+      }
+    ]
+  },
+  "partidos": [
+    {
+      "id": "liga-2027-1-f1-aguilas-doradas-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-02T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f1-alianza-fc-once-caldas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-02T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f1-america-de-cali-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-03T00:20:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f1-atletico-nacional-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-03T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f1-cucuta-deportivo-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-03T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f1-atletico-bucaramanga-llaneros",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-04T01:30:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f1-deportivo-cali-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-04T20:00:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f1-deportes-quindio-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-05T00:20:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f1-deportes-tolima-independiente-medellin",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-05T01:30:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f1-deportivo-pasto-deportivo-pereira",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 1",
+      "fecha": 1,
+      "internacional": false,
+      "fechaHora": "2026-09-05T22:10:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-once-caldas-aguilas-doradas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-09T20:00:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-millonarios-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-09T22:10:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-llaneros-alianza-fc",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-10T00:20:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-internacional-de-bogota-atletico-bucaramanga",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-10T20:00:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-independiente-santa-fe-atletico-nacional",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-10T22:10:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-junior-america-de-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-11T01:30:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-deportivo-pereira-deportes-tolima",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-11T20:00:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-independiente-medellin-cucuta-deportivo",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-12T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-fortaleza-ceif-deportes-quindio",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-12T01:30:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f2-deportivo-pasto-deportivo-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 2",
+      "fecha": 2,
+      "internacional": false,
+      "fechaHora": "2026-09-12T22:10:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-aguilas-doradas-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-16T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-once-caldas-llaneros",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-16T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-por-definir-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-17T00:20:00.000Z",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-america-de-cali-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-17T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-atletico-bucaramanga-independiente-medellin",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-17T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "goles": 4
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-alianza-fc-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-18T01:30:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-deportes-quindio-deportivo-pasto",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-18T20:00:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-atletico-nacional-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-19T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-cucuta-deportivo-deportivo-pereira",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-19T01:30:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f3-deportes-tolima-deportivo-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 3",
+      "fecha": 3,
+      "internacional": false,
+      "fechaHora": "2026-09-19T22:10:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-llaneros-aguilas-doradas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-23T20:00:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-junior-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-23T22:10:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-internacional-de-bogota-once-caldas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-24T00:20:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-independiente-medellin-alianza-fc",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-24T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-fortaleza-ceif-america-de-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-24T22:10:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-independiente-santa-fe-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-25T01:30:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-deportivo-cali-cucuta-deportivo",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-25T20:00:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-deportivo-pereira-atletico-bucaramanga",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-26T00:20:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-deportivo-pasto-atletico-nacional",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-26T01:30:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f4-deportes-tolima-deportes-quindio",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 4",
+      "fecha": 4,
+      "internacional": false,
+      "fechaHora": "2026-09-26T22:10:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-aguilas-doradas-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-09-30T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-llaneros-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-09-30T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-millonarios-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-01T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-por-definir-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-01T20:00:00.000Z",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-alianza-fc-deportivo-pereira",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-01T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-once-caldas-independiente-medellin",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-02T01:30:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-atletico-nacional-deportes-tolima",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-02T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-america-de-cali-deportivo-pasto",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-03T00:20:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-atletico-bucaramanga-deportivo-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-03T01:30:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f5-cucuta-deportivo-deportes-quindio",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 5",
+      "fecha": 5,
+      "internacional": false,
+      "fechaHora": "2026-10-03T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-internacional-de-bogota-aguilas-doradas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-07T20:00:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-independiente-santa-fe-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-07T22:10:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-independiente-medellin-llaneros",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-08T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-deportivo-pereira-once-caldas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-08T20:00:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-deportivo-pasto-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-08T22:10:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-fortaleza-ceif-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-09T01:30:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-deportes-quindio-atletico-bucaramanga",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-09T20:00:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-deportivo-cali-alianza-fc",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-10T00:20:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-deportes-tolima-america-de-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-10T01:30:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f6-cucuta-deportivo-atletico-nacional",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 6",
+      "fecha": 6,
+      "internacional": false,
+      "fechaHora": "2026-10-10T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-aguilas-doradas-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-14T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-internacional-de-bogota-independiente-medellin",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-14T22:10:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-junior-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-15T00:20:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-millonarios-deportivo-pasto",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-15T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-once-caldas-deportivo-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-15T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-llaneros-deportivo-pereira",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-16T01:30:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "goles": 4
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-america-de-cali-cucuta-deportivo",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-16T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-por-definir-deportes-tolima",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-17T00:20:00.000Z",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-alianza-fc-deportes-quindio",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-17T01:30:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f7-atletico-bucaramanga-atletico-nacional",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 7",
+      "fecha": 7,
+      "internacional": false,
+      "fechaHora": "2026-10-17T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-independiente-medellin-aguilas-doradas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-21T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-fortaleza-ceif-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-21T22:10:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-deportivo-pereira-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-22T00:20:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-deportivo-cali-llaneros",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-22T20:00:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-deportes-tolima-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-22T22:10:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-deportivo-pasto-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-23T01:30:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-atletico-nacional-alianza-fc",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-23T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-deportes-quindio-once-caldas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-24T00:20:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-cucuta-deportivo-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-24T01:30:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f8-atletico-bucaramanga-america-de-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 8",
+      "fecha": 8,
+      "internacional": false,
+      "fechaHora": "2026-10-24T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-aguilas-doradas-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-28T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-independiente-medellin-deportivo-pereira",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-28T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-independiente-santa-fe-deportivo-pasto",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-29T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-junior-deportes-tolima",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-29T20:00:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-llaneros-deportes-quindio",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-29T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-internacional-de-bogota-deportivo-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-30T01:30:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-por-definir-atletico-bucaramanga",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-30T20:00:00.000Z",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-millonarios-cucuta-deportivo",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-31T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-once-caldas-atletico-nacional",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-31T01:30:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f9-alianza-fc-america-de-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 9",
+      "fecha": 9,
+      "internacional": false,
+      "fechaHora": "2026-10-31T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-deportivo-pereira-aguilas-doradas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-04T20:00:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-deportivo-pasto-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-04T22:10:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-deportivo-cali-independiente-medellin",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-05T00:20:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-deportes-quindio-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-05T20:00:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-cucuta-deportivo-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-05T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-deportes-tolima-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-06T01:30:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-america-de-cali-once-caldas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-06T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-atletico-nacional-llaneros",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-07T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-atletico-bucaramanga-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-07T01:30:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f10-alianza-fc-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 10",
+      "fecha": 10,
+      "internacional": false,
+      "fechaHora": "2026-11-07T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-aguilas-doradas-deportivo-pasto",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-11T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-deportivo-pereira-deportivo-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-11T22:10:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "goles": 4
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-fortaleza-ceif-deportes-tolima",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-12T00:20:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-independiente-santa-fe-cucuta-deportivo",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-12T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-internacional-de-bogota-atletico-nacional",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-12T22:10:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-independiente-medellin-deportes-quindio",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-13T01:30:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-millonarios-alianza-fc",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-13T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-junior-atletico-bucaramanga",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-14T00:20:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-llaneros-america-de-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-14T01:30:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f11-once-caldas-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 11",
+      "fecha": 11,
+      "internacional": false,
+      "fechaHora": "2026-11-14T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-deportivo-cali-aguilas-doradas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-18T20:00:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-deportes-tolima-deportivo-pasto",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-18T22:10:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-deportes-quindio-deportivo-pereira",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-19T00:20:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-atletico-nacional-independiente-medellin",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-19T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-atletico-bucaramanga-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-19T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-cucuta-deportivo-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-20T01:30:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "goles": 0
+      }
+    },
+    {
+      "id": "sel-muestra-1",
+      "torneo": "Amistoso internacional",
+      "fase": "Fecha FIFA",
+      "internacional": true,
+      "fechaHora": "2026-11-20T14:00:00.000Z",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "seleccion-colombia",
+        "goles": 1
+      },
+      "visitante": {
+        "nombre": "[Selección rival]",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-por-definir-llaneros",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-20T20:00:00.000Z",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "llaneros",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-america-de-cali-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-21T00:20:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-alianza-fc-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-21T01:30:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f12-once-caldas-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 12",
+      "fecha": 12,
+      "internacional": false,
+      "fechaHora": "2026-11-21T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-aguilas-doradas-deportes-tolima",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-25T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-deportivo-cali-deportes-quindio",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-25T22:10:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportes-quindio",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-deportivo-pasto-cucuta-deportivo",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-26T00:20:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-fortaleza-ceif-atletico-bucaramanga",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-26T20:00:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-independiente-medellin-america-de-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-26T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-deportivo-pereira-atletico-nacional",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-27T01:30:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-junior-once-caldas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-27T20:00:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "junior",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "once-caldas",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-independiente-santa-fe-alianza-fc",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-28T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-santa-fe",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-internacional-de-bogota-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-28T01:30:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "por-definir",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f13-llaneros-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 13",
+      "fecha": 13,
+      "internacional": false,
+      "fechaHora": "2026-11-28T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-deportes-quindio-aguilas-doradas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-02T20:00:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-cucuta-deportivo-deportes-tolima",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-02T22:10:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-atletico-nacional-deportivo-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-03T00:20:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-america-de-cali-deportivo-pereira",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-03T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-alianza-fc-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-03T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-atletico-bucaramanga-deportivo-pasto",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-04T01:30:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-millonarios-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-04T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "millonarios",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-por-definir-independiente-medellin",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-05T00:20:00.000Z",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "por-definir",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "goles": 3
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-once-caldas-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-05T01:30:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "once-caldas",
+        "goles": 3
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "goles": 3
+      }
+    },
+    {
+      "id": "lib-muestra-1",
+      "torneo": "Copa Libertadores",
+      "fase": "Grupo C, fecha 1",
+      "internacional": true,
+      "fechaHora": "2026-12-05T14:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-nacional",
+        "goles": 2
+      },
+      "visitante": {
+        "nombre": "[Rival internacional]",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f14-llaneros-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 14",
+      "fecha": 14,
+      "internacional": false,
+      "fechaHora": "2026-12-05T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "llaneros",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-aguilas-doradas-cucuta-deportivo",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-09T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-deportes-quindio-atletico-nacional",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-09T22:10:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-deportes-tolima-atletico-bucaramanga",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-10T00:20:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 4
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-deportivo-pasto-alianza-fc",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-10T20:00:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pasto"
+      },
+      "visitante": {
+        "equipo": "alianza-fc"
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-deportivo-pereira-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-10T22:10:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pereira"
+      },
+      "visitante": {
+        "equipo": "por-definir"
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-deportivo-cali-america-de-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-11T01:30:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-cali"
+      },
+      "visitante": {
+        "equipo": "america-de-cali"
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-independiente-santa-fe-llaneros",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-11T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-santa-fe"
+      },
+      "visitante": {
+        "equipo": "llaneros"
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-fortaleza-ceif-once-caldas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-12T00:20:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "fortaleza-ceif"
+      },
+      "visitante": {
+        "equipo": "once-caldas"
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-independiente-medellin-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-12T01:30:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-medellin"
+      },
+      "visitante": {
+        "equipo": "millonarios"
+      }
+    },
+    {
+      "id": "liga-2027-1-f15-internacional-de-bogota-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-12-12T22:10:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "internacional-de-bogota"
+      },
+      "visitante": {
+        "equipo": "junior"
+      }
+    },
+    {
+      "id": "lib-muestra-2",
+      "torneo": "Copa Libertadores",
+      "fase": "Grupo C, fecha 2",
+      "internacional": true,
+      "fechaHora": "2026-12-13T15:00:00.000Z",
+      "estado": "programado",
+      "local": {
+        "nombre": "[Rival internacional]"
+      },
+      "visitante": {
+        "equipo": "atletico-nacional"
+      }
+    },
+    {
+      "id": "sud-muestra-1",
+      "torneo": "Copa Sudamericana",
+      "fase": "Grupo F, fecha 2",
+      "internacional": true,
+      "fechaHora": "2026-12-14T16:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "millonarios"
+      },
+      "visitante": {
+        "nombre": "[Rival internacional]"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-atletico-nacional-aguilas-doradas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-16T20:00:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-nacional"
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-atletico-bucaramanga-cucuta-deportivo",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-16T22:10:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-bucaramanga"
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-america-de-cali-deportes-quindio",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-17T00:20:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "america-de-cali"
+      },
+      "visitante": {
+        "equipo": "deportes-quindio"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-por-definir-deportivo-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-17T20:00:00.000Z",
+      "estado": "programado",
+      "local": {
+        "equipo": "por-definir"
+      },
+      "visitante": {
+        "equipo": "deportivo-cali"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-once-caldas-deportivo-pasto",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-17T22:10:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "programado",
+      "local": {
+        "equipo": "once-caldas"
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-alianza-fc-deportes-tolima",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-18T01:30:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "programado",
+      "local": {
+        "equipo": "alianza-fc"
+      },
+      "visitante": {
+        "equipo": "deportes-tolima"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-junior-independiente-medellin",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-18T20:00:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "programado",
+      "local": {
+        "equipo": "junior"
+      },
+      "visitante": {
+        "equipo": "independiente-medellin"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-millonarios-deportivo-pereira",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-19T00:20:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "millonarios"
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-llaneros-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-19T01:30:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "programado",
+      "local": {
+        "equipo": "llaneros"
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif"
+      }
+    },
+    {
+      "id": "liga-2027-1-f16-internacional-de-bogota-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-12-19T22:10:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "internacional-de-bogota"
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-aguilas-doradas-atletico-bucaramanga",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-23T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "programado",
+      "local": {
+        "equipo": "aguilas-doradas"
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-atletico-nacional-america-de-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-23T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-nacional"
+      },
+      "visitante": {
+        "equipo": "america-de-cali"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-cucuta-deportivo-alianza-fc",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-24T00:20:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "programado",
+      "local": {
+        "equipo": "cucuta-deportivo"
+      },
+      "visitante": {
+        "equipo": "alianza-fc"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-deportes-tolima-once-caldas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-24T20:00:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportes-tolima"
+      },
+      "visitante": {
+        "equipo": "once-caldas"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-deportivo-cali-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-24T22:10:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-cali"
+      },
+      "visitante": {
+        "equipo": "millonarios"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-deportes-quindio-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-25T01:30:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportes-quindio"
+      },
+      "visitante": {
+        "equipo": "por-definir"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-fortaleza-ceif-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-25T20:00:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "fortaleza-ceif"
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-deportivo-pasto-llaneros",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-26T00:20:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pasto"
+      },
+      "visitante": {
+        "equipo": "llaneros"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-deportivo-pereira-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-26T01:30:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pereira"
+      },
+      "visitante": {
+        "equipo": "junior"
+      }
+    },
+    {
+      "id": "liga-2027-1-f17-independiente-medellin-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-12-26T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-medellin"
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-america-de-cali-aguilas-doradas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-30T20:00:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "america-de-cali"
+      },
+      "visitante": {
+        "equipo": "aguilas-doradas"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-alianza-fc-atletico-bucaramanga",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-30T22:10:00.000Z",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
+      "estado": "programado",
+      "local": {
+        "equipo": "alianza-fc"
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-por-definir-atletico-nacional",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-31T00:20:00.000Z",
+      "estado": "programado",
+      "local": {
+        "equipo": "por-definir"
+      },
+      "visitante": {
+        "equipo": "atletico-nacional"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-millonarios-deportes-quindio",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-31T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "millonarios"
+      },
+      "visitante": {
+        "equipo": "deportes-quindio"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-llaneros-deportes-tolima",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-12-31T22:10:00.000Z",
+      "estadio": "Estadio Bello Horizonte",
+      "ciudad": "Villavicencio",
+      "estado": "programado",
+      "local": {
+        "equipo": "llaneros"
+      },
+      "visitante": {
+        "equipo": "deportes-tolima"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-once-caldas-cucuta-deportivo",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-01T01:30:00.000Z",
+      "estadio": "Estadio Palogrande",
+      "ciudad": "Manizales",
+      "estado": "programado",
+      "local": {
+        "equipo": "once-caldas"
+      },
+      "visitante": {
+        "equipo": "cucuta-deportivo"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-independiente-santa-fe-deportivo-pereira",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-01T20:00:00.000Z",
+      "estadio": "Estadio El Campín",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-santa-fe"
+      },
+      "visitante": {
+        "equipo": "deportivo-pereira"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-junior-deportivo-cali",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-02T00:20:00.000Z",
+      "estadio": "Estadio Metropolitano Roberto Meléndez",
+      "ciudad": "Barranquilla",
+      "estado": "programado",
+      "local": {
+        "equipo": "junior"
+      },
+      "visitante": {
+        "equipo": "deportivo-cali"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-internacional-de-bogota-deportivo-pasto",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-02T01:30:00.000Z",
+      "ciudad": "Bogotá",
+      "estado": "programado",
+      "local": {
+        "equipo": "internacional-de-bogota"
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto"
+      }
+    },
+    {
+      "id": "liga-2027-1-f18-independiente-medellin-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2027-01-02T22:10:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-medellin"
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-aguilas-doradas-alianza-fc",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-06T20:00:00.000Z",
+      "estadio": "Estadio Alberto Grisales",
+      "ciudad": "Rionegro",
+      "estado": "programado",
+      "local": {
+        "equipo": "aguilas-doradas"
+      },
+      "visitante": {
+        "equipo": "alianza-fc"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-america-de-cali-por-definir",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-06T22:10:00.000Z",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "america-de-cali"
+      },
+      "visitante": {
+        "equipo": "por-definir"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-atletico-bucaramanga-once-caldas",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-07T00:20:00.000Z",
+      "estadio": "Estadio Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-bucaramanga"
+      },
+      "visitante": {
+        "equipo": "once-caldas"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-cucuta-deportivo-llaneros",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-07T20:00:00.000Z",
+      "estadio": "Estadio General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "programado",
+      "local": {
+        "equipo": "cucuta-deportivo"
+      },
+      "visitante": {
+        "equipo": "llaneros"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-deportes-quindio-junior",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-07T22:10:00.000Z",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportes-quindio"
+      },
+      "visitante": {
+        "equipo": "junior"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-atletico-nacional-millonarios",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-08T01:30:00.000Z",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-nacional"
+      },
+      "visitante": {
+        "equipo": "millonarios"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-deportivo-pasto-independiente-medellin",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-08T20:00:00.000Z",
+      "estadio": "Estadio Departamental Libertad",
+      "ciudad": "Pasto",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pasto"
+      },
+      "visitante": {
+        "equipo": "independiente-medellin"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-deportes-tolima-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-09T00:20:00.000Z",
+      "estadio": "Estadio Manuel Murillo Toro",
+      "ciudad": "Ibagué",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportes-tolima"
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-deportivo-cali-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-09T01:30:00.000Z",
+      "estadio": "Estadio Deportivo Cali (Palmira)",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-cali"
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe"
+      }
+    },
+    {
+      "id": "liga-2027-1-f19-deportivo-pereira-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2027-I",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2027-01-09T22:10:00.000Z",
+      "estadio": "Estadio Hernán Ramírez Villegas",
+      "ciudad": "Pereira",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-pereira"
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif"
+      }
+    },
+    {
+      "id": "sel-muestra-2",
+      "torneo": "Amistoso internacional",
+      "fase": "Fecha FIFA",
+      "internacional": true,
+      "fechaHora": "2027-01-19T14:00:00.000Z",
+      "estado": "programado",
+      "local": {
+        "equipo": "seleccion-colombia"
+      },
+      "visitante": {
+        "nombre": "[Selección rival]"
+      }
+    },
+    {
+      "id": "sel-muestra-3",
+      "torneo": "Amistoso internacional",
+      "fase": "Fecha FIFA",
+      "internacional": true,
+      "fechaHora": "2027-01-23T14:00:00.000Z",
+      "estado": "programado",
+      "local": {
+        "nombre": "[Selección rival]"
+      },
+      "visitante": {
+        "equipo": "seleccion-colombia"
+      }
+    }
+  ],
+  "noticias": [
+    {
+      "id": "m1",
+      "titulo": "[Titular principal de muestra sobre Millonarios]",
+      "resumen": "[Resumen breve y con palabras propias de una noticia confirmada. Dos o tres líneas como máximo.]",
+      "fuente": "[Medio de ejemplo]",
+      "url": "https://example.com/muestra/m1",
+      "fecha": "2026-12-10T13:00:00.000Z",
+      "categoria": "general",
+      "equipos": [
+        "millonarios"
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "[Atlético Nacional confirma la llegada de un jugador]",
+      "resumen": "[Resumen de un fichaje confirmado por el club. Sin rumores.]",
+      "fuente": "[Medio de ejemplo]",
+      "url": "https://example.com/muestra/m2",
+      "fecha": "2026-12-10T12:00:00.000Z",
+      "categoria": "fichaje",
+      "equipos": [
+        "atletico-nacional"
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "[La Selección Colombia anuncia su convocatoria]",
+      "resumen": "[Resumen de la lista de convocados confirmada por la FCF.]",
+      "fuente": "[Medio de ejemplo]",
+      "url": "https://example.com/muestra/m3",
+      "fecha": "2026-12-10T11:00:00.000Z",
+      "categoria": "convocatoria",
+      "equipos": [
+        "seleccion-colombia"
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "[Atlético Nacional ya conoce su grupo en la Libertadores]",
+      "resumen": "[Resumen del sorteo y de los rivales del grupo.]",
+      "fuente": "[Medio de ejemplo]",
+      "url": "https://example.com/muestra/m4",
+      "fecha": "2026-12-10T09:00:00.000Z",
+      "categoria": "copas",
+      "equipos": [
+        "atletico-nacional"
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "[América de Cali anuncia la salida de un jugador]",
+      "resumen": "[Resumen de una salida confirmada por el club.]",
+      "fuente": "[Medio de ejemplo]",
+      "url": "https://example.com/muestra/m5",
+      "fecha": "2026-12-10T06:00:00.000Z",
+      "categoria": "salida",
+      "equipos": [
+        "america-de-cali"
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "[Titular de muestra sobre Junior]",
+      "resumen": "[Resumen breve de una noticia confirmada.]",
+      "fuente": "[Medio de ejemplo]",
+      "url": "https://example.com/muestra/m6",
+      "fecha": "2026-12-09T18:00:00.000Z",
+      "categoria": "general",
+      "equipos": [
+        "junior"
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "[Titular de muestra sobre el clásico capitalino]",
+      "resumen": "[Resumen breve de una noticia confirmada.]",
+      "fuente": "[Medio de ejemplo]",
+      "url": "https://example.com/muestra/m7",
+      "fecha": "2026-12-09T12:00:00.000Z",
+      "categoria": "general",
+      "equipos": [
+        "independiente-santa-fe",
+        "millonarios"
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "[Titular de muestra sobre la Selección Colombia]",
+      "resumen": "[Resumen breve de una noticia confirmada.]",
+      "fuente": "[Medio de ejemplo]",
+      "url": "https://example.com/muestra/m8",
+      "fecha": "2026-12-09T08:00:00.000Z",
+      "categoria": "seleccion",
+      "equipos": [
+        "seleccion-colombia"
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "[Titular de muestra sobre el Deportivo Cali]",
+      "resumen": "[Resumen breve de una noticia confirmada.]",
+      "fuente": "[Medio de ejemplo]",
+      "url": "https://example.com/muestra/m9",
+      "fecha": "2026-12-08T22:00:00.000Z",
+      "categoria": "general",
+      "equipos": [
+        "deportivo-cali"
+      ]
+    }
+  ]
+}

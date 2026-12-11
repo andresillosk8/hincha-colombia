@@ -1,0 +1,68 @@
+/**
+ * Chequeos de coherencia de los datos dinámicos (CLAUDE.md, sección 6).
+ * Van más allá del esquema: revisan que los números cuadren entre sí.
+ * Devuelven la lista de problemas; una lista vacía significa datos válidos.
+ */
+import type { DatosDinamicos, Lado } from './esquemas';
+
+export function validarCoherencia(d: DatosDinamicos, slugsValidos: Set<string>): string[] {
+  const errores: string[] = [];
+  const t = d.tabla;
+
+  // Tabla: equipos únicos y conocidos.
+  const vistos = new Set<string>();
+  for (const f of t.filas) {
+    if (!slugsValidos.has(f.equipo)) errores.push(`Tabla: equipo desconocido "${f.equipo}".`);
+    if (vistos.has(f.equipo)) errores.push(`Tabla: "${f.equipo}" aparece dos veces.`);
+    vistos.add(f.equipo);
+
+    if (f.pts !== 3 * f.g + f.e)
+      errores.push(`Tabla: ${f.equipo} tiene ${f.pts} pts, pero 3×${f.g} + ${f.e} = ${3 * f.g + f.e}.`);
+    if (f.pj !== f.g + f.e + f.p)
+      errores.push(`Tabla: ${f.equipo} tiene PJ ${f.pj}, pero G+E+P = ${f.g + f.e + f.p}.`);
+    if (f.ultimos.length > Math.min(5, f.pj))
+      errores.push(`Tabla: ${f.equipo} tiene más resultados recientes que partidos jugados.`);
+  }
+
+  // Tabla ordenada: puntos de mayor a menor.
+  for (let i = 1; i < t.filas.length; i++) {
+    if (t.filas[i].pts > t.filas[i - 1].pts)
+      errores.push(`Tabla: la fila ${i + 1} (${t.filas[i].equipo}) tiene más puntos que la anterior.`);
+  }
+
+  // Goles a favor y en contra deben sumar lo mismo en toda la liga.
+  const gf = t.filas.reduce((s, f) => s + f.gf, 0);
+  const gc = t.filas.reduce((s, f) => s + f.gc, 0);
+  if (gf !== gc) errores.push(`Tabla: los goles a favor (${gf}) no suman igual que los goles en contra (${gc}).`);
+
+  // Partidos.
+  const ids = new Set<string>();
+  const revisarLado = (id: string, l: Lado) => {
+    if (l.equipo && !slugsValidos.has(l.equipo)) errores.push(`Partido ${id}: equipo desconocido "${l.equipo}".`);
+  };
+  for (const p of d.partidos) {
+    if (ids.has(p.id)) errores.push(`Partido ${p.id}: id repetido.`);
+    ids.add(p.id);
+    revisarLado(p.id, p.local);
+    revisarLado(p.id, p.visitante);
+
+    const conMarcador = p.local.goles !== undefined && p.visitante.goles !== undefined;
+    if (p.estado === 'finalizado' && !conMarcador) errores.push(`Partido ${p.id}: finalizado sin marcador.`);
+    if (p.estado === 'programado' && conMarcador) errores.push(`Partido ${p.id}: programado pero con marcador.`);
+    if (p.estado === 'programado' && new Date(p.fechaHora) < new Date(d.meta.actualizado))
+      errores.push(`Partido ${p.id}: figura como programado pero su fecha ya pasó.`);
+    if (!p.internacional && (!p.local.equipo || !p.visitante.equipo))
+      errores.push(`Partido ${p.id}: un partido nacional debe usar slugs de equipo en ambos lados.`);
+  }
+
+  // Noticias: equipos conocidos e ids únicos.
+  const idsN = new Set<string>();
+  for (const n of d.noticias) {
+    if (idsN.has(n.id)) errores.push(`Noticia ${n.id}: id repetido.`);
+    idsN.add(n.id);
+    for (const e of n.equipos)
+      if (!slugsValidos.has(e)) errores.push(`Noticia ${n.id}: equipo desconocido "${e}".`);
+  }
+
+  return errores;
+}

@@ -1,0 +1,25 @@
+{
+  "nombre": "América de Cali",
+  "nombreCorto": "América",
+  "tipo": "club",
+  "ciudad": "Cali",
+  "estadio": "Estadio Pascual Guerrero",
+  "fundacion": null,
+  "escudo": "/escudos/america-de-cali.svg",
+  "foto": "america-bucaramanga",
+  "colores": {
+    "principal": "#C8102E",
+    "oscuro": "#6E0717",
+    "secundario": "#FFFFFF",
+    "acento": "#FF7A8A",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

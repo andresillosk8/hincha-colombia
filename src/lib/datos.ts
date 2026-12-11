@@ -1,0 +1,142 @@
+/**
+ * Acceso a los datos del sitio para las páginas.
+ *
+ * - Contenido estático: colección "equipos" (src/content/equipos).
+ * - Contenido dinámico: src/data/dinamico.json, que hoy es una muestra y mañana lo
+ *   escribirá el agente. Si en el futuro los datos viven en Firestore, solo cambia
+ *   `leerDinamicos()`: las páginas no se enteran.
+ *
+ * Si los datos no cumplen el esquema o los chequeos de coherencia, la construcción
+ * se detiene y el sitio publicado sigue mostrando la última versión válida.
+ */
+import { getCollection, type CollectionEntry } from 'astro:content';
+import crudo from '../data/dinamico.json';
+import { DatosDinamicos, type Partido, type Lado, type Noticia, type Resultado } from './esquemas';
+import { validarCoherencia } from './validar';
+
+export type Equipo = CollectionEntry<'equipos'>['data'] & { slug: string };
+
+let cache: { equipos: Equipo[]; porSlug: Map<string, Equipo>; din: DatosDinamicos } | null = null;
+
+async function leerDinamicos(): Promise<unknown> {
+  return crudo;
+}
+
+export async function datos() {
+  if (cache) return cache;
+  const equipos = (await getCollection('equipos'))
+    .map((e) => ({ ...e.data, slug: e.id }))
+    .sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+  const porSlug = new Map(equipos.map((e) => [e.slug, e]));
+
+  const r = DatosDinamicos.safeParse(await leerDinamicos());
+  if (!r.success) {
+    throw new Error(`Los datos dinámicos no cumplen el esquema:\n${r.error.issues.map((i) => `- ${i.path.join('.')}: ${i.message}`).join('\n')}`);
+  }
+  const errores = validarCoherencia(r.data, new Set(porSlug.keys()));
+  if (errores.length) throw new Error(`Los datos dinámicos no son coherentes:\n- ${errores.join('\n- ')}`);
+
+  cache = { equipos, porSlug, din: r.data };
+  return cache;
+}
+
+/* ----------------------------------------------------------- Consultas */
+
+export async function clubes() {
+  return (await datos()).equipos.filter((e) => e.tipo === 'club');
+}
+
+export async function equipo(slug: string) {
+  return (await datos()).porSlug.get(slug);
+}
+
+/** Nombre a mostrar para un lado del partido (club conocido o rival extranjero). */
+export function nombreLado(l: Lado, porSlug: Map<string, Equipo>, corto = false): string {
+  const e = l.equipo ? porSlug.get(l.equipo) : undefined;
+  if (e) return corto ? e.nombreCorto : e.nombre;
+  return l.nombre ?? '';
+}
+
+export function juega(p: Partido, slug: string) {
+  return p.local.equipo === slug || p.visitante.equipo === slug;
+}
+
+export function resultadoPara(p: Partido, slug: string): Resultado | null {
+  if (p.estado !== 'finalizado') return null;
+  const local = p.local.equipo === slug;
+  const a = (local ? p.local.goles : p.visitante.goles) ?? 0;
+  const b = (local ? p.visitante.goles : p.local.goles) ?? 0;
+  return a > b ? 'G' : a === b ? 'E' : 'P';
+}
+
+/** Últimos N partidos jugados por un equipo, del más reciente al más antiguo. */
+export async function ultimosPartidos(slug: string, n = 5) {
+  const { din } = await datos();
+  return din.partidos
+    .filter((p) => juega(p, slug) && p.estado === 'finalizado')
+    .sort((a, b) => b.fechaHora.localeCompare(a.fechaHora))
+    .slice(0, n);
+}
+
+/** Próximos N partidos de un equipo. */
+export async function proximosPartidos(slug: string, n = 3) {
+  const { din } = await datos();
+  return din.partidos
+    .filter((p) => juega(p, slug) && (p.estado === 'programado' || p.estado === 'en_juego'))
+    .sort((a, b) => a.fechaHora.localeCompare(b.fechaHora))
+    .slice(0, n);
+}
+
+/** Torneos que juega un equipo según sus partidos recientes y próximos. */
+export async function torneosDe(slug: string) {
+  const ps = [...(await ultimosPartidos(slug, 10)), ...(await proximosPartidos(slug, 10))];
+  return [...new Set(ps.map((p) => (p.internacional && p.fase.startsWith('Grupo') ? `${p.torneo}, ${fase(p.fase.split(',')[0])}` : p.torneo)))];
+}
+
+export async function noticiasDe(slug: string, n = 6): Promise<Noticia[]> {
+  const { din } = await datos();
+  return din.noticias.filter((x) => x.equipos.includes(slug)).slice(0, n);
+}
+
+/** Fecha de la liga que se está jugando: la primera con partidos pendientes. */
+export async function fechaActual() {
+  const { din } = await datos();
+  const liga = din.partidos.filter((p) => !p.internacional && p.fecha);
+  const pendiente = liga.find((p) => p.estado !== 'finalizado');
+  return pendiente?.fecha ?? Math.max(...liga.map((p) => p.fecha ?? 0));
+}
+
+/* ------------------------------------------------------------- Formato */
+
+const ZONA = 'America/Bogota';
+const fmt = (o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat('es-CO', { timeZone: ZONA, ...o });
+
+/** "3:00 p. m." */
+export const hora = (iso: string) => fmt({ hour: 'numeric', minute: '2-digit' }).format(new Date(iso));
+/** "sábado 12 de diciembre" */
+export const diaLargo = (iso: string) => fmt({ weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(iso));
+/** "12 dic." */
+export const diaCorto = (iso: string) => fmt({ day: 'numeric', month: 'short' }).format(new Date(iso));
+export const diaNumero = (iso: string) => fmt({ day: 'numeric' }).format(new Date(iso));
+export const mesCorto = (iso: string) => fmt({ month: 'short' }).format(new Date(iso)).replace('.', '');
+/** Clave de agrupación por día en hora de Colombia: "2026-12-12". */
+export const claveDia = (iso: string) => fmt({ year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date(iso))
+  .filter((p) => p.type !== 'literal').map((p) => p.value).reverse().join('-');
+
+/** "10 de diciembre, 9:00 a. m." */
+export const fechaHoraLarga = (iso: string) =>
+  fmt({ day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }).format(new Date(iso));
+
+/** "Hace 2 h", "Ayer", "Hace 3 días", relativo a la última actualización. */
+export function hace(iso: string, referencia: string) {
+  const h = Math.round((new Date(referencia).getTime() - new Date(iso).getTime()) / 36e5);
+  if (h < 1) return 'Hace menos de 1 h';
+  if (h < 24) return `Hace ${h} h`;
+  const d = Math.round(h / 24);
+  return d === 1 ? 'Ayer' : `Hace ${d} días`;
+}
+
+/** "Fecha 15" -> "fecha 15"; respeta siglas y letras de grupo ("Grupo C" -> "grupo C"). */
+export const fase = (f: string) => (/^[A-ZÁÉÍÓÚ][a-záéíóúñ]/.test(f) ? f.charAt(0).toLowerCase() + f.slice(1) : f);
+
+export const nombreResultado: Record<Resultado, string> = { G: 'Ganó', E: 'Empató', P: 'Perdió' };

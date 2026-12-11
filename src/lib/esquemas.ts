@@ -1,0 +1,123 @@
+/**
+ * Esquemas de los datos dinámicos (CLAUDE.md, sección 6).
+ *
+ * Este archivo es el CONTRATO entre el agente de IA y el sitio: el agente debe
+ * producir exactamente estas estructuras, y el sitio no se construye si los
+ * datos no las cumplen. Lo comparten el sitio (Astro) y el agente (Node).
+ */
+import { z } from 'astro/zod';
+
+/** Identificador de equipo: el nombre del archivo en src/content/equipos (sin .json). */
+export const SlugEquipo = z.string().regex(/^[a-z0-9-]+$/);
+
+const FechaISO = z.iso.datetime({ offset: true });
+
+export const Resultado = z.enum(['G', 'E', 'P']);
+export type Resultado = z.infer<typeof Resultado>;
+
+/* ---------------------------------------------------------------- Tabla */
+
+export const FilaTabla = z.object({
+  equipo: SlugEquipo,
+  pj: z.number().int().min(0),
+  g: z.number().int().min(0),
+  e: z.number().int().min(0),
+  p: z.number().int().min(0),
+  gf: z.number().int().min(0),
+  gc: z.number().int().min(0),
+  pts: z.number().int().min(0),
+  /** Últimos 5 resultados, del más reciente al más antiguo. */
+  ultimos: z.array(Resultado).max(5),
+});
+export type FilaTabla = z.infer<typeof FilaTabla>;
+
+export const Tabla = z.object({
+  torneo: z.string().min(1),
+  /** Cuántos equipos clasifican a la siguiente fase (franja amarilla). */
+  clasifican: z.number().int().min(0),
+  /** Filas ya ordenadas por posición. */
+  filas: z.array(FilaTabla).length(20),
+});
+export type Tabla = z.infer<typeof Tabla>;
+
+/* ------------------------------------------------------------- Partidos */
+
+/**
+ * Un lado del partido. Si es un club colombiano de la liga o la Selección,
+ * lleva `equipo` (slug) y la web lo enlaza a su ficha. Si es un rival
+ * extranjero (Libertadores, Sudamericana, Eliminatorias), solo lleva `nombre`.
+ */
+export const Lado = z
+  .object({
+    equipo: SlugEquipo.optional(),
+    nombre: z.string().min(1).optional(),
+    goles: z.number().int().min(0).optional(),
+  })
+  .refine((l) => l.equipo || l.nombre, 'Cada lado necesita "equipo" o "nombre".');
+export type Lado = z.infer<typeof Lado>;
+
+export const EstadoPartido = z.enum(['programado', 'en_juego', 'finalizado', 'aplazado']);
+
+export const Partido = z.object({
+  id: z.string().min(1),
+  torneo: z.string().min(1),
+  /** "Fecha 15", "Cuartos de final, ida", "Grupo C, fecha 2"… */
+  fase: z.string().min(1),
+  /** Número de fecha de la liga, para agrupar en el calendario. */
+  fecha: z.number().int().positive().optional(),
+  internacional: z.boolean().default(false),
+  fechaHora: FechaISO,
+  estadio: z.string().optional(),
+  ciudad: z.string().optional(),
+  estado: EstadoPartido,
+  local: Lado,
+  visitante: Lado,
+});
+export type Partido = z.infer<typeof Partido>;
+
+/* ------------------------------------------------------------- Noticias */
+
+export const CategoriaNoticia = z.enum([
+  'general',
+  'fichaje',
+  'salida',
+  'convocatoria',
+  'copas',
+  'seleccion',
+]);
+
+export const Noticia = z.object({
+  id: z.string().min(1),
+  /** Titular con palabras propias. */
+  titulo: z.string().min(1).max(140),
+  /** Resumen breve propio: nunca copiar el artículo. */
+  resumen: z.string().min(1).max(400),
+  /** Nombre del medio o club que la confirma. */
+  fuente: z.string().min(1),
+  /** Enlace a la noticia original (debe ser de la lista blanca, sección 6.4). */
+  url: z.url(),
+  fecha: FechaISO,
+  categoria: CategoriaNoticia,
+  /** Equipos relacionados (slugs). */
+  equipos: z.array(SlugEquipo).default([]),
+});
+export type Noticia = z.infer<typeof Noticia>;
+
+/* ---------------------------------------------------------- Corrida */
+
+export const Meta = z.object({
+  /** Momento en que terminó la última corrida válida del agente. */
+  actualizado: FechaISO,
+  /** true mientras los datos sean de muestra (la web muestra un aviso). */
+  muestra: z.boolean(),
+  temporada: z.string().min(1),
+});
+export type Meta = z.infer<typeof Meta>;
+
+export const DatosDinamicos = z.object({
+  meta: Meta,
+  tabla: Tabla,
+  partidos: z.array(Partido),
+  noticias: z.array(Noticia),
+});
+export type DatosDinamicos = z.infer<typeof DatosDinamicos>;

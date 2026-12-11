@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import Escudo from '../components/Escudo.astro';
+import { clubes, equipo } from '../lib/datos';
+
+const lista = await clubes();
+const sel = (await equipo('seleccion-colombia'))!;
+---
+
+<Base
+  titulo="Equipos de la Liga BetPlay"
+  descripcion="Los 20 equipos de la Liga BetPlay y la Selección Colombia: historia, títulos, ídolos, partidos y noticias de cada uno."
+  seccion="equipos"
+>
+  <section class="wrap pt-12 pb-16">
+    <h1 class="mt-0 mb-2 text-[clamp(32px,4vw,48px)] leading-[1.08] font-extrabold">Equipos</h1>
+    <p class="mt-0 mb-8 text-[15px] text-ink2">Los 20 clubes de la Liga BetPlay, en orden alfabético.</p>
+    <ul class="m-0 grid list-none grid-cols-[repeat(auto-fill,minmax(220px,1fr))] gap-3 p-0">
+      {
+        lista.map((e) => (
+          <li>
+            <a href={`/${e.slug}`} class="card flex min-h-[76px] items-center gap-3.5 p-3.5 no-underline hover:outline-2 hover:outline-ink" style={`border-left:5px solid ${e.colores.principal}`}>
+              <Escudo src={e.escudo} nombre={e.nombre} tam={44} />
+              <span class="min-w-0">
+                <span class="block text-[15px] leading-tight font-bold">{e.nombre}</span>
+                {e.ciudad && <span class="mt-0.5 block text-[13px] text-mute">{e.ciudad}</span>}
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <h2 class="sec mt-12">Selección</h2>
+    <a href="/seleccion-colombia" class="card mt-4 inline-flex min-h-[76px] items-center gap-3.5 p-3.5 pr-6 no-underline hover:outline-2 hover:outline-ink" style="border-left:5px solid #FCD116">
+      <Escudo src={sel.escudo} nombre={sel.nombre} tam={44} />
+      <span class="text-[15px] font-bold">Selección Colombia</span>
+    </a>
+  </section>
+</Base>

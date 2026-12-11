@@ -1,0 +1,25 @@
+{
+  "nombre": "Once Caldas",
+  "nombreCorto": "Once Caldas",
+  "tipo": "club",
+  "ciudad": "Manizales",
+  "estadio": "Estadio Palogrande",
+  "fundacion": null,
+  "escudo": "/escudos/once-caldas.svg",
+  "foto": "once-caldas",
+  "colores": {
+    "principal": "#1F2328",
+    "oscuro": "#000000",
+    "secundario": "#FFFFFF",
+    "acento": "#E8ECF1",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

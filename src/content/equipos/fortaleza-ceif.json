@@ -1,0 +1,25 @@
+{
+  "nombre": "Fortaleza CEIF",
+  "nombreCorto": "Fortaleza",
+  "tipo": "club",
+  "ciudad": "Bogotá",
+  "estadio": null,
+  "fundacion": null,
+  "escudo": "/escudos/fortaleza-ceif.svg",
+  "foto": "fortaleza-ceif",
+  "colores": {
+    "principal": "#2A313B",
+    "oscuro": "#161B22",
+    "secundario": "#9AA3AE",
+    "acento": "#E8ECF1",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

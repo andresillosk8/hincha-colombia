@@ -1,12 +1,8 @@
 # Hincha Colombia — Documento de referencia del proyecto
 
-> ⚠️ **FASE ACTUAL: SOLO PLANEACIÓN Y DOCUMENTACIÓN.**
-> No se escribe código, no se instalan dependencias, no se inicializa Firebase ni ningún framework,
-> no se crea estructura de carpetas. Esto se mantiene **hasta que el dueño del proyecto diga
-> explícitamente: "ya podemos empezar a construir"**.
->
-> **Orden acordado de fases:** 1) Documentación → 2) Exploración de estilo visual en Artifacts
-> (prototipos para elegir el look de la página) → 3) Construcción.
+> **FASE ACTUAL: CONSTRUCCIÓN** (desde el 10 dic 2026, cuando el dueño dijo "ya podemos empezar a construir").
+> Orden de fases: 1) Documentación ✔ → 2) Exploración de estilo visual en Artifacts ✔ → 3) Construcción (en curso).
+> Estado de la construcción y pendientes: sección 14.
 
 ---
 
@@ -20,7 +16,7 @@
 | Dueño | Persona natural (el creador del proyecto), no una empresa |
 | Tipo | Sitio web de contenido (fichas de equipos + datos en vivo) |
 | Idioma | Español (Colombia) |
-| Estado | Documentación |
+| Estado | Construcción (sitio con datos de muestra; agente aún no construido) |
 
 ### 1.1 Dominio — verificación (9 dic 2026)
 - `hinchacolombia.co`, `hinchacolombia.com` y `hinchacolombia.com.co` **no tienen registros DNS**, lo cual
@@ -424,3 +420,69 @@ Ninguna bloquea la construcción.
    El dueño puede buscar escudos y fotos en la prensa oficial de los clubes. Cinco escudos solo están en
    Wikipedia como "uso legítimo" (ver `CREDITOS-IMAGENES.md`). (9 y 11)
 3. Modelo de IA y tope de gasto: se deciden después de la fase local, con el consumo medido. (6.1, 6.5)
+
+---
+
+## 14. Construcción
+
+### 14.1 Cómo se trabaja en local
+```
+npm install          # una vez
+npm run dev          # sitio en http://localhost:4321 con recarga automática
+npm run build        # revisa tipos, valida los datos y genera dist/
+npm run preview      # sirve dist/ para verlo como quedará publicado
+npm run muestra      # regenera los datos de muestra (fechas relativas a hoy)
+npm run colores      # verifica el contraste 4.5:1 de los colores de los clubes
+npm run fotos:buscar -- millonarios   # busca fotos libres (sin equipo = todos); hojas en fotos-candidatas/
+npm run fotos:elegir -- millonarios 3 # usa la candidata 3 en la ficha y registra el crédito
+```
+
+### 14.2 Estructura
+| Ruta | Qué es |
+|---|---|
+| `src/content/equipos/*.json` | Contenido **estático** de las 21 fichas (identidad, colores, historia, títulos, ídolos, fuentes). Lo editan Claude y el dueño; el agente no lo toca. |
+| `src/content.config.ts` | Esquema de esas fichas. |
+| `src/data/dinamico.json` | Datos **dinámicos** (tabla, partidos, noticias). Hoy es una muestra; después lo escribe el agente. |
+| `src/lib/esquemas.ts` | **Contrato** de los datos dinámicos: el agente debe producir exactamente este formato. |
+| `src/lib/validar.ts` | Chequeos de coherencia (pts = 3×G + E, PJ = G+E+P, 20 equipos, goles a favor = en contra, estados de partido…). |
+| `src/lib/datos.ts` | Carga y valida todo; consultas para las páginas. Si los datos fallan, la construcción se detiene y no se publica nada. |
+| `src/lib/fotos.ts` + `src/data/fotos.json` | Fotos (en `src/assets/fotos/`) y su crédito obligatorio. |
+| `scripts/fotos.mjs` | Buscador de fotos libres (ver 14.5). |
+| `src/pages/` | Portada, `/[equipo]` (fichas: `/millonarios`, `/seleccion-colombia`…), `/tabla`, `/calendario`, `/equipos`, `/acerca`, 404. |
+| `public/escudos/` | Escudos (de Wikimedia, ver `CREDITOS-IMAGENES.md`). |
+| `firebase.json` | Configuración de Firebase Hosting (publica `dist/`). Aún sin proyecto de Firebase creado. |
+
+Decisiones de construcción:
+- **Astro 7 + TypeScript + Tailwind 4**, sitio 100% estático. Montserrat servida desde el propio sitio (sin Google Fonts).
+- Mientras `meta.muestra` sea `true`, cada página muestra el aviso "Versión de prueba" y lleva `noindex` para que Google no indexe datos falsos.
+- Las secciones de historia, títulos e ídolos solo aparecen cuando la ficha tiene `editorial.revisado: true`. Mientras tanto se muestra "Estamos preparando la historia…".
+- Noticias sin foto: el agente no puede conseguir fotos con licencia, así que las tarjetas son de texto, con fuente y enlace.
+
+### 14.3 Pendientes de verificación (antes de publicar)
+- [ ] **Colores de los 20 clubes**: todos están marcados `verificados: false`. Sin colores propios aún (usan la paleta neutra): Alianza FC, Fortaleza CEIF, Internacional de Bogotá y Llaneros.
+- [ ] **Ciudad y estadio** de cada club (`identidadVerificada: false`). Falta el estadio de Fortaleza CEIF e Internacional de Bogotá. Año de fundación vacío en todos.
+- [ ] **Formato del campeonato** en `/tabla` ("¿Cómo se define el campeón?"): texto genérico, confirmar con el reglamento de Dimayor.
+- [ ] Historia, títulos e ídolos de las 21 fichas (Claude redacta con fuentes, el dueño revisa).
+- [ ] Segundo ascendido de 2027 (`por-definir`).
+- [ ] El correo de contacto personal queda escrito en `src/lib/sitio.ts`, que es público en GitHub (el dueño aprobó subirlo así el 11 dic 2026).
+- [ ] Fotos sin la sede propia: la de **Alianza FC** es de un partido suyo en Bucaramanga (no hay fotos libres de su estadio en Valledupar) y la de **Internacional de Bogotá** es del estadio de Techo (confirmar que es su sede).
+
+### 14.4 Próximos pasos
+1. Revisión del sitio por el dueño (`npm run dev`).
+2. Contenido editorial: empezar por Atlético Nacional, Millonarios y América de Cali.
+3. Agente de datos en local (sección 6.5), escribiendo `src/data/dinamico.json` con el esquema de `src/lib/esquemas.ts`.
+4. Crear el proyecto de Firebase y hacer la primera publicación de prueba.
+5. GitHub Actions: agente → construcción → publicación, 3 veces al día.
+
+### 14.5 Fotos (11 dic 2026)
+- Al dueño no le gustaron los recuadros grises sin foto. Ahora **las 20 fichas con equipo definido tienen foto** (estadio o hinchada).
+- Herramienta gratis, sin IA ni claves: `scripts/fotos.mjs` busca en **Wikimedia Commons** y **Openverse**. Acepta solo licencias que permiten
+  uso comercial y modificación (CC0, dominio público, CC BY, CC BY-SA), así siguen sirviendo cuando haya publicidad. Descarta logos,
+  escudos y fotos pequeñas o verticales. Arma una hoja de contactos numerada por equipo (`fotos-candidatas/`, no se sube a Git).
+- **La elección final siempre se revisa a ojo**: la búsqueda trae fotos de otros estadios con el mismo nombre (p. ej. el Centenario de
+  Montevideo en vez del de Armenia) y no detecta marcas de agua.
+- Unsplash y Pexels no tienen casi fotos de clubes colombianos y piden registrarse; Flickr entra a través de Openverse.
+- Créditos en `src/data/fotos.json` (se muestran sobre cada foto y en Acerca de) y en `CREDITOS-IMAGENES.md`.
+- Bug corregido: entre 900 y 960 px de ancho (p. ej. con zoom en el navegador) el encabezado de la ficha se partía. Ahora el cambio entre
+  escritorio y celular es exacto en 900 px.
+

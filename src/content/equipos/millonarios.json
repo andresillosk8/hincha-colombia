@@ -1,0 +1,25 @@
+{
+  "nombre": "Millonarios",
+  "nombreCorto": "Millonarios",
+  "tipo": "club",
+  "ciudad": "Bogotá",
+  "estadio": "Estadio El Campín",
+  "fundacion": null,
+  "escudo": "/escudos/millonarios.svg",
+  "foto": "campin-lateral-norte",
+  "colores": {
+    "principal": "#0033A0",
+    "oscuro": "#001A57",
+    "secundario": "#FFFFFF",
+    "acento": "#7DA8FF",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

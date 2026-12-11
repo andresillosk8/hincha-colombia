@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import TablaPosiciones from '../components/TablaPosiciones.astro';
+import { datos, fechaHoraLarga } from '../lib/datos';
+
+const { din, porSlug } = await datos();
+const t = din.tabla;
+---
+
+<Base
+  titulo={`Tabla de posiciones de la ${t.torneo}`}
+  descripcion={`Tabla de posiciones actualizada de la ${t.torneo}: puntos, partidos jugados, goles y últimos resultados de los 20 equipos.`}
+  seccion="tabla"
+>
+  <section class="wrap pt-12 pb-14">
+    <h1 class="mt-0 mb-2 text-[clamp(32px,4vw,48px)] leading-[1.08] font-extrabold">Tabla de posiciones</h1>
+    <p class="mt-0 mb-7 text-[15px] text-ink2">
+      {t.torneo}. Actualizado: <time datetime={din.meta.actualizado}>{fechaHoraLarga(din.meta.actualizado)}</time>.
+    </p>
+    <TablaPosiciones filas={t.filas} porSlug={porSlug} clasifican={t.clasifican} completa titulo={`Tabla de posiciones, ${t.torneo}`} />
+    <p class="mt-2 mb-0 text-[13px] text-mute sm:hidden">Desliza la tabla de lado para ver todas las columnas.</p>
+    <p class="mt-4 mb-0 text-[13px] leading-relaxed text-mute">
+      PJ: partidos jugados · G: ganados · E: empatados · P: perdidos · GF: goles a favor · GC: goles en contra · DG: diferencia de gol · Pts: puntos.
+      Empate en puntos: se ordena por diferencia de gol y luego por goles a favor.
+    </p>
+  </section>
+
+  <section class="bg-alt">
+    <div class="wrap pt-12 pb-14">
+      <h2 class="sec">¿Cómo se define el campeón?</h2>
+      <!-- PENDIENTE: confirmar el formato oficial de la Liga BetPlay 2027 con Dimayor antes de publicar. -->
+      <ol class="mt-5 mb-0 grid list-none gap-4 p-0 sm:grid-cols-3">
+        <li class="card p-5">
+          <span class="text-sm font-extrabold text-mute">1</span>
+          <h3 class="mt-1 mb-2 text-lg font-extrabold">Todos contra todos</h3>
+          <p class="m-0 text-[15px] leading-normal text-ink2">Los 20 equipos se enfrentan entre sí. Ganar da 3 puntos, empatar 1 y perder 0.</p>
+        </li>
+        <li class="card p-5">
+          <span class="text-sm font-extrabold text-mute">2</span>
+          <h3 class="mt-1 mb-2 text-lg font-extrabold">Los {t.clasifican} mejores siguen</h3>
+          <p class="m-0 text-[15px] leading-normal text-ink2">Los equipos en la franja amarilla pasan a la fase final del torneo.</p>
+        </li>
+        <li class="card p-5">
+          <span class="text-sm font-extrabold text-mute">3</span>
+          <h3 class="mt-1 mb-2 text-lg font-extrabold">Fase final y gran final</h3>
+          <p class="m-0 text-[15px] leading-normal text-ink2">Los clasificados juegan por grupos y los ganadores disputan la final de ida y vuelta.</p>
+        </li>
+      </ol>
+      <p class="mt-4 mb-0 text-[13px] text-mute">Formato pendiente de confirmar con el reglamento oficial de Dimayor.</p>
+    </div>
+  </section>
+</Base>

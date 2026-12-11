@@ -1,0 +1,31 @@
+---
+/**
+ * Escudo de un club, o un círculo con sus iniciales si aún no hay escudo
+ * (p. ej. rivales extranjeros o el segundo ascendido por definir).
+ */
+interface Props {
+  src?: string | null;
+  nombre: string;
+  tam?: number;
+  /** Texto alternativo; vacío si el nombre ya aparece al lado. */
+  alt?: string;
+  class?: string;
+}
+const { src, nombre, tam = 32, alt = '', class: clase = '' } = Astro.props;
+const iniciales = nombre.replace(/[[\]()]/g, '').split(' ').filter((p) => p.length > 2).slice(0, 2).map((p) => p[0]).join('').toUpperCase() || '?';
+---
+{
+  src ? (
+    <img src={src} alt={alt} width={tam} height={tam} loading="lazy" decoding="async" class:list={['shrink-0 object-contain', clase]} style={`width:${tam}px;height:${tam}px`} />
+  ) : (
+    <span
+      class:list={['inline-flex shrink-0 items-center justify-center rounded-full bg-soft font-extrabold text-mute', clase]}
+      style={`width:${tam}px;height:${tam}px;font-size:${Math.round(tam * 0.36)}px`}
+      role={alt ? 'img' : undefined}
+      aria-label={alt || undefined}
+      aria-hidden={alt ? undefined : 'true'}
+    >
+      {iniciales}
+    </span>
+  )
+}

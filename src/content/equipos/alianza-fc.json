@@ -1,0 +1,25 @@
+{
+  "nombre": "Alianza FC",
+  "nombreCorto": "Alianza",
+  "tipo": "club",
+  "ciudad": "Valledupar",
+  "estadio": "Estadio Armando Maestre Pavajeau",
+  "fundacion": null,
+  "escudo": "/escudos/alianza-fc.png",
+  "foto": "alianza-fc",
+  "colores": {
+    "principal": "#2A313B",
+    "oscuro": "#161B22",
+    "secundario": "#9AA3AE",
+    "acento": "#E8ECF1",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

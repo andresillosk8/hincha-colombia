@@ -1,0 +1,63 @@
+---
+/** Fila de partido para el calendario y las fichas: escudos, nombres, hora o marcador y estadio. */
+import type { Partido } from '../lib/esquemas';
+import type { Equipo } from '../lib/datos';
+import { nombreLado, hora, fase } from '../lib/datos';
+import Escudo from './Escudo.astro';
+
+interface Props {
+  p: Partido;
+  porSlug: Map<string, Equipo>;
+  mostrarTorneo?: boolean;
+}
+const { p, porSlug, mostrarTorneo = false } = Astro.props;
+const lados = [p.local, p.visitante].map((l) => {
+  const e = l.equipo ? porSlug.get(l.equipo) : undefined;
+  return { e, largo: nombreLado(l, porSlug), corto: nombreLado(l, porSlug, true), href: e ? `/${l.equipo}` : null };
+});
+const fin = p.estado === 'finalizado';
+const detalle = [mostrarTorneo ? `${p.torneo}, ${fase(p.fase)}` : null, p.estadio ? `${p.estadio}${p.ciudad ? `, ${p.ciudad}` : ''}` : null]
+  .filter(Boolean)
+  .join(' · ');
+---
+
+<div class="border-b border-line px-3 py-3.5 last:border-b-0 sm:px-4">
+  <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3">
+    {
+      lados.map((l, i) => {
+        const nombre = (
+          <>
+            <span class="hidden sm:inline">{l.largo}</span>
+            <span class="sm:hidden">{l.corto}</span>
+          </>
+        );
+        return (
+          <div class:list={['flex min-w-0 items-center gap-2', i === 0 && 'flex-row-reverse text-right']} style={i === 0 ? 'grid-column:1' : 'grid-column:3'}>
+            <Escudo src={l.e?.escudo} nombre={l.largo} tam={28} />
+            {l.href ? (
+              <a href={l.href} class="truncate text-[15px] font-semibold no-underline hover:underline">
+                {nombre}
+              </a>
+            ) : (
+              <span class="truncate text-[15px] font-semibold">{nombre}</span>
+            )}
+          </div>
+        );
+      })
+    }
+    <div class="min-w-[64px] text-center" style="grid-column:2;grid-row:1">
+      {
+        fin ? (
+          <span class="text-lg font-extrabold tabular-nums">
+            {p.local.goles} – {p.visitante.goles}
+          </span>
+        ) : (
+          <span class="inline-block rounded-md bg-soft px-2 py-1 text-[13px] font-bold whitespace-nowrap tabular-nums">
+            {p.estado === 'aplazado' ? 'Aplazado' : p.estado === 'en_juego' ? 'En juego' : hora(p.fechaHora)}
+          </span>
+        )
+      }
+    </div>
+  </div>
+  {detalle && <p class="mt-1.5 mb-0 text-center text-[13px] text-mute">{detalle}</p>}
+</div>

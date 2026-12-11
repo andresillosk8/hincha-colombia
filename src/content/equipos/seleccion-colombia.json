@@ -1,0 +1,25 @@
+{
+  "nombre": "Selección Colombia",
+  "nombreCorto": "Colombia",
+  "tipo": "seleccion",
+  "ciudad": null,
+  "estadio": null,
+  "fundacion": null,
+  "escudo": "/escudos/seleccion-colombia.svg",
+  "foto": "campin-seleccion",
+  "colores": {
+    "principal": "#0A2A66",
+    "oscuro": "#051634",
+    "secundario": "#FCD116",
+    "acento": "#FCD116",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

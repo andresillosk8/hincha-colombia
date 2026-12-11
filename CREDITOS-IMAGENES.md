@@ -1,22 +1,42 @@
-# Créditos y licencias de imágenes (prototipo)
+# Créditos y licencias de imágenes
 
-Imágenes usadas en el lienzo de diseño (fase 2). Todas vienen de Wikipedia / Wikimedia Commons.
+Imágenes usadas en el lienzo de diseño (fase 2) y en el sitio. Todas vienen de Wikipedia / Wikimedia Commons.
+
+**En el repositorio (10 dic 2026):** las fotos están en `src/assets/fotos/` (Astro las optimiza a WebP) y sus créditos en
+`src/lib/fotos.ts`, que también alimenta la página Acerca de. Los escudos están en `public/escudos/<equipo>`. Los de Águilas Doradas,
+Alianza FC y Deportivo Pasto son versiones PNG reducidas a 256 px (los originales pesaban entre 450 KB y 1 MB).
 Investigación del 10 dic 2026. **Antes de publicar el sitio real, revisar de nuevo cada licencia.**
 
 ## Fotografías
 
-Licencias libres: se pueden usar **dando crédito al autor** y, en las CC BY-SA, compartiendo con la misma licencia si se modifican.
+Licencias libres que permiten uso comercial y modificación: se pueden usar **dando crédito al autor** y, en las CC BY-SA,
+compartiendo con la misma licencia si se modifican. Encontradas con `npm run fotos:buscar` (Wikimedia Commons y Openverse)
+y revisadas a ojo (sin marcas de agua ni logos superpuestos). La de Deportes Tolima está recortada en horizontal (modificación permitida por CC BY-SA).
+La de Internacional de Bogotá es del estadio de Techo; confirmar que es su sede en 2027.
 
-| Foto | Autor | Licencia | Dónde se usa | Fuente |
+| Archivo (src/assets/fotos) | Autor | Licencia | Qué muestra | Fuente |
 |---|---|---|---|---|
-| Lateral Norte Estadio El Campín Millonarios vs Atlético Nacional.jpg | Futbolero | CC BY-SA 4.0 | Portada (noticia principal), calendario, ficha de Millonarios | https://commons.wikimedia.org/wiki/File:Lateral_Norte_Estadio_El_Camp%C3%ADn_Millonarios_vs_Atl%C3%A9tico_Nacional.jpg |
-| Partido Millos-Nacional.jpg | Moraleleo | CC BY-SA 4.0 | Portada y ficha (noticias) | https://commons.wikimedia.org/wiki/File:Partido_Millos-Nacional.jpg |
-| América de Cali vs Bucaramanga - Noviembre de 2024.jpg | CalinkaPF | CC BY 4.0 | Portada (miniatura y noticia), ficha de América | https://commons.wikimedia.org/wiki/File:Am%C3%A9rica_de_Cali_vs_Bucaramanga_-_Noviembre_de_2024.jpg |
-| Atanasio Girardot-Atlético Nacional-Fortaleza.jpg | User34790 | CC BY-SA 4.0 | Ficha de Atlético Nacional, tabla | https://commons.wikimedia.org/wiki/File:Atanasio_Girardot-Atl%C3%A9tico_Nacional-Fortaleza.jpg |
-| Estadio El Campin Seleccion Colombia-Caminos.jpg | StevenCard30 | CC BY-SA 4.0 | Portada (franja de la Selección y noticia) | https://commons.wikimedia.org/wiki/File:Estadio_El_Campin_Seleccion_Colombia-Caminos.jpg |
-| Estadio Metropolitano de Baranquilla 2011.jpg | Mkstillo | CC BY-SA 4.0 | Portada (noticia), ficha de Junior | https://commons.wikimedia.org/wiki/File:Estadio_Metropolitano_de_Baranquilla_2011.jpg |
-| EMELEC-INDEPENDIENTE SANTA FE - 21652030242.jpg | Medios Públicos EP | CC BY-SA 2.0 | Portada (miniatura y noticia de copas) | https://commons.wikimedia.org/wiki/File:EMELEC-INDEPENDIENTE_SANTA_FE_-_21652030242.jpg |
-| Glorioso Deportivo Cali vs Boyacá Chicó 1-11-26 05.jpg | Sahaquiel9102 | CC BY-SA 4.0 | Portada (noticia) | https://commons.wikimedia.org/wiki/File:Glorioso_Deportivo_Cali_vs_Boyac%C3%A1_Chic%C3%B3_1-11-26_05.jpg |
+| campin-lateral-norte.jpg | Futbolero | CC BY-SA 4.0 | Tribuna lateral norte del estadio El Campín llena de hinchas | https://commons.wikimedia.org/wiki/File:Lateral_Norte_Estadio_El_Camp%C3%ADn_Millonarios_vs_Atl%C3%A9tico_Nacional.jpg |
+| millos-nacional.jpg | Moraleleo | CC BY-SA 4.0 | Partido entre Millonarios y Atlético Nacional | https://commons.wikimedia.org/wiki/File:Partido_Millos-Nacional.jpg |
+| america-bucaramanga.jpg | CalinkaPF | CC BY 4.0 | Estadio Pascual Guerrero durante un partido de América de Cali | https://commons.wikimedia.org/wiki/File:Am%C3%A9rica_de_Cali_vs_Bucaramanga_-_Noviembre_de_2024.jpg |
+| campin-seleccion.jpg | StevenCard30 | CC BY-SA 4.0 | Estadio El Campín en un partido de la Selección Colombia | https://commons.wikimedia.org/wiki/File:Estadio_El_Campin_Seleccion_Colombia-Caminos.jpg |
+| aguilas-doradas.jpg | Futbolero | CC BY-SA 2.5 CO | Tribuna del estadio Alberto Grisales de Rionegro con público | https://commons.wikimedia.org/wiki/File:Estadio_Alberto_Grisales.jpg |
+| atletico-bucaramanga.jpg | Nikolaiky | CC BY-SA 4.0 | Tribuna occidental del estadio de Bucaramanga llena de hinchas de noche | https://commons.wikimedia.org/wiki/File:Estadio_Alfonso_L%C3%B3pez,_Tribuna_Occidental.jpg |
+| atletico-nacional.jpg | User34790 | CC BY-SA 4.0 | Tribuna norte del estadio Atanasio Girardot llena de hinchas de Atlético Nacional | https://commons.wikimedia.org/wiki/File:Tribuna_norte-_Atanasio_Girardot-2025-08-16.jpg |
+| cucuta-deportivo.jpg | Glorioso200 | CC BY-SA 4.0 | Partido nocturno en el estadio General Santander de Cúcuta | https://commons.wikimedia.org/wiki/File:EstadioGeneralSantander.jpg |
+| deportivo-cali.jpg | Sahaquiel9102 | CC BY-SA 4.0 | Hinchas del Deportivo Cali con bengalas verdes en su estadio | https://commons.wikimedia.org/wiki/File:Deportivo_Cali_-_millonarios_Semifinal_2015-I_18.jpg |
+| deportivo-pasto.jpg | Jhohnf | CC BY-SA 4.0 | Estadio Departamental Libertad de Pasto al atardecer | https://commons.wikimedia.org/wiki/File:Estadio_Libertad_En_Carnaval.JPG |
+| deportivo-pereira.jpg | Baiji | CC BY-SA 4.0 | Vista aérea del estadio Hernán Ramírez Villegas de Pereira | https://commons.wikimedia.org/wiki/File:EstadioPereira.jpg |
+| fortaleza-ceif.jpg | Futbolero | CC BY-SA 4.0 | Hinchas de Fortaleza CEIF con su bandera en el estadio de Techo | https://commons.wikimedia.org/wiki/File:Hinchas_Fortaleza_CEIF_en_el_Estadio_de_Techo.jpg |
+| independiente-medellin.jpg | Manuel Gomez | CC BY-SA 2.0 | Hinchada roja y azul de Independiente Medellín en el estadio Atanasio Girardot | https://commons.wikimedia.org/wiki/File:Estadio_Atanasio_Girardo,_Colombia.jpg |
+| independiente-santa-fe.jpg | Jairopaezleal00 | CC BY-SA 4.0 | Estadio El Campín iluminado en un partido de Independiente Santa Fe | https://commons.wikimedia.org/wiki/File:El_campin_santa_fe.jpg |
+| junior.jpg | Swelmy423 | CC BY-SA 4.0 | Partido nocturno en el estadio Metropolitano Roberto Meléndez de Barranquilla | https://commons.wikimedia.org/wiki/File:Estadiometropolitano2009.JPG |
+| llaneros.jpg | Mantequilloso8976 | CC BY 4.0 | Graderías y cancha de un estadio de Villavicencio | https://commons.wikimedia.org/wiki/File:Estadio_de_Villavicencio.jpg |
+| once-caldas.jpg | David Camelo | CC BY-SA 4.0 | Partido en el estadio Palogrande de Manizales | https://commons.wikimedia.org/wiki/File:Estadio_Palogrande_CRC_-_ESP_2011.jpg |
+| alianza-fc.jpg | Ángel Páez | CC BY 4.0 | Partido de Alianza FC frente a Atlético Bucaramanga | https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Bucaramanga_Vs_Alianza_F.C.jpg |
+| deportes-quindio.jpg | CamiloB4 | CC BY-SA 4.0 | Atardecer en el estadio Centenario de Armenia durante un partido del Deportes Quindío | https://commons.wikimedia.org/wiki/File:Estadio_Centenario_Quind%C3%ADo_v_Tigres.jpg |
+| internacional-de-bogota.jpg | Futbolero | CC BY-SA 4.0 | Estadio de Techo, en Bogotá, durante un partido | https://commons.wikimedia.org/wiki/File:Fortaleza_CEIF_vs_Bogot%C3%A1_FC_-_Estadio_de_Techo.jpg |
+| deportes-tolima.jpg | Futbolero Star | CC BY-SA 4.0 | Estadio Manuel Murillo Toro de Ibagué lleno de hinchas en una final | https://commons.wikimedia.org/wiki/File:Stadium_Manuel_Murillo_Toro.jpg |
 
 ## Escudos
 

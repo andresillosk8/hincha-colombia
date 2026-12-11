@@ -1,0 +1,131 @@
+---
+import Base from '../layouts/Base.astro';
+import FilaPartido from '../components/FilaPartido.astro';
+import { datos, fechaActual, claveDia, diaLargo } from '../lib/datos';
+import type { Partido } from '../lib/esquemas';
+
+const { din, porSlug } = await datos();
+const actual = await fechaActual();
+
+const porDia = (ps: Partido[]) => {
+  const g = new Map<string, Partido[]>();
+  for (const p of [...ps].sort((a, b) => a.fechaHora.localeCompare(b.fechaHora))) {
+    const k = claveDia(p.fechaHora);
+    g.set(k, [...(g.get(k) ?? []), p]);
+  }
+  return [...g.values()];
+};
+
+const liga = din.partidos.filter((p) => !p.internacional && p.fecha);
+const numeros = [...new Set(liga.map((p) => p.fecha!))].sort((a, b) => a - b);
+const fechas = numeros.map((n) => ({ n, dias: porDia(liga.filter((p) => p.fecha === n)) }));
+const internacionales = din.partidos.filter((p) => p.internacional);
+const intProximos = porDia(internacionales.filter((p) => p.estado !== 'finalizado'));
+const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finalizado')).reverse();
+---
+
+<Base
+  titulo={`Calendario y resultados de la ${din.tabla.torneo}`}
+  descripcion={`Resultados y horarios de todos los partidos de la ${din.tabla.torneo}, fecha por fecha, y los partidos internacionales de los equipos colombianos.`}
+  seccion="resultados"
+>
+  <section class="wrap pt-12 pb-14">
+    <h1 class="mt-0 mb-2 text-[clamp(32px,4vw,48px)] leading-[1.08] font-extrabold">Calendario y resultados</h1>
+    <p class="mt-0 mb-7 text-[15px] text-ink2">{din.tabla.torneo}. Horarios en hora de Colombia.</p>
+
+    <div class="mb-6 flex flex-wrap items-center gap-3" id="control-fechas" hidden>
+      <button type="button" id="fecha-ant" class="min-h-11 min-w-11 cursor-pointer rounded-lg border-2 border-ink px-3 text-lg font-bold disabled:cursor-default disabled:opacity-35" aria-label="Fecha anterior">‹</button>
+      <label class="sr-only" for="selector-fecha">Elegir fecha</label>
+      <select id="selector-fecha" class="min-h-11 cursor-pointer rounded-lg border-2 border-ink bg-bg px-3 text-base font-bold text-ink">
+        {numeros.map((n) => <option value={n} selected={n === actual}>Fecha {n}{n === actual ? ' (actual)' : ''}</option>)}
+      </select>
+      <button type="button" id="fecha-sig" class="min-h-11 min-w-11 cursor-pointer rounded-lg border-2 border-ink px-3 text-lg font-bold disabled:cursor-default disabled:opacity-35" aria-label="Fecha siguiente">›</button>
+    </div>
+
+    <div aria-live="polite">
+      {
+        fechas.map((f) => (
+          <section data-fecha={f.n} class="mb-10" aria-labelledby={`f${f.n}`}>
+            <h2 id={`f${f.n}`} class="sec">
+              Fecha {f.n}
+            </h2>
+            <div class="flex flex-col gap-5">
+              {f.dias.map((ps) => (
+                <div>
+                  <h3 class="mt-0 mb-2.5 text-[15px] font-bold tracking-normal text-ink2 first-letter:uppercase">{diaLargo(ps[0].fechaHora)}</h3>
+                  <div class="card">
+                    {ps.map((p) => (
+                      <FilaPartido p={p} porSlug={porSlug} />
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="bg-alt" aria-labelledby="t-int">
+    <div class="wrap pt-12 pb-14">
+      <h2 id="t-int" class="sec">Equipos colombianos en torneos internacionales</h2>
+      <p class="sub">Solo los partidos de los equipos colombianos y de la Selección.</p>
+      {
+        internacionales.length === 0 ? (
+          <p class="card m-0 p-5 text-sm text-mute">No hay partidos internacionales en este momento.</p>
+        ) : (
+          <div class="flex flex-wrap gap-x-10 gap-y-8">
+            {[
+              { t: 'Próximos', g: intProximos },
+              { t: 'Resultados recientes', g: intRecientes },
+            ].map((b) => (
+              <div class="min-w-0 flex-[1_1_420px]">
+                <h3 class="mt-0 mb-3 text-lg font-extrabold">{b.t}</h3>
+                {b.g.length ? (
+                  <div class="flex flex-col gap-4">
+                    {b.g.map((ps) => (
+                      <div>
+                        <h4 class="mt-0 mb-2 text-sm font-bold text-ink2 first-letter:uppercase">{diaLargo(ps[0].fechaHora)}</h4>
+                        <div class="card">
+                          {ps.map((p) => (
+                            <FilaPartido p={p} porSlug={porSlug} mostrarTorneo />
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <p class="card m-0 p-5 text-sm text-mute">Nada por ahora.</p>
+                )}
+              </div>
+            ))}
+          </div>
+        )
+      }
+    </div>
+  </section>
+</Base>
+
+<script>
+  // Sin JavaScript se ven todas las fechas; con JavaScript, una a la vez.
+  const control = document.getElementById('control-fechas')!;
+  const selector = document.getElementById('selector-fecha') as HTMLSelectElement;
+  const ant = document.getElementById('fecha-ant') as HTMLButtonElement;
+  const sig = document.getElementById('fecha-sig') as HTMLButtonElement;
+  const secciones = document.querySelectorAll<HTMLElement>('[data-fecha]');
+  const opciones = [...selector.options].map((o) => o.value);
+
+  const mostrar = (n: string) => {
+    secciones.forEach((s) => (s.hidden = s.dataset.fecha !== n));
+    selector.value = n;
+    const i = opciones.indexOf(n);
+    ant.disabled = i <= 0;
+    sig.disabled = i >= opciones.length - 1;
+  };
+  control.hidden = false;
+  mostrar(selector.value);
+  selector.addEventListener('change', () => mostrar(selector.value));
+  ant.addEventListener('click', () => mostrar(opciones[opciones.indexOf(selector.value) - 1]));
+  sig.addEventListener('click', () => mostrar(opciones[opciones.indexOf(selector.value) + 1]));
+</script>

@@ -1,0 +1,25 @@
+{
+  "nombre": "Deportes Tolima",
+  "nombreCorto": "Tolima",
+  "tipo": "club",
+  "ciudad": "Ibagué",
+  "estadio": "Estadio Manuel Murillo Toro",
+  "fundacion": null,
+  "escudo": "/escudos/deportes-tolima.svg",
+  "foto": "deportes-tolima",
+  "colores": {
+    "principal": "#7A1F2B",
+    "oscuro": "#3F0E15",
+    "secundario": "#F2B705",
+    "acento": "#FF8A9A",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

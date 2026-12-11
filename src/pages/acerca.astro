@@ -1,0 +1,142 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import { SITIO, FUENTES } from '../lib/sitio';
+import { todasLasFotos, foto } from '../lib/fotos';
+
+const portada = foto('millos-nacional')!;
+const fotos = todasLasFotos();
+const horarios = [
+  { h: '7:00 a. m.', t: 'Revisión completa: noticias y fichajes de los 21 equipos, tablas y calendario.' },
+  { h: '3:00 p. m.', t: 'Resultados de la tarde, tablas y noticias de última hora.' },
+  { h: '11:30 p. m.', t: 'Resultados de los partidos de la noche y la tabla actualizada.' },
+];
+const reglas = [
+  ['Sin rumores.', 'Un fichaje aparece solo cuando el club o un medio confiable lo confirma.'],
+  ['Siempre con fuente.', 'Cada noticia enlaza al medio o al club que la publicó.'],
+  ['Con palabras propias.', 'Resumimos; nunca copiamos artículos completos.'],
+  ['Imparciales.', 'Ningún equipo tiene más espacio ni mejor trato que otro.'],
+];
+---
+
+<Base
+  titulo="Acerca de Hincha Colombia"
+  descripcion="Qué es Hincha Colombia, cómo mantenemos los datos al día, nuestras reglas y las fuentes que consultamos."
+  seccion="acerca"
+>
+  <section class="flex flex-col min-[900px]:flex-row">
+    <div class="flex min-w-0 flex-col justify-center px-5 py-12 min-[900px]:flex-[1.15_1_0%] min-[900px]:pl-[max(20px,calc((100vw-1200px)/2+20px))]">
+      <h1 class="mt-0 mb-4 max-w-[16ch] text-[clamp(32px,4vw,48px)] leading-[1.08] font-extrabold">Solo fútbol colombiano, en un solo lugar</h1>
+      <p class="m-0 max-w-[50ch] text-[17px] leading-relaxed text-ink2">
+        Hincha Colombia reúne la historia y los datos al día de los 20 equipos de la Liga BetPlay y de la Selección Colombia. Sin fútbol de otros países, sin farándula y sin rumores.
+      </p>
+    </div>
+    <div class="relative min-h-[320px] overflow-hidden min-[900px]:flex-[1_1_0%] max-[899px]:order-first [clip-path:polygon(16%_0,100%_0,100%_100%,0_100%)] max-[899px]:min-h-[220px] max-[899px]:[clip-path:polygon(0_12%,100%_0,100%_100%,0_100%)]">
+      <Image src={portada.src} alt={portada.alt} widths={[640, 960, 1280]} sizes="(max-width: 899px) 100vw, 45vw" class="absolute inset-0 h-full w-full object-cover" />
+      <span class="absolute right-4 bottom-3 text-[11px] text-white/80 [text-shadow:0_1px_2px_rgba(0,0,0,.7)]">{portada.credito}</span>
+    </div>
+  </section>
+
+  <section class="bg-alt">
+    <div class="wrap grid gap-5 pt-12 pb-14 sm:grid-cols-3">
+      <div class="card p-5">
+        <h2 class="mt-0 mb-2 text-lg font-extrabold">Qué encuentras aquí</h2>
+        <p class="m-0 text-[15px] leading-normal text-ink2">Una ficha por equipo con su historia, títulos e ídolos, más su posición en la tabla, sus últimos 5 partidos, los próximos 3 y sus noticias confirmadas.</p>
+      </div>
+      <div class="card p-5">
+        <h2 class="mt-0 mb-2 text-lg font-extrabold">Para todos los hinchas</h2>
+        <p class="m-0 text-[15px] leading-normal text-ink2">Textos cortos y claros, pensados para cualquier persona, sepa mucho o poco de fútbol. Mismo trato para los 20 clubes, sin favoritos.</p>
+      </div>
+      <div class="card p-5">
+        <h2 class="mt-0 mb-2 text-lg font-extrabold">Sitio independiente</h2>
+        <p class="m-0 text-[15px] leading-normal text-ink2">No somos la página oficial de ningún club, de Dimayor ni de la Federación Colombiana de Fútbol. Los escudos se muestran solo para identificar a cada equipo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="datos" class="wrap pt-14 pb-12">
+    <h2 class="sec">Cómo mantenemos los datos al día</h2>
+    <p class="sub">Un sistema automático revisa fuentes confiables tres veces al día, en hora de Colombia.</p>
+    <ol class="m-0 grid list-none gap-4 p-0 sm:grid-cols-3">
+      {
+        horarios.map((x) => (
+          <li class="card p-5" style="border-top:4px solid #FCD116">
+            <span class="block text-2xl font-extrabold">{x.h}</span>
+            <span class="mt-2 block text-[15px] leading-normal text-ink2">{x.t}</span>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="mt-5 mb-0 max-w-[70ch] text-[15px] leading-relaxed text-ink2">
+      Cada página muestra la hora de su última actualización. Si una revisión falla, verás los últimos datos válidos con su fecha. Los textos de historia, títulos e ídolos los escribimos aparte y se revisan a mano antes de publicarse.
+    </p>
+  </section>
+
+  <section class="wrap pb-14">
+    <div class="flex flex-wrap gap-x-12 gap-y-10">
+      <div class="min-w-0 flex-[1_1_380px]">
+        <h2 class="sec">Nuestras reglas</h2>
+        <ul class="m-0 mt-4 flex list-none flex-col gap-3 p-0">
+          {
+            reglas.map(([a, b]) => (
+              <li class="flex gap-3 text-[15px] leading-normal text-ink2">
+                <svg class="mt-0.5 flex-none" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#FCD116" /><path d="M5.5 10.5l3 3 6-6.5" stroke="#12151A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                <span><strong class="text-ink">{a}</strong> {b}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="min-w-0 flex-[1_1_380px]">
+        <h2 class="sec">Fuentes que consultamos</h2>
+        <p class="sub">Solo fuentes oficiales y medios deportivos serios.</p>
+        {
+          [
+            ['Oficiales', FUENTES.oficiales],
+            ['Medios nacionales', FUENTES.nacionales],
+            ['Medios regionales', FUENTES.regionales],
+          ].map(([t, l]) => (
+            <div class="mb-3">
+              <h3 class="mt-0 mb-1.5 text-sm font-bold tracking-normal text-mute">{t}</h3>
+              <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
+                {(l as string[]).map((f) => (
+                  <li class="tag">{f}</li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-alt">
+    <div class="wrap grid gap-5 pt-12 pb-14 md:grid-cols-3">
+      <div class="card p-5">
+        <h2 class="mt-0 mb-2 text-lg font-extrabold">¿Viste un error?</h2>
+        <p class="mt-0 mb-3 text-[15px] leading-normal text-ink2">Si un dato está mal o falta algo, escríbenos y lo corregimos.</p>
+        <a href={`mailto:${SITIO.contacto}`} class="text-[15px] font-bold break-all">{SITIO.contacto}</a>
+      </div>
+      <div class="card p-5" id="creditos">
+        <h2 class="mt-0 mb-2 text-lg font-extrabold">Fotos y escudos</h2>
+        <p class="m-0 text-[15px] leading-normal text-ink2">Las fotos tienen licencia libre y muestran el nombre de su autor. Los escudos y marcas pertenecen a sus clubes y organizaciones.</p>
+      </div>
+      <div class="card p-5">
+        <h2 class="mt-0 mb-2 text-lg font-extrabold">Términos y privacidad</h2>
+        <p class="m-0 text-[15px] leading-normal text-ink2">Este sitio no usa cookies de seguimiento ni pide datos personales. Solo guarda en tu navegador si prefieres el modo claro o el oscuro.</p>
+      </div>
+    </div>
+    <div class="wrap pb-14">
+      <h2 class="mt-0 mb-3 text-lg font-extrabold">Créditos de las fotografías</h2>
+      <ul class="m-0 grid list-none gap-2 p-0 text-sm text-ink2 md:grid-cols-2">
+        {
+          fotos.map((f) => (
+            <li>
+              <a href={f.fuente} rel="noopener" target="_blank">{f.alt}</a>: {f.autor}, {f.licencia}.
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+</Base>

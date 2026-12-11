@@ -1,0 +1,25 @@
+{
+  "nombre": "Deportivo Cali",
+  "nombreCorto": "Cali",
+  "tipo": "club",
+  "ciudad": "Cali",
+  "estadio": "Estadio Deportivo Cali (Palmira)",
+  "fundacion": null,
+  "escudo": "/escudos/deportivo-cali.svg",
+  "foto": "deportivo-cali",
+  "colores": {
+    "principal": "#006B3F",
+    "oscuro": "#003521",
+    "secundario": "#FFFFFF",
+    "acento": "#4ADE80",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "nombre": "Deportes Quindío",
+  "nombreCorto": "Quindío",
+  "tipo": "club",
+  "ciudad": "Armenia",
+  "estadio": "Estadio Centenario",
+  "fundacion": null,
+  "escudo": "/escudos/deportes-quindio.png",
+  "foto": "deportes-quindio",
+  "colores": {
+    "principal": "#0B7A3B",
+    "oscuro": "#053D1D",
+    "secundario": "#FCD116",
+    "acento": "#5BD98A",
+    "verificados": false
+  },
+  "identidadVerificada": false,
+  "editorial": {
+    "revisado": false,
+    "historia": null,
+    "titulos": [],
+    "idolos": [],
+    "fuentes": []
+  }
+}
