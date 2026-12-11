@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Cali",
   "estadio": "Estadio Pascual Guerrero",
-  "fundacion": null,
+  "fundacion": 1927,
   "escudo": "/escudos/america-de-cali.svg",
   "foto": "america-bucaramanga",
   "colores": {
@@ -17,9 +17,86 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Fue fundado en Cali el 13 de febrero de 1927 y juega de local en el estadio Pascual Guerrero. Esperó más de 50 años su primera liga, que llegó en 1979 con Gabriel Ochoa Uribe como técnico.\n\nCon Ochoa ganó cinco ligas seguidas, de 1982 a 1986, un récord en Colombia, y jugó tres finales consecutivas de Copa Libertadores (1985, 1986 y 1987) y una cuarta en 1996, aunque no logró el título. Su principal trofeo internacional es la Copa Merconorte de 1999.\n\nEntre 1996 y 2013 estuvo en la Lista Clinton de Estados Unidos, lo que le cerró cuentas bancarias y patrocinios. En 2011 descendió y pasó cinco años en la Primera B; volvió en 2016 y fue campeón de nuevo en 2019 y 2020, para un total de 15 ligas.",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 15,
+        "anios": [
+          1979,
+          1982,
+          1983,
+          1984,
+          1985,
+          1986,
+          1990,
+          1992,
+          1997,
+          2000,
+          2001,
+          2002,
+          2008,
+          2019,
+          2020
+        ]
+      },
+      {
+        "nombre": "Copa Merconorte",
+        "cantidad": 1,
+        "anios": [
+          1999
+        ]
+      },
+      {
+        "nombre": "Finales de Libertadores",
+        "cantidad": 4,
+        "anios": [
+          1985,
+          1986,
+          1987,
+          1996
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Antony de Ávila",
+        "epoca": "Años ochenta y noventa",
+        "texto": "El «Pitufo» es el máximo goleador de la historia del club. Ganó varias ligas, desde el pentacampeonato hasta los noventa.",
+        "foto": null
+      },
+      {
+        "nombre": "Willington Ortiz",
+        "epoca": "Años ochenta",
+        "texto": "Llegó del Deportivo Cali en 1983 y aportó su habilidad al pentacampeonato y a las finales de Libertadores.",
+        "foto": null
+      },
+      {
+        "nombre": "Roberto Cabañas",
+        "epoca": "Años ochenta",
+        "texto": "Delantero paraguayo, goleador de las finales de Copa Libertadores de mediados de los ochenta.",
+        "foto": null
+      },
+      {
+        "nombre": "Alex Escobar",
+        "epoca": "Años ochenta y noventa",
+        "texto": "Volante caleño y el jugador con más partidos en la historia del club.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: América de Cali",
+        "url": "https://es.wikipedia.org/wiki/Am%C3%A9rica_de_Cali_S.A."
+      },
+      {
+        "titulo": "Win Sports: historia de América de Cali",
+        "url": "https://www.winsports.co/futbol-colombiano/equipos/america-de-cali/historia"
+      },
+      {
+        "titulo": "América de Cali: final de la Copa BetPlay 2026",
+        "url": "https://www.americadecali.com/blogs/news/america-once-caldas-final-copa-betplay-2026"
+      }
+    ]
   }
 }

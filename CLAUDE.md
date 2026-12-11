@@ -463,6 +463,10 @@ Decisiones de construcción:
 - [ ] **Ciudad y estadio** de cada club (`identidadVerificada: false`). Falta el estadio de Fortaleza CEIF e Internacional de Bogotá. Año de fundación vacío en todos.
 - [ ] **Formato del campeonato** en `/tabla` ("¿Cómo se define el campeón?"): texto genérico, confirmar con el reglamento de Dimayor.
 - [ ] Historia, títulos e ídolos de las 21 fichas (Claude redacta con fuentes, el dueño revisa).
+  - **Borradores listos (11 dic 2026)**: Atlético Nacional, Millonarios y América de Cali, con `revisado: false`. En `npm run dev` se ven
+    con el aviso amarillo "Borrador sin revisar"; en `npm run build` no aparecen. Para publicar una ficha: el dueño revisa y se cambia a
+    `revisado: true`.
+  - América juega la final de la Copa BetPlay 2026 contra Once Caldas (15 y 19 dic): si gana, sumar el título en su ficha.
 - [ ] Segundo ascendido de 2027 (`por-definir`).
 - [ ] El correo de contacto personal queda escrito en `src/lib/sitio.ts`, que es público en GitHub (el dueño aprobó subirlo así el 11 dic 2026).
 - [ ] Fotos sin la sede propia: la de **Alianza FC** es de un partido suyo en Bucaramanga (no hay fotos libres de su estadio en Valledupar) y la de **Internacional de Bogotá** es del estadio de Techo (confirmar que es su sede).
@@ -483,6 +487,8 @@ Decisiones de construcción:
   Montevideo en vez del de Armenia) y no detecta marcas de agua.
 - Unsplash y Pexels no tienen casi fotos de clubes colombianos y piden registrarse; Flickr entra a través de Openverse.
 - Créditos en `src/data/fotos.json` (se muestran sobre cada foto y en Acerca de) y en `CREDITOS-IMAGENES.md`.
+- **Decisión (11 dic 2026)**: al dueño tampoco le gustaron las fotos de Commons/Openverse. **Él mismo buscará las fotos** y Claude las pone
+  en las fichas (recorte, optimización y crédito). Las actuales se quedan hasta que lleguen las nuevas.
 - Bug corregido: entre 900 y 960 px de ancho (p. ej. con zoom en el navegador) el encabezado de la ficha se partía. Ahora el cambio entre
   escritorio y celular es exacto en 900 px.
 

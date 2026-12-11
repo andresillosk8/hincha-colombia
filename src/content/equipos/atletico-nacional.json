@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Medellín",
   "estadio": "Estadio Atanasio Girardot",
-  "fundacion": null,
+  "fundacion": 1947,
   "escudo": "/escudos/atletico-nacional.svg",
   "foto": "atletico-nacional",
   "colores": {
@@ -17,9 +17,109 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Nació el 7 de marzo de 1947 en Medellín con el nombre de Club Atlético Municipal, y en 1950 pasó a llamarse Atlético Nacional. Ganó su primera liga en 1954 y desde 1953 juega de local en el estadio Atanasio Girardot.\n\nSu gran salto llegó a finales de los años ochenta, con Francisco Maturana como técnico y una nómina de jugadores colombianos: en 1989 fue el primer club del país en ganar la Copa Libertadores, tras vencer por penales a Olimpia de Paraguay. En 2016, dirigido por Reinaldo Rueda, ganó la segunda.\n\nEs el club con más ligas en Colombia (18, la última en el segundo semestre de 2024) y el que más Copas Colombia ha ganado (8).",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 18,
+        "anios": [
+          1954,
+          1973,
+          1976,
+          1981,
+          1991,
+          1994,
+          1999,
+          2005,
+          2007,
+          2007,
+          2011,
+          2013,
+          2013,
+          2014,
+          2015,
+          2017,
+          2022,
+          2024
+        ]
+      },
+      {
+        "nombre": "Copas Colombia",
+        "cantidad": 8,
+        "anios": [
+          2012,
+          2013,
+          2016,
+          2018,
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "nombre": "Superligas",
+        "cantidad": 4,
+        "anios": [
+          2012,
+          2016,
+          2023,
+          2025
+        ]
+      },
+      {
+        "nombre": "Copas Libertadores",
+        "cantidad": 2,
+        "anios": [
+          1989,
+          2016
+        ]
+      },
+      {
+        "nombre": "Otros títulos internacionales",
+        "cantidad": 5,
+        "anios": []
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "René Higuita",
+        "epoca": "Años ochenta y noventa",
+        "texto": "Arquero famoso por salir a jugar con los pies lejos del arco. Fue figura de la Copa Libertadores de 1989, que se definió por penales.",
+        "foto": null
+      },
+      {
+        "nombre": "Andrés Escobar",
+        "epoca": "Años ochenta y noventa",
+        "texto": "Defensa central elegante y capitán de carácter. Campeón de la Libertadores de 1989 y referente de la Selección; su asesinato en 1994 conmovió al país.",
+        "foto": null
+      },
+      {
+        "nombre": "Alexis García",
+        "epoca": "Años ochenta y noventa",
+        "texto": "Volante de la generación campeona de 1989 y el jugador con más clásicos disputados contra el Medellín (51).",
+        "foto": null
+      },
+      {
+        "nombre": "Franco Armani",
+        "epoca": "2010–2017",
+        "texto": "Arquero argentino que ganó casi todo en Medellín, incluida la Copa Libertadores de 2016. Atajó dos penales en la final de la liga 2014-I.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Atlético Nacional",
+        "url": "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Nacional"
+      },
+      {
+        "titulo": "El Espectador: más de 100 puntos y ningún título en 2026",
+        "url": "https://www.elespectador.com/deportes/futbol-colombiano/atletico-nacional/mas-de-100-puntos-y-ningun-titulo-en-2026-el-fracaso-de-atletico-nacional/"
+      },
+      {
+        "titulo": "El País: Junior, campeón de la Liga BetPlay 2026-I ante Nacional",
+        "url": "https://www.elpais.com.co/deportes/junior-es-bicampeon-de-la-liga-betplay-su-estrella-12-conquistada-en-casa-ajena-0843.html"
+      }
+    ]
   }
 }

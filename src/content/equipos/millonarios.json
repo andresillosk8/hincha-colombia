@@ -4,7 +4,7 @@
   "tipo": "club",
   "ciudad": "Bogotá",
   "estadio": "Estadio El Campín",
-  "fundacion": null,
+  "fundacion": 1946,
   "escudo": "/escudos/millonarios.svg",
   "foto": "campin-lateral-norte",
   "colores": {
@@ -17,9 +17,90 @@
   "identidadVerificada": false,
   "editorial": {
     "revisado": false,
-    "historia": null,
-    "titulos": [],
-    "idolos": [],
-    "fuentes": []
+    "historia": "Fue fundado oficialmente en Bogotá el 18 de junio de 1946, con Alfonso Senior como primer presidente, aunque sus raíces vienen de un equipo de estudiantes de 1937. Juega de local en El Campín.\n\nEntre 1949 y 1953, en la época de El Dorado, armó el «Ballet Azul» con Alfredo Di Stéfano, Adolfo Pedernera y Néstor Rossi: ganó cuatro ligas en cinco años y en 1952 se llevó el torneo de las bodas de oro del Real Madrid.\n\nDespués llegaron el tetracampeonato de 1961 a 1964 y las estrellas de 1972, 1978, 1987 y 1988. Tras 24 años sin liga volvió a ser campeón en 2012, y luego en 2017 y 2023, para un total de 16.",
+    "titulos": [
+      {
+        "nombre": "Ligas",
+        "cantidad": 16,
+        "anios": [
+          1949,
+          1951,
+          1952,
+          1953,
+          1959,
+          1961,
+          1962,
+          1963,
+          1964,
+          1972,
+          1978,
+          1987,
+          1988,
+          2012,
+          2017,
+          2023
+        ]
+      },
+      {
+        "nombre": "Copas Colombia",
+        "cantidad": 3,
+        "anios": [
+          1953,
+          2011,
+          2022
+        ]
+      },
+      {
+        "nombre": "Superligas",
+        "cantidad": 2,
+        "anios": [
+          2018,
+          2024
+        ]
+      },
+      {
+        "nombre": "Copa Merconorte",
+        "cantidad": 1,
+        "anios": [
+          2001
+        ]
+      }
+    ],
+    "idolos": [
+      {
+        "nombre": "Alfredo Di Stéfano",
+        "epoca": "1949–1953",
+        "texto": "El argentino fue la estrella del Ballet Azul y goleador de la liga en 1951 y 1952. De Bogotá pasó al Real Madrid, donde se convirtió en leyenda mundial.",
+        "foto": null
+      },
+      {
+        "nombre": "Adolfo Pedernera",
+        "epoca": "1949–1953",
+        "texto": "Su llegada abrió la era de El Dorado. Cerebro del Ballet Azul, también fue jugador y técnico a la vez.",
+        "foto": null
+      },
+      {
+        "nombre": "Alejandro Brand",
+        "epoca": "Años setenta",
+        "texto": "Delantero bogotano y parte del recordado tridente con Willington Ortiz y Jaime Morón. Campeón en 1972 y 1978.",
+        "foto": null
+      },
+      {
+        "nombre": "Arnoldo Iguarán",
+        "epoca": "Años ochenta",
+        "texto": "Goleador de las estrellas de 1987 y 1988, las últimas antes de una sequía de 24 años. Su camiseta está en el museo del club.",
+        "foto": null
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Wikipedia: Millonarios Fútbol Club",
+        "url": "https://es.wikipedia.org/wiki/Millonarios_F%C3%BAtbol_Club"
+      },
+      {
+        "titulo": "Win Sports: historia de Millonarios",
+        "url": "https://www.winsports.co/futbol-colombiano/equipos/millonarios/historia"
+      }
+    ]
   }
 }

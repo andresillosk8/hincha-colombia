@@ -44,7 +44,10 @@ const filaTabla = din.tabla.filas.findIndex((f) => f.equipo === e.slug);
 const fila = filaTabla >= 0 ? din.tabla.filas[filaTabla] : undefined;
 const fotoHero = foto(e.foto);
 const ed = e.editorial;
-const ligas = ed.revisado ? ed.titulos.find((t) => /liga/i.test(t.nombre)) : undefined;
+// Borradores: en `npm run dev` se ve el texto aún sin revisar (con aviso) para que el dueño lo lea; en la construcción, nunca.
+const borrador = !ed.revisado && import.meta.env.DEV;
+const verEd = ed.revisado || borrador;
+const ligas = verEd ? ed.titulos.find((t) => /liga/i.test(t.nombre)) : undefined;
 
 const lugar = [e.ciudad, e.fundacion ? `fundado en ${e.fundacion}` : null].filter(Boolean).join(', ');
 const subtitulo = esSel
@@ -252,14 +255,19 @@ const vars = `--club:${c.principal};--club-oscuro:${c.oscuro};--club-sec:${c.sec
               <h2 id="t-historia" class="sec">
                 Historia
               </h2>
-              {ed.revisado && ed.historia ? (
-                <p class="mt-2.5 mb-0 max-w-[54ch] text-[17px] leading-[1.65] text-white/90">{ed.historia}</p>
+              {borrador && (
+                <p class="mt-2 mb-0 inline-block rounded bg-[var(--amarillo)] px-2.5 py-1 text-[13px] font-bold text-[#111]">
+                  Borrador sin revisar: solo se ve en tu PC (npm run dev), no se publica.
+                </p>
+              )}
+              {verEd && ed.historia ? (
+                ed.historia.split(/\n\s*\n/).map((p) => <p class="mt-2.5 mb-0 max-w-[54ch] text-[17px] leading-[1.65] text-white/90">{p}</p>)
               ) : (
                 <p class="mt-2.5 mb-0 max-w-[54ch] text-[17px] leading-[1.65] text-white/90">
                   Estamos preparando la historia {esSel ? 'de la Selección' : `de ${e.nombre}`}. Solo publicamos textos verificados y con fuentes.
                 </p>
               )}
-              {ed.revisado && ed.titulos.length > 0 && (
+              {verEd && ed.titulos.length > 0 && (
                 <dl class="m-0 mt-7 flex flex-wrap gap-x-10 gap-y-5 border-t border-white/25 pt-5.5">
                   {ed.titulos.map((t) => (
                     <div class="flex flex-col-reverse">
@@ -277,7 +285,7 @@ const vars = `--club:${c.principal};--club-oscuro:${c.oscuro};--club-sec:${c.sec
 
     {/* Ídolos */}
     {
-      !pendiente && ed.revisado && ed.idolos.length > 0 && (
+      !pendiente && verEd && ed.idolos.length > 0 && (
         <section class="wrap py-14">
           <h2 class="sec">Ídolos</h2>
           <p class="sub">{esSel ? 'Los jugadores que marcaron la historia de la Selección.' : 'Los jugadores que marcaron la historia del club.'}</p>
@@ -297,7 +305,7 @@ const vars = `--club:${c.principal};--club-oscuro:${c.oscuro};--club-sec:${c.sec
     }
 
     {
-      ed.revisado && ed.fuentes.length > 0 && (
+      verEd && ed.fuentes.length > 0 && (
         <section class="wrap pb-10">
           <h2 class="mt-0 mb-2 text-base font-bold tracking-normal">Fuentes de la historia y los títulos</h2>
           <ul class="m-0 pl-5 text-sm text-ink2">
