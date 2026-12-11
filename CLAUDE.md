@@ -448,7 +448,7 @@ npm run agente:guardar -- tabla <url> # guarda una página de una fuente aprobad
 |---|---|
 | `src/content/equipos/*.json` | Contenido **estático** de las 21 fichas (identidad, colores, historia, títulos, ídolos, fuentes). Lo editan Claude y el dueño; el agente no lo toca. |
 | `src/content.config.ts` | Esquema de esas fichas. |
-| `src/data/dinamico.json` | Datos **dinámicos** (tabla, partidos, noticias). Hoy es una muestra; después lo escribe el agente. |
+| `src/data/dinamico.json` | Datos **dinámicos** (tabla, partidos, noticias). Desde el 11 dic 2026 tiene **datos reales** del agente (Sonnet), ya sin el aviso de prueba. |
 | `src/lib/esquemas.ts` | **Contrato** de los datos dinámicos: el agente debe producir exactamente este formato. |
 | `src/lib/validar.ts` | Chequeos de coherencia (pts = 3×G + E, PJ = G+E+P, 20 equipos, goles a favor = en contra, estados de partido…). |
 | `src/lib/datos.ts` | Carga y valida todo; consultas para las páginas. Si los datos fallan, la construcción se detiene y no se publica nada. |
@@ -476,7 +476,7 @@ Decisiones de construcción:
     con el aviso amarillo "Borrador sin revisar"; en `npm run build` no aparecen. Para publicar una ficha: el dueño revisa y se cambia a
     `revisado: true`.
   - Finales pendientes que cambian títulos: Copa BetPlay 2026, América vs Once Caldas (15 y 19 dic); Liga 2026-II, Santa Fe vs
-    Bucaramanga (desde el 16 dic). Sumar el título al ganador.
+    Bucaramanga (ida 13 dic, vuelta 16 dic; confirmado por el dueño). Sumar el título al ganador.
   - Datos de identidad que Wikipedia contradice o cambió: Águilas Doradas (¿Rionegro o Medellín, Alberto Grisales o Cincuentenario?);
     estadio de Fortaleza (Techo o Cota); Alianza FC se llama "Alianza Valledupar" desde 2025; Fortaleza CEIF sería solo "Fortaleza" desde 2026.
     Internacional de Bogotá: estadio de Techo confirmado (así que su foto sí es de su sede).
@@ -532,7 +532,13 @@ Decisiones de construcción:
   `--motor=api` queda para GitHub Actions.
 - **Primera prueba real (11 dic 2026, Haiku, corrida ligera)**: el flujo funcionó de punta a punta (≈ 100 s). La tabla salió bien
   ("entre torneos": la 2026-II está en cuadrangulares). Partidos y noticias salieron vacíos: Haiku fue muy estricto (descartó notas sin hora
-  confirmada y la ventana ligera de noticias es de 10 h) y no encontró la final de la Copa BetPlay. Falta comparar con Sonnet en una corrida completa.
+  confirmada y la ventana ligera de noticias es de 10 h) y no encontró la final de la Copa BetPlay.
+- **Prueba con Sonnet (11 dic 2026, corrida completa)**: ≈ 150 s, 15 búsquedas, ≈ 625 mil tokens de entrada (equivalente en la API ≈ US$1,45;
+  con el plan no se cobra). Mucho mejor que Haiku: encontró las dos finales (Liga: Santa Fe vs Bucaramanga, ida 13 dic y vuelta 16 dic;
+  Copa: América vs Once Caldas, 15 y 19 dic) y 3 noticias confirmadas con fuente. Explicó sus dudas en las notas (la ida de la Copa:
+  15 o 16 dic según el medio). Sin avisos ni rechazos. **Sonnet queda como modelo recomendado**; Haiku no sirve para partidos ni noticias.
+  El dueño aprobó escribir ese resultado en el sitio. Las finales y la Copa (partidos sin número de fecha) se ven en "Finales y copas" del
+  calendario y en "Próximos partidos" de la portada.
 - **Credenciales**: nunca en el código ni en Git. Con `--motor=suscripcion` basta la sesión de Claude Code. Con `--motor=api`: `ant auth login` (CLI de Anthropic) o `ANTHROPIC_API_KEY` en `.env` (ignorado por Git).
   En GitHub Actions: un Secret.
 - **Entre torneos** la tabla queda en `null` y la web muestra el aviso (`entreTorneos`). Hoy (dic 2026) la tabla real incluye a Chicó y Jaguares,

@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import FilaPartido from '../components/FilaPartido.astro';
-import { datos, fechaActual, claveDia, diaLargo, torneoActual } from '../lib/datos';
+import { datos, fechaActual, claveDia, diaLargo, torneoActual, partidosSinFecha } from '../lib/datos';
 import type { Partido } from '../lib/esquemas';
 
 const { din, porSlug } = await datos();
@@ -19,6 +19,7 @@ const porDia = (ps: Partido[]) => {
 const liga = din.partidos.filter((p) => !p.internacional && p.fecha);
 const numeros = [...new Set(liga.map((p) => p.fecha!))].sort((a, b) => a - b);
 const fechas = numeros.map((n) => ({ n, dias: porDia(liga.filter((p) => p.fecha === n)) }));
+const otrasFases = porDia(await partidosSinFecha());
 const internacionales = din.partidos.filter((p) => p.internacional);
 const intProximos = porDia(internacionales.filter((p) => p.estado !== 'finalizado'));
 const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finalizado')).reverse();
@@ -32,6 +33,31 @@ const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finaliza
   <section class="wrap pt-12 pb-14">
     <h1 class="mt-0 mb-2 text-[clamp(32px,4vw,48px)] leading-[1.08] font-extrabold">Calendario y resultados</h1>
     <p class="mt-0 mb-7 text-[15px] text-ink2">{torneoActual(din)}. Horarios en hora de Colombia.</p>
+
+    {
+      otrasFases.length > 0 && (
+        <section class="mb-10" aria-labelledby="t-finales">
+          <h2 id="t-finales" class="sec">Finales y copas</h2>
+          <div class="flex flex-col gap-5">
+            {otrasFases.map((ps) => (
+              <div>
+                <h3 class="mt-0 mb-2.5 text-[15px] font-bold tracking-normal text-ink2 first-letter:uppercase">{diaLargo(ps[0].fechaHora)}</h3>
+                <div class="card">
+                  {ps.map((p) => (
+                    <FilaPartido p={p} porSlug={porSlug} mostrarTorneo />
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )
+    }
+    {
+      fechas.length === 0 && otrasFases.length === 0 && (
+        <p class="card m-0 mb-10 p-5 text-sm text-mute">No hay partidos programados por ahora.</p>
+      )
+    }
 
     <div class="mb-6 flex flex-wrap items-center gap-3" id="control-fechas" hidden>
       <button type="button" id="fecha-ant" class="min-h-11 min-w-11 cursor-pointer rounded-lg border-2 border-ink px-3 text-lg font-bold disabled:cursor-default disabled:opacity-35" aria-label="Fecha anterior">‹</button>
@@ -123,8 +149,10 @@ const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finaliza
     ant.disabled = i <= 0;
     sig.disabled = i >= opciones.length - 1;
   };
-  control.hidden = false;
-  mostrar(selector.value);
+  if (opciones.length) {
+    control.hidden = false;
+    mostrar(selector.value);
+  }
   selector.addEventListener('change', () => mostrar(selector.value));
   ant.addEventListener('click', () => mostrar(opciones[opciones.indexOf(selector.value) - 1]));
   sig.addEventListener('click', () => mostrar(opciones[opciones.indexOf(selector.value) + 1]));

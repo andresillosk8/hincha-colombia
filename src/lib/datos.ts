@@ -98,12 +98,22 @@ export async function noticiasDe(slug: string, n = 6): Promise<Noticia[]> {
   return din.noticias.filter((x) => x.equipos.includes(slug)).slice(0, n);
 }
 
-/** Fecha de la liga que se está jugando: la primera con partidos pendientes. */
-export async function fechaActual() {
+/** Fecha de la liga que se está jugando: la primera con partidos pendientes. Null si no hay fechas numeradas (fases finales, copas). */
+export async function fechaActual(): Promise<number | null> {
   const { din } = await datos();
   const liga = din.partidos.filter((p) => !p.internacional && p.fecha);
+  if (!liga.length) return null;
   const pendiente = liga.find((p) => p.estado !== 'finalizado');
   return pendiente?.fecha ?? Math.max(...liga.map((p) => p.fecha ?? 0));
+}
+
+/** Partidos nacionales sin número de fecha (finales, cuadrangulares, Copa BetPlay, Superliga): lo reciente y lo que viene. */
+export async function partidosSinFecha(diasAtras = 7) {
+  const { din } = await datos();
+  const desde = new Date(din.meta.actualizado).getTime() - diasAtras * 864e5;
+  return din.partidos
+    .filter((p) => !p.internacional && !p.fecha && (p.estado !== 'finalizado' || new Date(p.fechaHora).getTime() >= desde))
+    .sort((a, b) => a.fechaHora.localeCompare(b.fechaHora));
 }
 
 /* ------------------------------------------------------------- Formato */

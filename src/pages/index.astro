@@ -6,14 +6,15 @@ import Escudo from '../components/Escudo.astro';
 import TarjetaPartido from '../components/TarjetaPartido.astro';
 import TarjetaNoticia from '../components/TarjetaNoticia.astro';
 import TablaPosiciones from '../components/TablaPosiciones.astro';
-import { avisoEntreTorneos, torneoActual, datos, clubes, fechaActual, proximosPartidos, nombreLado, diaLargo, hora, hace } from '../lib/datos';
+import { avisoEntreTorneos, torneoActual, datos, clubes, fechaActual, partidosSinFecha, proximosPartidos, nombreLado, diaLargo, hora, hace } from '../lib/datos';
 import { foto } from '../lib/fotos';
 
 const { din, porSlug } = await datos();
 const aviso = avisoEntreTorneos(din);
 const equipos = await clubes();
 const nFecha = await fechaActual();
-const partidosFecha = din.partidos.filter((p) => !p.internacional && p.fecha === nFecha);
+// Con fechas numeradas se muestra la fecha actual; en fases finales y copas, lo reciente y lo próximo.
+const partidosFecha = nFecha !== null ? din.partidos.filter((p) => !p.internacional && p.fecha === nFecha) : await partidosSinFecha();
 const [principal, ...resto] = din.noticias;
 const destacadas = resto.slice(0, 3);
 const ultimas = resto.slice(3, 9);
@@ -89,14 +90,14 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
   <section id="fecha" class="bg-band text-white">
     <div class="wrap flex flex-wrap items-center gap-x-10 gap-y-7 py-12">
       <div class="min-w-0 flex-[1_1_260px]">
-        <h2 class="mt-0 mb-2.5 text-[clamp(28px,3.2vw,36px)] leading-[1.1] font-extrabold">Partidos de la fecha</h2>
+        <h2 class="mt-0 mb-2.5 text-[clamp(28px,3.2vw,36px)] leading-[1.1] font-extrabold">{nFecha !== null ? 'Partidos de la fecha' : 'Próximos partidos'}</h2>
         <p class="mt-0 mb-5.5 max-w-[34ch] text-[15px] leading-relaxed text-[#C9D4EA]">
-          Fecha {nFecha} de la {torneoActual(din)}. Resultados de lo que ya se jugó y horarios de lo que viene.
+          {nFecha !== null ? `Fecha ${nFecha} de la ${torneoActual(din)}.` : 'Finales y partidos de copa.'} Resultados de lo que ya se jugó y horarios de lo que viene.
         </p>
         <a href="/calendario" class="btn-w">Ver calendario</a>
       </div>
       <div class="flex min-w-0 flex-[999_1_560px] snap-x gap-4 overflow-x-auto px-1 pt-1.5 pb-3.5" tabindex="0" role="region" aria-label="Partidos de la fecha (se desliza de lado)">
-        {partidosFecha.map((p) => <TarjetaPartido p={p} porSlug={porSlug} />)}
+        {partidosFecha.length ? partidosFecha.map((p) => <TarjetaPartido p={p} porSlug={porSlug} />) : <p class="m-0 text-[15px] text-[#C9D4EA]">No hay partidos programados por ahora.</p>}
       </div>
     </div>
   </section>
@@ -107,7 +108,7 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
       <section class="min-w-0 flex-[2_1_520px]" aria-labelledby="t-noticias">
         <div class="flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
           <h2 id="t-noticias" class="sec m-0">Últimas noticias</h2>
-          <div class="inline-flex flex-wrap gap-1 rounded-full bg-card p-1.5 shadow-card" role="group" aria-label="Filtrar noticias">
+          <div class="inline-flex flex-wrap gap-1 rounded-full bg-card p-1.5 shadow-card" role="group" aria-label="Filtrar noticias" hidden={ultimas.length === 0}>
             {
               filtros.map((f, i) => (
                 <button
@@ -131,6 +132,7 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
             ))
           }
         </div>
+        {ultimas.length === 0 && <p class="mt-4 mb-0 text-[15px] text-ink2">Las noticias confirmadas de hoy están arriba. Cuando haya más, aparecerán aquí.</p>}
         <p id="sin-noticias" class="mt-4 hidden text-sm text-mute">No hay noticias recientes en esta categoría.</p>
         <p class="mt-4.5 mb-0 text-[13px] text-mute">Solo noticias confirmadas por los clubes o por medios confiables, siempre con su fuente.</p>
       </section>
