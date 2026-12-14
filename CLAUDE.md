@@ -556,5 +556,7 @@ Decisiones de construcción:
 - **Corrida del 14 dic 2026** (completa, Sonnet): bug corregido, los partidos se aplican antes que la tabla (un "programado" viejo hacía rechazar la tabla).
   A mano se quitaron 3 noticias: un fichaje sin exámenes médicos, una de fútbol femenino y una de la Sub-19. Pendiente: precisar esas exclusiones en `agente/prompts.ts`.
 - La foto grande de la portada es la del equipo de la noticia principal (la primera de `noticias`). Una noticia fijada a mano solo dura hasta la siguiente corrida.
+- Una noticia puede llevar foto propia (`foto` en `dinamico.json`, opcional; la pone una persona, no el agente). `bucaramanga-final-ida-2026` es una pieza del club;
+  el dueño confirmó el permiso el 14 dic 2026.
 - La foto `atletico-nacional-libertadores` tiene **permiso pendiente**: no subirla ni publicarla hasta confirmar autor y licencia.
 - Pendiente: las webs oficiales de los clubes en la lista blanca (el dueño las verifica); el segundo ascendido necesita ficha para entrar en la tabla.

@@ -132,7 +132,7 @@ const reglas = [
         {
           fotos.map((f) => (
             <li>
-              <a href={f.fuente} rel="noopener" target="_blank">{f.alt}</a>: {f.autor}, {f.licencia}.
+              {f.fuente ? <a href={f.fuente} rel="noopener" target="_blank">{f.alt}</a> : f.alt}: {f.autor}, {f.licencia}.
             </li>
           ))
         }

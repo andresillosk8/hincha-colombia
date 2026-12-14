@@ -100,6 +100,8 @@ export const Noticia = z.object({
   categoria: CategoriaNoticia,
   /** Equipos relacionados (slugs). */
   equipos: z.array(SlugEquipo).default([]),
+  /** Foto propia de la noticia (nombre en src/data/fotos.json). La pone una persona, nunca el agente. */
+  foto: z.string().optional(),
 });
 export type Noticia = z.infer<typeof Noticia>;
 
