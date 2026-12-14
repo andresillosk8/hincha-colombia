@@ -199,8 +199,9 @@ export function combinar(
       registro.rechazadas.push({ tarea, errores: e });
     }
   };
-  if (nuevas.tabla) intentar('tabla', nuevas.tabla);
+  // Los partidos van primero: si en la base queda uno "programado" que ya se jugó, el chequeo rechazaría también la tabla.
   if (nuevas.partidos) intentar('partidos', { partidos: mezclarPartidos(actual.partidos, nuevas.partidos, ahora, registro.avisos) });
+  if (nuevas.tabla) intentar('tabla', nuevas.tabla);
   if (nuevas.noticias) intentar('noticias', { noticias: mezclarNoticias(actual.noticias, nuevas.noticias, ahora) });
   return errores(actual, slugs).length === 0 ? actual : null;
 }

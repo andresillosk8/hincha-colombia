@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-11T16:19:13Z",
+    "actualizado": "2026-12-14T19:31:10Z",
     "muestra": false,
     "temporada": "2027"
   },
@@ -81,6 +81,23 @@
       }
     },
     {
+      "id": "liga-betplay-2026-ii-2026-10-18-aguilas-doradas-deportes-tolima",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-10-18T12:00:00-05:00",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "aguilas-doradas",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "goles": 1
+      }
+    },
+    {
       "id": "liga-betplay-2026-ii-2026-10-18-llaneros-independiente-santa-fe",
       "torneo": "Liga BetPlay 2026-II",
       "fase": "Fecha 15",
@@ -117,12 +134,50 @@
       }
     },
     {
+      "id": "liga-betplay-2026-ii-2026-10-20-internacional-de-bogota-fortaleza-ceif",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-10-20T18:15:00-05:00",
+      "estadio": "Metropolitano de Techo",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "fortaleza-ceif",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-10-20-cucuta-deportivo-atletico-nacional",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 15",
+      "fecha": 15,
+      "internacional": false,
+      "fechaHora": "2026-10-20T18:30:00-05:00",
+      "estadio": "General Santander",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "atletico-nacional",
+        "goles": 0
+      }
+    },
+    {
       "id": "liga-betplay-2026-ii-2026-10-23-junior-aguilas-doradas",
       "torneo": "Liga BetPlay 2026-II",
       "fase": "Fecha 16",
       "fecha": 16,
       "internacional": false,
-      "fechaHora": "2026-10-23T20:10:00-05:00",
+      "fechaHora": "2026-10-23T12:00:00-05:00",
       "ciudad": "Barranquilla",
       "estado": "finalizado",
       "local": {
@@ -140,8 +195,7 @@
       "fase": "Fecha 16",
       "fecha": 16,
       "internacional": false,
-      "fechaHora": "2026-10-24T20:15:00-05:00",
-      "estadio": "Palogrande",
+      "fechaHora": "2026-10-24T12:00:00-05:00",
       "ciudad": "Manizales",
       "estado": "finalizado",
       "local": {
@@ -151,6 +205,41 @@
       "visitante": {
         "equipo": "deportivo-pereira",
         "goles": 1
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-10-25-deportes-tolima-deportivo-pasto",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-10-25T12:00:00-05:00",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-10-25-alianza-fc-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-10-25T12:00:00-05:00",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "alianza-fc",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
       }
     },
     {
@@ -190,13 +279,62 @@
       }
     },
     {
+      "id": "liga-betplay-2026-ii-2026-10-27-boyaca-chico-junior",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Partido aplazado",
+      "internacional": false,
+      "fechaHora": "2026-10-27T12:00:00-05:00",
+      "estado": "finalizado",
+      "local": {
+        "nombre": "Boyacá Chicó",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-10-30-atletico-bucaramanga-deportivo-pasto",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Partido aplazado",
+      "internacional": false,
+      "fechaHora": "2026-10-30T12:00:00-05:00",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportivo-pasto",
+        "goles": 1
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-10-30-deportivo-pereira-jaguares-de-cordoba",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Partido aplazado",
+      "internacional": false,
+      "fechaHora": "2026-10-30T12:00:00-05:00",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pereira",
+        "goles": 1
+      },
+      "visitante": {
+        "nombre": "Jaguares de Córdoba",
+        "goles": 0
+      }
+    },
+    {
       "id": "liga-betplay-2026-ii-2026-10-31-llaneros-junior",
       "torneo": "Liga BetPlay 2026-II",
       "fase": "Fecha 17",
       "fecha": 17,
       "internacional": false,
-      "fechaHora": "2026-10-31T18:00:00-05:00",
-      "estadio": "Bello Horizonte - Rey Pelé",
+      "fechaHora": "2026-10-31T12:00:00-05:00",
+      "estadio": "Bello Horizonte Rey Pelé",
       "ciudad": "Villavicencio",
       "estado": "finalizado",
       "local": {
@@ -232,7 +370,8 @@
       "fase": "Fecha 17",
       "fecha": 17,
       "internacional": false,
-      "fechaHora": "2026-11-03T18:00:00-05:00",
+      "fechaHora": "2026-11-03T12:00:00-05:00",
+      "estadio": "Hernán Ramírez Villegas",
       "ciudad": "Pereira",
       "estado": "finalizado",
       "local": {
@@ -242,6 +381,41 @@
       "visitante": {
         "equipo": "deportes-tolima",
         "goles": 3
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-11-03-deportivo-pasto-jaguares-de-cordoba",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-11-03T12:00:00-05:00",
+      "ciudad": "Pasto",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "goles": 2
+      },
+      "visitante": {
+        "nombre": "Jaguares de Córdoba",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-11-06-boyaca-chico-internacional-de-bogota",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-11-06T12:00:00-05:00",
+      "estado": "finalizado",
+      "local": {
+        "nombre": "Boyacá Chicó",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 1
       }
     },
     {
@@ -269,7 +443,6 @@
       "fecha": 18,
       "internacional": false,
       "fechaHora": "2026-11-07T18:10:00-05:00",
-      "estadio": "Atanasio Girardot",
       "ciudad": "Medellín",
       "estado": "finalizado",
       "local": {
@@ -282,31 +455,12 @@
       }
     },
     {
-      "id": "liga-betplay-2026-ii-2026-11-08-deportes-tolima-millonarios",
-      "torneo": "Liga BetPlay 2026-II",
-      "fase": "Fecha 18",
-      "fecha": 18,
-      "internacional": false,
-      "fechaHora": "2026-11-08T12:00:00-05:00",
-      "ciudad": "Ibagué",
-      "estado": "finalizado",
-      "local": {
-        "equipo": "deportes-tolima",
-        "goles": 2
-      },
-      "visitante": {
-        "equipo": "millonarios",
-        "goles": 1
-      }
-    },
-    {
       "id": "liga-betplay-2026-ii-2026-11-08-independiente-santa-fe-deportivo-pasto",
       "torneo": "Liga BetPlay 2026-II",
       "fase": "Fecha 18",
       "fecha": 18,
       "internacional": false,
-      "fechaHora": "2026-11-08T12:00:00-05:00",
-      "estadio": "El Campín",
+      "fechaHora": "2026-11-08T14:00:00-05:00",
       "ciudad": "Bogotá",
       "estado": "finalizado",
       "local": {
@@ -319,14 +473,30 @@
       }
     },
     {
+      "id": "liga-betplay-2026-ii-2026-11-08-deportes-tolima-millonarios",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-11-08T18:10:00-05:00",
+      "ciudad": "Ibagué",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-tolima",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 1
+      }
+    },
+    {
       "id": "liga-betplay-2026-ii-2026-11-08-alianza-fc-llaneros",
       "torneo": "Liga BetPlay 2026-II",
       "fase": "Fecha 18",
       "fecha": 18,
       "internacional": false,
       "fechaHora": "2026-11-08T20:15:00-05:00",
-      "estadio": "Armando Maestre Pavajeau",
-      "ciudad": "Valledupar",
       "estado": "finalizado",
       "local": {
         "equipo": "alianza-fc",
@@ -343,8 +513,7 @@
       "fase": "Fecha 18",
       "fecha": 18,
       "internacional": false,
-      "fechaHora": "2026-11-09T12:00:00-05:00",
-      "estadio": "Romelio Martínez",
+      "fechaHora": "2026-11-09T19:00:00-05:00",
       "ciudad": "Barranquilla",
       "estado": "finalizado",
       "local": {
@@ -354,6 +523,41 @@
       "visitante": {
         "equipo": "cucuta-deportivo",
         "goles": 0
+      }
+    },
+    {
+      "id": "copa-betplay-2026-2026-11-10-internacional-de-bogota-america-de-cali",
+      "torneo": "Copa BetPlay 2026",
+      "fase": "Semifinales, ida",
+      "internacional": false,
+      "fechaHora": "2026-11-10T12:00:00-05:00",
+      "estadio": "Metropolitano de Techo",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "america-de-cali",
+        "goles": 2
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-11-12-deportivo-pasto-junior",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2026-11-12T12:00:00-05:00",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-pasto",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "junior",
+        "goles": 1
       }
     },
     {
@@ -394,6 +598,24 @@
       }
     },
     {
+      "id": "liga-betplay-2026-ii-2026-11-13-internacional-de-bogota-independiente-santa-fe",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2026-11-13T12:00:00-05:00",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "internacional-de-bogota",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-santa-fe",
+        "goles": 2
+      }
+    },
+    {
       "id": "liga-betplay-2026-ii-2026-11-14-aguilas-doradas-independiente-medellin",
       "torneo": "Liga BetPlay 2026-II",
       "fase": "Fecha 19",
@@ -419,7 +641,6 @@
       "fecha": 19,
       "internacional": false,
       "fechaHora": "2026-11-14T12:00:00-05:00",
-      "estadio": "El Campín",
       "ciudad": "Bogotá",
       "estado": "finalizado",
       "local": {
@@ -449,32 +670,13 @@
       }
     },
     {
-      "id": "liga-betplay-2026-ii-2026-11-14-deportivo-cali-deportes-tolima",
-      "torneo": "Liga BetPlay 2026-II",
-      "fase": "Fecha 19",
-      "fecha": 19,
-      "internacional": false,
-      "fechaHora": "2026-11-14T15:30:00-05:00",
-      "estadio": "Estadio Deportivo Cali",
-      "ciudad": "Palmira",
-      "estado": "finalizado",
-      "local": {
-        "equipo": "deportivo-cali",
-        "goles": 2
-      },
-      "visitante": {
-        "equipo": "deportes-tolima",
-        "goles": 2
-      }
-    },
-    {
       "id": "liga-betplay-2026-ii-2026-11-14-deportivo-pereira-america-de-cali",
       "torneo": "Liga BetPlay 2026-II",
       "fase": "Fecha 19",
       "fecha": 19,
       "internacional": false,
-      "fechaHora": "2026-11-14T15:30:00-05:00",
-      "ciudad": "Pereira",
+      "fechaHora": "2026-11-14T12:00:00-05:00",
+      "ciudad": "Yopal",
       "estado": "finalizado",
       "local": {
         "equipo": "deportivo-pereira",
@@ -491,7 +693,7 @@
       "fase": "Fecha 19",
       "fecha": 19,
       "internacional": false,
-      "fechaHora": "2026-11-14T15:30:00-05:00",
+      "fechaHora": "2026-11-14T12:00:00-05:00",
       "ciudad": "Bucaramanga",
       "estado": "finalizado",
       "local": {
@@ -501,6 +703,61 @@
       "visitante": {
         "equipo": "fortaleza-ceif",
         "goles": 0
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-11-14-cucuta-deportivo-jaguares-de-cordoba",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2026-11-14T12:00:00-05:00",
+      "ciudad": "Cúcuta",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "cucuta-deportivo",
+        "goles": 2
+      },
+      "visitante": {
+        "nombre": "Jaguares de Córdoba",
+        "goles": 0
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-11-14-deportivo-cali-deportes-tolima",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 19",
+      "fecha": 19,
+      "internacional": false,
+      "fechaHora": "2026-11-14T15:30:00-05:00",
+      "estadio": "Estadio de Palmaseca",
+      "ciudad": "Palmira",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportivo-cali",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "deportes-tolima",
+        "goles": 2
+      }
+    },
+    {
+      "id": "copa-betplay-2026-2026-11-17-america-de-cali-internacional-de-bogota",
+      "torneo": "Copa BetPlay 2026",
+      "fase": "Semifinales, vuelta",
+      "internacional": false,
+      "fechaHora": "2026-11-17T12:00:00-05:00",
+      "estadio": "Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "america-de-cali",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "internacional-de-bogota",
+        "goles": 1
       }
     },
     {
@@ -544,7 +801,6 @@
       "fase": "Final, ida",
       "internacional": false,
       "fechaHora": "2026-11-23T12:00:00-05:00",
-      "ciudad": "Yumbo",
       "estado": "finalizado",
       "local": {
         "nombre": "Boca Juniors de Cali",
@@ -675,6 +931,7 @@
       "fase": "Final, vuelta",
       "internacional": false,
       "fechaHora": "2026-11-28T12:00:00-05:00",
+      "estadio": "Centenario",
       "ciudad": "Armenia",
       "estado": "finalizado",
       "local": {
@@ -770,6 +1027,24 @@
       }
     },
     {
+      "id": "liga-betplay-2026-ii-2026-12-05-atletico-bucaramanga-millonarios",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Cuadrangulares Grupo B, fecha 5",
+      "internacional": false,
+      "fechaHora": "2026-12-05T12:00:00-05:00",
+      "estadio": "Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "atletico-bucaramanga",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "millonarios",
+        "goles": 0
+      }
+    },
+    {
       "id": "liga-betplay-2026-ii-2026-12-06-independiente-medellin-atletico-nacional",
       "torneo": "Liga BetPlay 2026-II",
       "fase": "Cuadrangulares, fecha 5 (Grupo A)",
@@ -804,9 +1079,10 @@
     {
       "id": "liga-betplay-2026-ii-2026-12-08-america-de-cali-atletico-bucaramanga",
       "torneo": "Liga BetPlay 2026-II",
-      "fase": "Cuadrangulares Grupo B, fecha 6",
+      "fase": "Cuadrangulares, Grupo B, fecha 6",
+      "fecha": 6,
       "internacional": false,
-      "fechaHora": "2026-12-08T12:00:00-05:00",
+      "fechaHora": "2026-12-08T20:15:00-05:00",
       "estadio": "Pascual Guerrero",
       "ciudad": "Cali",
       "estado": "finalizado",
@@ -822,9 +1098,10 @@
     {
       "id": "liga-betplay-2026-ii-2026-12-08-millonarios-deportivo-cali",
       "torneo": "Liga BetPlay 2026-II",
-      "fase": "Cuadrangulares, fecha 6 (Grupo B)",
+      "fase": "Cuadrangulares, Grupo B, fecha 6",
+      "fecha": 6,
       "internacional": false,
-      "fechaHora": "2026-12-08T12:00:00-05:00",
+      "fechaHora": "2026-12-08T20:15:00-05:00",
       "estadio": "El Campín",
       "ciudad": "Bogotá",
       "estado": "finalizado",
@@ -840,9 +1117,12 @@
     {
       "id": "liga-betplay-2026-ii-2026-12-09-atletico-nacional-once-caldas",
       "torneo": "Liga BetPlay 2026-II",
-      "fase": "Cuadrangulares, fecha 6 (Grupo A)",
+      "fase": "Cuadrangulares, Grupo A, fecha 6",
+      "fecha": 6,
       "internacional": false,
-      "fechaHora": "2026-12-09T21:30:00-05:00",
+      "fechaHora": "2026-12-09T19:30:00-05:00",
+      "estadio": "Atanasio Girardot",
+      "ciudad": "Medellín",
       "estado": "finalizado",
       "local": {
         "equipo": "atletico-nacional",
@@ -856,9 +1136,10 @@
     {
       "id": "liga-betplay-2026-ii-2026-12-09-independiente-santa-fe-independiente-medellin",
       "torneo": "Liga BetPlay 2026-II",
-      "fase": "Cuadrangulares, fecha 6 (Grupo A)",
+      "fase": "Cuadrangulares, Grupo A, fecha 6",
+      "fecha": 6,
       "internacional": false,
-      "fechaHora": "2026-12-09T21:30:00-05:00",
+      "fechaHora": "2026-12-09T19:30:00-05:00",
       "estadio": "El Campín",
       "ciudad": "Bogotá",
       "estado": "finalizado",
@@ -879,12 +1160,14 @@
       "fechaHora": "2026-12-13T18:30:00-05:00",
       "estadio": "El Campín",
       "ciudad": "Bogotá",
-      "estado": "programado",
+      "estado": "finalizado",
       "local": {
-        "equipo": "independiente-santa-fe"
+        "equipo": "independiente-santa-fe",
+        "goles": 0
       },
       "visitante": {
-        "equipo": "atletico-bucaramanga"
+        "equipo": "atletico-bucaramanga",
+        "goles": 2
       }
     },
     {
@@ -893,7 +1176,7 @@
       "fase": "Final, ida",
       "internacional": false,
       "fechaHora": "2026-12-15T19:30:00-05:00",
-      "estadio": "Estadio Pascual Guerrero",
+      "estadio": "Pascual Guerrero",
       "ciudad": "Cali",
       "estado": "programado",
       "local": {
@@ -937,6 +1220,80 @@
     }
   ],
   "noticias": [
+    {
+      "id": "n-b230765fff2b",
+      "titulo": "Bucaramanga le ganó 2-0 a Santa Fe y tomó ventaja en la final",
+      "resumen": "Con goles de Fabry Castro y Emerson Batalla, Atlético Bucaramanga se llevó en El Campín la ida de la final de la Liga BetPlay 2026-II. La vuelta es el miércoles 16 de diciembre a las 7:30 p. m. en el Américo Montanini.",
+      "fuente": "Vanguardia",
+      "url": "https://www.vanguardia.com/deportes/futbol/2026/12/13/atletico-bucaramanga-se-ilusiona-con-la-segunda-estrella-tras-vencer-2-0-a-santa-fe-en-la-final-de-ida/",
+      "fecha": "2026-12-14T07:13:00-05:00",
+      "categoria": "general",
+      "equipos": [
+        "atletico-bucaramanga",
+        "independiente-santa-fe"
+      ]
+    },
+    {
+      "id": "n-fc1c500867f0",
+      "titulo": "Internacional de Bogotá confirma la salida de cinco jugadores",
+      "resumen": "El club informó en un comunicado oficial que cinco futbolistas dejan la plantilla. La publicación consultada no detalla sus nombres en el texto.",
+      "fuente": "Gol Caracol",
+      "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/mercado-de-fichajes-del-futbol-colombiano-en-vivo-hoy-junior-trajo-jugador-mundialista-so35#internacional-de-bogota-confirma-cinco-jugadores-que-salen-1797271433988",
+      "fecha": "2026-12-14T13:03:00-05:00",
+      "categoria": "salida",
+      "equipos": [
+        "internacional-de-bogota"
+      ]
+    },
+    {
+      "id": "n-8a49f67b092d",
+      "titulo": "Santa Fe confirma lesión de Omar Fernández Frasica tras la final de ida",
+      "resumen": "El club informó un golpe muscular en el isquiotibial izquierdo, sin dar tiempo de recuperación. Es duda para la vuelta en Bucaramanga, luego de la derrota 0-2 en El Campín.",
+      "fuente": "Win Sports",
+      "url": "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-anuncio-la-lesion-de-una-de-sus-figuras-tras-la-final-485730",
+      "fecha": "2026-12-14T12:14:08-05:00",
+      "categoria": "general",
+      "equipos": [
+        "independiente-santa-fe",
+        "atletico-bucaramanga"
+      ]
+    },
+    {
+      "id": "n-62b94780249b",
+      "titulo": "Diego Calcaterra y Leider Berdugo salen de Cúcuta Deportivo",
+      "resumen": "Los dos jugadores no continuarán en el equipo motilón, dentro de los movimientos de plantilla tras la temporada 2026.",
+      "fuente": "Gol Caracol",
+      "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/mercado-de-fichajes-del-futbol-colombiano-en-vivo-hoy-junior-trajo-jugador-mundialista-so35#hay-movimientos-en-el-cucuta-deportivo-1797258695079",
+      "fecha": "2026-12-14T09:31:00-05:00",
+      "categoria": "salida",
+      "equipos": [
+        "cucuta-deportivo"
+      ]
+    },
+    {
+      "id": "n-65ddfa4ab915",
+      "titulo": "Millonarios anuncia la salida de cuatro jugadores",
+      "resumen": "Carlos Darwin Quintero, Santiago Giordana, Leonai Souza y el canterano Stiven Vega no continuarán en el equipo azul.",
+      "fuente": "Gol Caracol",
+      "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/mercado-de-fichajes-del-futbol-colombiano-en-vivo-hoy-junior-trajo-jugador-mundialista-so35#que-pasara-con-mackalister-silva-1797258553939",
+      "fecha": "2026-12-14T09:29:00-05:00",
+      "categoria": "salida",
+      "equipos": [
+        "millonarios"
+      ]
+    },
+    {
+      "id": "n-aec7847703c4",
+      "titulo": "Nicolás Rodríguez no sigue en Atlético Nacional",
+      "resumen": "El club no hará uso de la opción de compra del jugador, que estaba a préstamo desde Orlando City. Su próximo destino aún no está definido.",
+      "fuente": "Gol Caracol",
+      "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/mercado-de-fichajes-del-futbol-colombiano-en-vivo-hoy-junior-trajo-jugador-mundialista-so35#nicolas-rodriguez-no-sigue-en-atletico-nacional-1797258232669",
+      "fecha": "2026-12-14T09:23:00-05:00",
+      "categoria": "salida",
+      "equipos": [
+        "atletico-nacional"
+      ]
+    },
     {
       "id": "n-d8874c140f3a",
       "titulo": "Bucaramanga venció a América en el Pascual y está en la final de la Liga",

@@ -553,4 +553,8 @@ Decisiones de construcción:
   En GitHub Actions: un Secret.
 - **Entre torneos** la tabla queda en `null` y la web muestra el aviso (`entreTorneos`). Hoy (dic 2026) la tabla real incluye a Chicó y Jaguares,
   que no tienen ficha: el agente debe responder "entre torneos" hasta que arranque la Liga 2027-I.
+- **Corrida del 14 dic 2026** (completa, Sonnet): bug corregido, los partidos se aplican antes que la tabla (un "programado" viejo hacía rechazar la tabla).
+  A mano se quitaron 3 noticias: un fichaje sin exámenes médicos, una de fútbol femenino y una de la Sub-19. Pendiente: precisar esas exclusiones en `agente/prompts.ts`.
+- La foto grande de la portada es la del equipo de la noticia principal (la primera de `noticias`). Una noticia fijada a mano solo dura hasta la siguiente corrida.
+- La foto `atletico-nacional-libertadores` tiene **permiso pendiente**: no subirla ni publicarla hasta confirmar autor y licencia.
 - Pendiente: las webs oficiales de los clubes en la lista blanca (el dueño las verifica); el segundo ascendido necesita ficha para entrar en la tabla.

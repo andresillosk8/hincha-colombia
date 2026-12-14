@@ -19,7 +19,11 @@ const porDia = (ps: Partido[]) => {
 const liga = din.partidos.filter((p) => deLaFecha(p, din));
 const numeros = [...new Set(liga.map((p) => p.fecha!))].sort((a, b) => a - b);
 const fechas = numeros.map((n) => ({ n, dias: porDia(liga.filter((p) => p.fecha === n)) }));
-const otrasFases = porDia(await partidosSinFecha());
+const sinFecha = await partidosSinFecha();
+const bloquesSinFecha = [
+  { id: 't-proximos', titulo: 'Próximos partidos', dias: porDia(sinFecha.filter((p) => p.estado !== 'finalizado')) },
+  { id: 't-recientes', titulo: 'Resultados recientes', dias: porDia(sinFecha.filter((p) => p.estado === 'finalizado')).reverse() },
+].filter((b) => b.dias.length);
 const internacionales = din.partidos.filter((p) => p.internacional);
 const intProximos = porDia(internacionales.filter((p) => p.estado !== 'finalizado'));
 const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finalizado')).reverse();
@@ -35,11 +39,11 @@ const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finaliza
     <p class="mt-0 mb-7 text-[15px] text-ink2">{torneoActual(din)}. Horarios en hora de Colombia.</p>
 
     {
-      otrasFases.length > 0 && (
-        <section class="mb-10" aria-labelledby="t-finales">
-          <h2 id="t-finales" class="sec">Finales y copas</h2>
+      bloquesSinFecha.map((b) => (
+        <section class="mb-10" aria-labelledby={b.id}>
+          <h2 id={b.id} class="sec">{b.titulo}</h2>
           <div class="flex flex-col gap-5">
-            {otrasFases.map((ps) => (
+            {b.dias.map((ps) => (
               <div>
                 <h3 class="mt-0 mb-2.5 text-[15px] font-bold tracking-normal text-ink2 first-letter:uppercase">{diaLargo(ps[0].fechaHora)}</h3>
                 <div class="card">
@@ -51,10 +55,10 @@ const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finaliza
             ))}
           </div>
         </section>
-      )
+      ))
     }
     {
-      fechas.length === 0 && otrasFases.length === 0 && (
+      fechas.length === 0 && bloquesSinFecha.length === 0 && (
         <p class="card m-0 mb-10 p-5 text-sm text-mute">No hay partidos programados por ahora.</p>
       )
     }

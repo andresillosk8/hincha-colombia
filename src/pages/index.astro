@@ -14,11 +14,16 @@ const aviso = avisoEntreTorneos(din);
 const equipos = await clubes();
 const nFecha = await fechaActual();
 // Con fechas numeradas se muestra la fecha actual; en fases finales y copas, lo reciente y lo próximo.
-const partidosFecha = nFecha !== null ? din.partidos.filter((p) => deLaFecha(p, din) && p.fecha === nFecha) : await partidosSinFecha();
+const sinFecha = nFecha !== null ? [] : await partidosSinFecha();
+const partidosFecha = nFecha !== null ? din.partidos.filter((p) => deLaFecha(p, din) && p.fecha === nFecha) : sinFecha.filter((p) => p.estado !== 'finalizado');
+// Entre torneos, los resultados ya jugados van aparte (del más reciente al más antiguo), no en "Próximos partidos".
+const recientes = sinFecha.filter((p) => p.estado === 'finalizado').reverse().slice(0, 6);
 const [principal, ...resto] = din.noticias;
 const destacadas = resto.slice(0, 3);
 const ultimas = resto.slice(3, 9);
-const fotoHero = foto('campin-lateral-norte')!;
+// La foto grande es la del equipo de la noticia principal, para no ilustrarla con la hinchada de otro club.
+const equipoHero = principal?.equipos.map((s) => porSlug.get(s)).find((e) => e?.foto);
+const fotoHero = foto(equipoHero?.foto) ?? foto('campin-lateral-norte')!;
 const fotoSel = foto('campin-seleccion')!;
 const sel = porSlug.get('seleccion-colombia')!;
 const proxSel = (await proximosPartidos('seleccion-colombia', 1))[0];
@@ -43,7 +48,7 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
     principal && (
       <section class="flex flex-col min-[900px]:flex-row" aria-label="Noticia principal">
         <div class="relative min-h-[460px] min-[900px]:flex-[1.3_1_0%] [clip-path:polygon(0_0,100%_0,84%_100%,0_100%)] max-[899px]:min-h-[260px] max-[899px]:[clip-path:polygon(0_0,100%_0,100%_86%,0_100%)]">
-          <Image src={fotoHero.src} alt={fotoHero.alt} widths={[640, 960, 1400]} sizes="(max-width: 899px) 100vw, 55vw" class="absolute inset-0 h-full w-full object-cover" loading="eager" fetchpriority="high" />
+          <Image src={fotoHero.src} alt={fotoHero.alt} style={`object-position:${fotoHero.enfoque ?? 'center'}`} widths={[640, 960, 1400]} sizes="(max-width: 899px) 100vw, 55vw" class="absolute inset-0 h-full w-full object-cover" loading="eager" fetchpriority="high" />
           <div class="absolute inset-0 bg-[linear-gradient(0deg,rgba(0,0,0,.45),transparent_45%)]" />
           <span class="absolute top-4 left-5 text-[11px] text-white/80 [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">{fotoHero.credito}</span>
         </div>
@@ -92,7 +97,7 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
       <div class="min-w-0 flex-[1_1_260px]">
         <h2 class="mt-0 mb-2.5 text-[clamp(28px,3.2vw,36px)] leading-[1.1] font-extrabold">{nFecha !== null ? 'Partidos de la fecha' : 'Próximos partidos'}</h2>
         <p class="mt-0 mb-5.5 max-w-[34ch] text-[15px] leading-relaxed text-[#C9D4EA]">
-          {nFecha !== null ? `Fecha ${nFecha} de la ${torneoActual(din)}.` : 'Finales y partidos de copa.'} Resultados de lo que ya se jugó y horarios de lo que viene.
+          {nFecha !== null ? `Fecha ${nFecha} de la ${torneoActual(din)}. Resultados de lo que ya se jugó y horarios de lo que viene.` : 'Finales y partidos de copa que se vienen, con su horario.'}
         </p>
         <a href="/calendario" class="btn-w">Ver calendario</a>
       </div>
@@ -100,6 +105,19 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
         {partidosFecha.length ? partidosFecha.map((p) => <TarjetaPartido p={p} porSlug={porSlug} />) : <p class="m-0 text-[15px] text-[#C9D4EA]">No hay partidos programados por ahora.</p>}
       </div>
     </div>
+    {
+      recientes.length > 0 && (
+        <div class="wrap flex flex-wrap items-center gap-x-10 gap-y-7 pb-12">
+          <div class="min-w-0 flex-[1_1_260px]">
+            <h2 class="mt-0 mb-2.5 text-[clamp(24px,2.6vw,30px)] leading-[1.1] font-extrabold">Resultados recientes</h2>
+            <p class="m-0 max-w-[34ch] text-[15px] leading-relaxed text-[#C9D4EA]">Lo último que se jugó, del más reciente al más antiguo.</p>
+          </div>
+          <div class="flex min-w-0 flex-[999_1_560px] snap-x gap-4 overflow-x-auto px-1 pt-1.5 pb-3.5" tabindex="0" role="region" aria-label="Resultados recientes (se desliza de lado)">
+            {recientes.map((p) => <TarjetaPartido p={p} porSlug={porSlug} />)}
+          </div>
+        </div>
+      )
+    }
   </section>
 
   {/* 3. Noticias confirmadas + tabla resumida */}

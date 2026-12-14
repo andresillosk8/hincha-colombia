@@ -27,3 +27,6 @@ fotos-candidatas/
 agente/paginas/
 agente/salida/
 agente/grabaciones/ultima/
+
+# Fotos que entrega el dueño, antes de procesarlas (no se suben)
+fotos-nuevas/
