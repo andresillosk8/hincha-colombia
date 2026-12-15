@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-15T13:33:00Z",
+    "actualizado": "2026-12-15T13:51:50Z",
     "muestra": false,
     "temporada": "2027"
   },
@@ -1319,6 +1319,19 @@
       "foto": "america-once-caldas-final-copa-2026"
     },
     {
+      "id": "n-49013ec68eb3",
+      "titulo": "América llega a la final de Copa sin Adrián Ramos, Ómar Bertel ni Jan Lucumí",
+      "resumen": "Los tres están lesionados y no estarán en la ida ante Once Caldas en el Pascual Guerrero. El resto de la plantilla está disponible para el técnico.",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-y-once-caldas-primer-sorbo-por-el-consuelo-de-la-temporada-el-titulo-de-la-copa-colombia-3609379",
+      "fecha": "2026-12-14T22:15:45-05:00",
+      "categoria": "copas",
+      "equipos": [
+        "america-de-cali",
+        "once-caldas"
+      ]
+    },
+    {
       "id": "n-fc1c500867f0",
       "titulo": "Internacional de Bogotá confirma la salida de cinco jugadores",
       "resumen": "El club informó en un comunicado oficial que cinco futbolistas dejan la plantilla. La publicación consultada no detalla sus nombres en el texto.",
@@ -1341,6 +1354,19 @@
       "equipos": [
         "independiente-santa-fe",
         "atletico-bucaramanga"
+      ]
+    },
+    {
+      "id": "n-062f3e91846e",
+      "titulo": "Junior confirma a Bryan Rovira y Junior Hernández para 2027",
+      "resumen": "El volante y el lateral izquierdo llegan desde Deportes Tolima y son los primeros refuerzos confirmados del equipo barranquillero para la próxima temporada.",
+      "fuente": "El Espectador",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/junior-fc/asi-se-refuerza-junior-de-barranquilla-para-2027-francisco-calvo-rovira-y-mas-fichajes/",
+      "fecha": "2026-12-14T10:51:14-05:00",
+      "categoria": "fichaje",
+      "equipos": [
+        "junior",
+        "deportes-tolima"
       ]
     },
     {
