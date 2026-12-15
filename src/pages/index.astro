@@ -24,6 +24,8 @@ const ultimas = resto.slice(3, 9);
 // La foto grande es la de la noticia principal si tiene una propia; si no, la de su equipo, para no ilustrarla con la hinchada de otro club.
 const equipoHero = principal?.equipos.map((s) => porSlug.get(s)).find((e) => e?.foto);
 const fotoHero = foto(principal?.foto) ?? foto(equipoHero?.foto) ?? foto('campin-lateral-norte')!;
+// En celular, una foto propia vertical se muestra más alta para no cortar a los jugadores; una horizontal, en su proporción.
+const fotoVertical = !!principal?.foto && fotoHero.src.height > fotoHero.src.width;
 const fotoSel = foto('campin-seleccion')!;
 const sel = porSlug.get('seleccion-colombia')!;
 const proxSel = (await proximosPartidos('seleccion-colombia', 1))[0];
@@ -47,10 +49,10 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
   {
     principal && (
       <section class="flex flex-col min-[900px]:flex-row" aria-label="Noticia principal">
-        <div class:list={["relative min-h-[460px] min-[900px]:flex-[1.3_1_0%] [clip-path:polygon(0_0,100%_0,84%_100%,0_100%)] max-[899px]:[clip-path:polygon(0_0,100%_0,100%_86%,0_100%)]", principal.foto ? "max-[899px]:min-h-[min(88vw,560px)]" : "max-[899px]:min-h-[260px]"]}>
+        <div class:list={["relative min-h-[460px] min-[900px]:flex-[1.3_1_0%] [clip-path:polygon(0_0,100%_0,84%_100%,0_100%)] max-[899px]:[clip-path:polygon(0_0,100%_0,100%_86%,0_100%)]", fotoVertical ? "max-[899px]:min-h-[min(88vw,560px)]" : principal.foto ? "max-[899px]:min-h-[62vw]" : "max-[899px]:min-h-[260px]"]}>
           <Image src={fotoHero.src} alt={fotoHero.alt} style={`object-position:${fotoHero.enfoque ?? 'center'}`} widths={[640, 960, 1400]} sizes="(max-width: 899px) 100vw, 55vw" class="absolute inset-0 h-full w-full object-cover" loading="eager" fetchpriority="high" />
           <div class="absolute inset-0 bg-[linear-gradient(0deg,rgba(0,0,0,.45),transparent_45%)]" />
-          <span class="absolute left-5 bottom-4 max-[899px]:bottom-[15%] text-[11px] text-white/80 [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">{fotoHero.credito}</span>
+          <span class="absolute left-5 bottom-4 max-[899px]:bottom-[10%] text-[11px] text-white/80 [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">{fotoHero.credito}</span>
         </div>
         <div class="flex min-w-0 flex-col justify-center px-5 min-[900px]:flex-[1_1_0%] pt-5 pb-9 min-[900px]:py-12 min-[900px]:pr-12 min-[900px]:pl-6">
           {(() => {

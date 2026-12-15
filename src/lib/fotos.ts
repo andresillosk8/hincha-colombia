@@ -15,6 +15,8 @@ interface Credito {
   alt: string;
   /** Punto de enfoque al recortar (CSS object-position). Por defecto, el centro. */
   enfoque?: string;
+  /** true si no es una foto sino una ilustración (p. ej. hecha con IA): el crédito lo dice, para no confundirla con una foto real. */
+  ilustracion?: boolean;
 }
 
 export interface Foto extends Credito {
@@ -30,7 +32,7 @@ export function foto(nombre: string | null | undefined): Foto | null {
   const archivo = archivos[`../assets/fotos/${nombre}.jpg`];
   const c = tabla[nombre];
   if (!archivo || !c) throw new Error(`Foto desconocida: "${nombre}". Revisa src/assets/fotos y src/data/fotos.json.`);
-  return { ...c, src: archivo.default, credito: `Foto: ${c.autor}, ${c.licencia}` };
+  return { ...c, src: archivo.default, credito: `${c.ilustracion ? 'Ilustración' : 'Foto'}: ${c.autor}, ${c.licencia}` };
 }
 
 /** Fotos que se usan en el sitio (para la lista de créditos). */

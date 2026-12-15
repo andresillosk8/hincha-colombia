@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-14T19:31:10Z",
+    "actualizado": "2026-12-15T13:33:00Z",
     "muestra": false,
     "temporada": "2027"
   },
@@ -140,7 +140,6 @@
       "fecha": 15,
       "internacional": false,
       "fechaHora": "2026-10-20T18:15:00-05:00",
-      "estadio": "Metropolitano de Techo",
       "ciudad": "Bogotá",
       "estado": "finalizado",
       "local": {
@@ -150,7 +149,8 @@
       "visitante": {
         "equipo": "fortaleza-ceif",
         "goles": 1
-      }
+      },
+      "estadio": "Metropolitano de Techo"
     },
     {
       "id": "liga-betplay-2026-ii-2026-10-20-cucuta-deportivo-atletico-nacional",
@@ -232,6 +232,7 @@
       "fecha": 16,
       "internacional": false,
       "fechaHora": "2026-10-25T12:00:00-05:00",
+      "ciudad": "Valledupar",
       "estado": "finalizado",
       "local": {
         "equipo": "alianza-fc",
@@ -240,6 +241,25 @@
       "visitante": {
         "equipo": "internacional-de-bogota",
         "goles": 0
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-10-25-fortaleza-ceif-deportivo-cali",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 16",
+      "fecha": 16,
+      "internacional": false,
+      "fechaHora": "2026-10-25T12:00:00-05:00",
+      "estadio": "Estadio Metropolitano de Techo",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "goles": 1
+      },
+      "visitante": {
+        "equipo": "deportivo-cali",
+        "goles": 1
       }
     },
     {
@@ -347,13 +367,32 @@
       }
     },
     {
+      "id": "liga-betplay-2026-ii-2026-11-01-independiente-medellin-alianza-fc",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 17",
+      "fecha": 17,
+      "internacional": false,
+      "fechaHora": "2026-11-01T12:00:00-05:00",
+      "ciudad": "Medellín",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "independiente-medellin",
+        "goles": 2
+      },
+      "visitante": {
+        "equipo": "alianza-fc",
+        "goles": 1
+      }
+    },
+    {
       "id": "liga-betplay-2026-ii-2026-11-02-aguilas-doradas-fortaleza-ceif",
       "torneo": "Liga BetPlay 2026-II",
       "fase": "Fecha 17",
       "fecha": 17,
       "internacional": false,
       "fechaHora": "2026-11-02T16:05:00-05:00",
-      "ciudad": "Rionegro",
+      "estadio": "Estadio Atanasio Girardot",
+      "ciudad": "Medellín",
       "estado": "finalizado",
       "local": {
         "equipo": "aguilas-doradas",
@@ -416,6 +455,25 @@
       "visitante": {
         "equipo": "internacional-de-bogota",
         "goles": 1
+      }
+    },
+    {
+      "id": "liga-betplay-2026-ii-2026-11-06-fortaleza-ceif-independiente-medellin",
+      "torneo": "Liga BetPlay 2026-II",
+      "fase": "Fecha 18",
+      "fecha": 18,
+      "internacional": false,
+      "fechaHora": "2026-11-06T12:00:00-05:00",
+      "estadio": "Estadio Metropolitano de Techo",
+      "ciudad": "Bogotá",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "fortaleza-ceif",
+        "goles": 0
+      },
+      "visitante": {
+        "equipo": "independiente-medellin",
+        "goles": 3
       }
     },
     {
@@ -497,6 +555,8 @@
       "fecha": 18,
       "internacional": false,
       "fechaHora": "2026-11-08T20:15:00-05:00",
+      "estadio": "Estadio Armando Maestre Pavajeau",
+      "ciudad": "Valledupar",
       "estado": "finalizado",
       "local": {
         "equipo": "alianza-fc",
@@ -514,6 +574,7 @@
       "fecha": 18,
       "internacional": false,
       "fechaHora": "2026-11-09T19:00:00-05:00",
+      "estadio": "Estadio Romelio Martínez",
       "ciudad": "Barranquilla",
       "estado": "finalizado",
       "local": {
@@ -541,6 +602,24 @@
       "visitante": {
         "equipo": "america-de-cali",
         "goles": 2
+      }
+    },
+    {
+      "id": "torneo-betplay-2026-ii-2026-11-11-deportes-quindio-tigres",
+      "torneo": "Torneo BetPlay 2026-II",
+      "fase": "Cuadrangulares, grupo B, fecha 4",
+      "internacional": false,
+      "fechaHora": "2026-11-11T12:00:00-05:00",
+      "estadio": "Estadio Centenario",
+      "ciudad": "Armenia",
+      "estado": "finalizado",
+      "local": {
+        "equipo": "deportes-quindio",
+        "goles": 1
+      },
+      "visitante": {
+        "nombre": "Tigres",
+        "goles": 0
       }
     },
     {
@@ -641,6 +720,7 @@
       "fecha": 19,
       "internacional": false,
       "fechaHora": "2026-11-14T12:00:00-05:00",
+      "estadio": "Estadio El Campín",
       "ciudad": "Bogotá",
       "estado": "finalizado",
       "local": {
@@ -694,6 +774,7 @@
       "fecha": 19,
       "internacional": false,
       "fechaHora": "2026-11-14T12:00:00-05:00",
+      "estadio": "Estadio Américo Montanini",
       "ciudad": "Bucaramanga",
       "estado": "finalizado",
       "local": {
@@ -712,6 +793,7 @@
       "fecha": 19,
       "internacional": false,
       "fechaHora": "2026-11-14T12:00:00-05:00",
+      "estadio": "Estadio General Santander",
       "ciudad": "Cúcuta",
       "estado": "finalizado",
       "local": {
@@ -800,7 +882,9 @@
       "torneo": "Torneo BetPlay 2026-II",
       "fase": "Final, ida",
       "internacional": false,
-      "fechaHora": "2026-11-23T12:00:00-05:00",
+      "fechaHora": "2026-11-23T19:30:00-05:00",
+      "estadio": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
       "estado": "finalizado",
       "local": {
         "nombre": "Boca Juniors de Cali",
@@ -930,8 +1014,8 @@
       "torneo": "Torneo BetPlay 2026-II",
       "fase": "Final, vuelta",
       "internacional": false,
-      "fechaHora": "2026-11-28T12:00:00-05:00",
-      "estadio": "Centenario",
+      "fechaHora": "2026-11-28T16:30:00-05:00",
+      "estadio": "Estadio Centenario",
       "ciudad": "Armenia",
       "estado": "finalizado",
       "local": {
@@ -1176,7 +1260,7 @@
       "fase": "Final, ida",
       "internacional": false,
       "fechaHora": "2026-12-15T19:30:00-05:00",
-      "estadio": "Pascual Guerrero",
+      "estadio": "Estadio Olímpico Pascual Guerrero",
       "ciudad": "Cali",
       "estado": "programado",
       "local": {
@@ -1208,7 +1292,7 @@
       "fase": "Final, vuelta",
       "internacional": false,
       "fechaHora": "2026-12-19T18:00:00-05:00",
-      "estadio": "Palogrande",
+      "estadio": "Estadio Palogrande",
       "ciudad": "Manizales",
       "estado": "programado",
       "local": {
@@ -1221,18 +1305,18 @@
   ],
   "noticias": [
     {
-      "id": "n-b230765fff2b",
-      "titulo": "Bucaramanga le ganó 2-0 a Santa Fe y tomó ventaja en la final",
-      "resumen": "Con goles de Fabry Castro y Emerson Batalla, Atlético Bucaramanga se llevó en El Campín la ida de la final de la Liga BetPlay 2026-II. La vuelta es el miércoles 16 de diciembre a las 7:30 p. m. en el Américo Montanini.",
-      "fuente": "Vanguardia",
-      "url": "https://www.vanguardia.com/deportes/futbol/2026/12/13/atletico-bucaramanga-se-ilusiona-con-la-segunda-estrella-tras-vencer-2-0-a-santa-fe-en-la-final-de-ida/",
-      "fecha": "2026-12-14T07:13:00-05:00",
-      "categoria": "general",
+      "id": "n-final-copa-ida-2026",
+      "titulo": "Hoy arranca la final de la Copa BetPlay: América recibe a Once Caldas",
+      "resumen": "La ida se juega este martes a las 7:30 p. m. en el Pascual Guerrero, con transmisión de Win Sports+. América busca su primera Copa BetPlay. La vuelta es el sábado 19 a las 6:00 p. m. en el Palogrande de Manizales.",
+      "fuente": "El Espectador",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/america-de-cali/america-vs-once-caldas-fecha-hora-y-donde-ver-la-final-de-la-copa-betplay-2026/",
+      "fecha": "2026-12-14T09:43:51-05:00",
+      "categoria": "copas",
       "equipos": [
-        "atletico-bucaramanga",
-        "independiente-santa-fe"
+        "america-de-cali",
+        "once-caldas"
       ],
-      "foto": "bucaramanga-final-ida-2026"
+      "foto": "america-once-caldas-final-copa-2026"
     },
     {
       "id": "n-fc1c500867f0",
@@ -1294,6 +1378,20 @@
       "equipos": [
         "atletico-nacional"
       ]
+    },
+    {
+      "id": "n-b230765fff2b",
+      "titulo": "Bucaramanga le ganó 2-0 a Santa Fe y tomó ventaja en la final",
+      "resumen": "Con goles de Fabry Castro y Emerson Batalla, Atlético Bucaramanga se llevó en El Campín la ida de la final de la Liga BetPlay 2026-II. La vuelta es el miércoles 16 de diciembre a las 7:30 p. m. en el Américo Montanini.",
+      "fuente": "Vanguardia",
+      "url": "https://www.vanguardia.com/deportes/futbol/2026/12/13/atletico-bucaramanga-se-ilusiona-con-la-segunda-estrella-tras-vencer-2-0-a-santa-fe-en-la-final-de-ida/",
+      "fecha": "2026-12-14T07:13:00-05:00",
+      "categoria": "general",
+      "equipos": [
+        "atletico-bucaramanga",
+        "independiente-santa-fe"
+      ],
+      "foto": "bucaramanga-final-ida-2026"
     },
     {
       "id": "n-d8874c140f3a",

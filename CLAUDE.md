@@ -558,5 +558,7 @@ Decisiones de construcción:
 - La foto grande de la portada es la del equipo de la noticia principal (la primera de `noticias`). Una noticia fijada a mano solo dura hasta la siguiente corrida.
 - Una noticia puede llevar foto propia (`foto` en `dinamico.json`, opcional; la pone una persona, no el agente). `bucaramanga-final-ida-2026` es una pieza del club;
   el dueño confirmó el permiso el 14 dic 2026.
+- Ilustraciones (`ilustracion: true` en `fotos.json`): el crédito dice "Ilustración", no "Foto". `america-once-caldas-final-copa-2026` la hizo el dueño con IA (15 dic 2026).
+- El agente a veces cambia una hora real por la provisional de las 12:00 en partidos viejos: al combinar a mano se conserva la anterior.
 - La foto `atletico-nacional-libertadores` tiene **permiso pendiente**: no subirla ni publicarla hasta confirmar autor y licencia.
 - Pendiente: las webs oficiales de los clubes en la lista blanca (el dueño las verifica); el segundo ascendido necesita ficha para entrar en la tabla.
