@@ -7,11 +7,17 @@ const { din, porSlug } = await datos();
 const t = din.tabla;
 const aviso = avisoEntreTorneos(din);
 const torneo = torneoActual(din);
+// Entre torneos se muestra la tabla final del torneo anterior (la búsqueda "tabla de posiciones" no debe encontrar una página vacía).
+const ant = (aviso || !t) && din.tablaAnterior ? din.tablaAnterior : null;
+const tituloPagina = ant ? `Tabla de posiciones de la ${ant.torneo}: tabla final y cuadrangulares` : `Tabla de posiciones de la ${torneo}`;
+const descripcion = ant
+  ? `Así terminó la ${ant.torneo}: tabla final del todos contra todos con puntos, goles y diferencia de gol de los 20 equipos, y los cuadrangulares.`
+  : `Tabla de posiciones actualizada de la ${torneo}: puntos, partidos jugados, goles y últimos resultados de los 20 equipos.`;
 ---
 
 <Base
-  titulo={`Tabla de posiciones de la ${torneo}`}
-  descripcion={`Tabla de posiciones actualizada de la ${torneo}: puntos, partidos jugados, goles y últimos resultados de los 20 equipos.`}
+  titulo={tituloPagina}
+  descripcion={descripcion}
   seccion="tabla"
 >
   <section class="wrap pt-12 pb-14">
@@ -32,6 +38,41 @@ const torneo = torneoActual(din);
           <p class="mt-4 mb-0 text-[13px] leading-relaxed text-mute">
             PJ: partidos jugados · G: ganados · E: empatados · P: perdidos · GF: goles a favor · GC: goles en contra · DG: diferencia de gol · Pts: puntos.
             Empate en puntos: se ordena por diferencia de gol y luego por goles a favor.
+          </p>
+        </>
+      )
+    }
+    {
+      ant && (
+        <>
+          <h2 class="sec mt-12">Así terminó la {ant.torneo}</h2>
+          <p class="sub">{ant.fase}. Tabla final.</p>
+          <TablaPosiciones filas={ant.filas} porSlug={porSlug} clasifican={ant.clasifican} completa titulo={`Tabla final, ${ant.torneo}`} leyenda={`Los ${ant.clasifican} primeros clasificaron a los cuadrangulares.`} />
+          <p class="mt-2 mb-0 text-[13px] text-mute sm:hidden">Desliza la tabla de lado para ver todas las columnas.</p>
+          {ant.grupos.length > 0 && (
+            <>
+              <h2 class="sec mt-12">Cuadrangulares</h2>
+              <p class="sub">El primero de cada grupo jugó la final.</p>
+              <div class="grid gap-x-8 gap-y-6 min-[900px]:grid-cols-2">
+                {ant.grupos.map((g) => (
+                  <div class="min-w-0">
+                    <h3 class="mt-0 mb-3 text-lg font-extrabold">{g.nombre}</h3>
+                    <TablaPosiciones filas={g.filas} porSlug={porSlug} clasifican={1} completa titulo={`${ant.torneo}, cuadrangulares, ${g.nombre}`} leyenda="Clasificado a la final." />
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
+          <p class="mt-5 mb-0 text-[13px] leading-relaxed text-mute">
+            PJ: partidos jugados · G: ganados · E: empatados · P: perdidos · GF: goles a favor · GC: goles en contra · DG: diferencia de gol · Pts: puntos.
+            Fuentes:{' '}
+            {ant.fuentes.map((f, i) => (
+              <>
+                {i > 0 && ' y '}
+                <a href={f.url} rel="noopener" target="_blank">{f.nombre}</a>
+              </>
+            ))}
+            .
           </p>
         </>
       )

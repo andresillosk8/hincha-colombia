@@ -58,6 +58,25 @@ export function validarCoherencia(d: DatosDinamicos, slugsValidos: Set<string>):
       errores.push(`Partido ${p.id}: un partido nacional debe usar slugs de equipo (salvo un rival sin ficha, con nombre, en un partido ya jugado).`);
   }
 
+  // Tabla del torneo anterior (y sus grupos): las mismas cuentas que la tabla en juego.
+  const ta = d.tablaAnterior;
+  if (ta) {
+    for (const [nombre, filas, sumaCero] of [[ta.torneo, ta.filas, true], ...ta.grupos.map((g) => [`${ta.torneo}, ${g.nombre}`, g.filas, false] as const)] as const) {
+      for (const [i, f] of filas.entries()) {
+        const n = f.equipo ?? f.nombre;
+        if (f.equipo && !slugsValidos.has(f.equipo)) errores.push(`${nombre}: equipo desconocido "${f.equipo}".`);
+        if (f.pts !== 3 * f.g + f.e) errores.push(`${nombre}: ${n} tiene ${f.pts} pts, pero 3×${f.g} + ${f.e} = ${3 * f.g + f.e}.`);
+        if (f.pj !== f.g + f.e + f.p) errores.push(`${nombre}: ${n} tiene PJ ${f.pj}, pero G+E+P = ${f.g + f.e + f.p}.`);
+        if (i > 0 && f.pts > filas[i - 1].pts) errores.push(`${nombre}: la fila ${i + 1} (${n}) tiene más puntos que la anterior.`);
+      }
+      if (sumaCero) {
+        const a = filas.reduce((s, f) => s + f.gf, 0);
+        const b = filas.reduce((s, f) => s + f.gc, 0);
+        if (a !== b) errores.push(`${nombre}: los goles a favor (${a}) no suman igual que los goles en contra (${b}).`);
+      }
+    }
+  }
+
   // Noticias: equipos conocidos e ids únicos.
   const idsN = new Set<string>();
   for (const n of d.noticias) {

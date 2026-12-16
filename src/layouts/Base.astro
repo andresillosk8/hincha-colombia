@@ -9,11 +9,14 @@ interface Props {
   descripcion: string;
   /** Sección activa del menú. */
   seccion?: 'inicio' | 'equipos' | 'tabla' | 'resultados' | 'seleccion' | 'acerca';
+  /** Pide a los buscadores no indexar la página (p. ej. la ficha del cupo aún sin equipo). */
+  noindex?: boolean;
 }
-const { titulo, descripcion, seccion } = Astro.props;
+const { titulo, descripcion, seccion, noindex = false } = Astro.props;
 const { din } = await datos();
 const tituloCompleto = seccion === 'inicio' ? titulo : `${titulo} | Hincha Colombia`;
-const canonica = new URL(Astro.url.pathname, Astro.site);
+// Firebase sirve URLs limpias (cleanUrls): la canónica va sin "/index.html" ni ".html".
+const canonica = new URL(Astro.url.pathname.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, ''), Astro.site);
 
 const menu = [
   { id: 'inicio', texto: 'Inicio', href: '/' },
@@ -32,7 +35,9 @@ const menu = [
     <title>{tituloCompleto}</title>
     <meta name="description" content={descripcion} />
     <link rel="canonical" href={canonica} />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#0E1116" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_CO" />
@@ -40,7 +45,7 @@ const menu = [
     <meta property="og:title" content={tituloCompleto} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:url" content={canonica} />
-    {din.meta.muestra && <meta name="robots" content="noindex" />}
+    {(din.meta.muestra || noindex) && <meta name="robots" content="noindex" />}
     <!-- Aplica el modo guardado antes de pintar la página, para que no parpadee. -->
     <script is:inline>
       try {

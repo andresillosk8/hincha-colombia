@@ -560,5 +560,10 @@ Decisiones de construcción:
   el dueño confirmó el permiso el 14 dic 2026.
 - Ilustraciones (`ilustracion: true` en `fotos.json`): el crédito dice "Ilustración", no "Foto". `america-once-caldas-final-copa-2026` la hizo el dueño con IA (15 dic 2026).
 - El agente a veces cambia una hora real por la provisional de las 12:00 en partidos viejos: al combinar a mano se conserva la anterior.
+- **SEO (15 dic 2026)**: dirección oficial provisional `https://hincha-colombia.web.app` (`site` en `astro.config.mjs` y `public/robots.txt`; cambiar ambos al comprar el dominio).
+  Canónicas sin `.html`, `sitemap.xml` generado (`src/pages/sitemap.xml.ts`, sin `/por-definir`, que lleva `noindex`), `favicon.ico` y `apple-touch-icon.png`,
+  páginas con caché de 5 min (`firebase.json`). Falta: registrar el sitio en Google Search Console y enviar el sitemap (lo hace el dueño).
+- **Tabla del torneo anterior** (`tablaAnterior` en `dinamico.json`, esquema `TablaCerrada`): entre torneos, `/tabla` y la portada muestran la tabla final de la 2026-II
+  (todos contra todos y cuadrangulares; ESPN y Gol Caracol coinciden). Admite equipos sin ficha con `nombre`. La carga una persona; el agente la conserva.
 - La foto `atletico-nacional-libertadores` tiene **permiso pendiente**: no subirla ni publicarla hasta confirmar autor y licencia.
 - Pendiente: las webs oficiales de los clubes en la lista blanca (el dueño las verifica); el segundo ascendido necesita ficha para entrar en la tabla.

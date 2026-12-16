@@ -64,7 +64,7 @@ const descripcion = esSel
 const vars = `--club:${c.principal};--club-oscuro:${c.oscuro};--club-sec:${c.secundario};--club-acento:${c.acento}`;
 ---
 
-<Base titulo={titulo} descripcion={descripcion} seccion={esSel ? 'seleccion' : 'equipos'}>
+<Base titulo={titulo} descripcion={descripcion} seccion={esSel ? 'seleccion' : 'equipos'} noindex={pendiente}>
   <div class="ficha" style={vars}>
     {/* Encabezado con el color del club */}
     <section class="relative flex flex-col text-white min-[900px]:flex-row" style="background:linear-gradient(120deg,var(--club) 0%,var(--club-oscuro) 100%);border-bottom:6px solid var(--club-sec)">

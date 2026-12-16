@@ -1456,5 +1456,342 @@
         "millonarios"
       ]
     }
-  ]
+  ],
+  "tablaAnterior": {
+    "torneo": "Liga BetPlay 2026-II",
+    "fase": "Todos contra todos (19 fechas)",
+    "clasifican": 8,
+    "filas": [
+      {
+        "equipo": "atletico-nacional",
+        "pj": 19,
+        "g": 12,
+        "e": 4,
+        "p": 3,
+        "gf": 38,
+        "gc": 18,
+        "pts": 40,
+        "ultimos": []
+      },
+      {
+        "equipo": "america-de-cali",
+        "pj": 19,
+        "g": 10,
+        "e": 6,
+        "p": 3,
+        "gf": 31,
+        "gc": 15,
+        "pts": 36,
+        "ultimos": []
+      },
+      {
+        "equipo": "deportivo-cali",
+        "pj": 19,
+        "g": 9,
+        "e": 8,
+        "p": 2,
+        "gf": 28,
+        "gc": 12,
+        "pts": 35,
+        "ultimos": []
+      },
+      {
+        "equipo": "atletico-bucaramanga",
+        "pj": 19,
+        "g": 9,
+        "e": 8,
+        "p": 2,
+        "gf": 31,
+        "gc": 17,
+        "pts": 35,
+        "ultimos": []
+      },
+      {
+        "equipo": "independiente-santa-fe",
+        "pj": 19,
+        "g": 10,
+        "e": 4,
+        "p": 5,
+        "gf": 30,
+        "gc": 18,
+        "pts": 34,
+        "ultimos": []
+      },
+      {
+        "equipo": "independiente-medellin",
+        "pj": 19,
+        "g": 10,
+        "e": 2,
+        "p": 7,
+        "gf": 29,
+        "gc": 25,
+        "pts": 32,
+        "ultimos": []
+      },
+      {
+        "equipo": "millonarios",
+        "pj": 19,
+        "g": 7,
+        "e": 9,
+        "p": 3,
+        "gf": 27,
+        "gc": 16,
+        "pts": 30,
+        "ultimos": []
+      },
+      {
+        "equipo": "once-caldas",
+        "pj": 19,
+        "g": 7,
+        "e": 7,
+        "p": 5,
+        "gf": 23,
+        "gc": 19,
+        "pts": 28,
+        "ultimos": []
+      },
+      {
+        "equipo": "deportes-tolima",
+        "pj": 19,
+        "g": 7,
+        "e": 6,
+        "p": 6,
+        "gf": 25,
+        "gc": 23,
+        "pts": 27,
+        "ultimos": []
+      },
+      {
+        "equipo": "cucuta-deportivo",
+        "pj": 19,
+        "g": 8,
+        "e": 3,
+        "p": 8,
+        "gf": 21,
+        "gc": 26,
+        "pts": 27,
+        "ultimos": []
+      },
+      {
+        "equipo": "aguilas-doradas",
+        "pj": 19,
+        "g": 6,
+        "e": 7,
+        "p": 6,
+        "gf": 22,
+        "gc": 22,
+        "pts": 25,
+        "ultimos": []
+      },
+      {
+        "equipo": "llaneros",
+        "pj": 19,
+        "g": 7,
+        "e": 3,
+        "p": 9,
+        "gf": 21,
+        "gc": 24,
+        "pts": 24,
+        "ultimos": []
+      },
+      {
+        "equipo": "internacional-de-bogota",
+        "pj": 19,
+        "g": 5,
+        "e": 8,
+        "p": 6,
+        "gf": 25,
+        "gc": 25,
+        "pts": 23,
+        "ultimos": []
+      },
+      {
+        "equipo": "junior",
+        "pj": 19,
+        "g": 5,
+        "e": 7,
+        "p": 7,
+        "gf": 26,
+        "gc": 27,
+        "pts": 22,
+        "ultimos": []
+      },
+      {
+        "nombre": "Boyacá Chicó",
+        "pj": 19,
+        "g": 5,
+        "e": 5,
+        "p": 9,
+        "gf": 15,
+        "gc": 29,
+        "pts": 20,
+        "ultimos": []
+      },
+      {
+        "equipo": "alianza-fc",
+        "pj": 19,
+        "g": 5,
+        "e": 3,
+        "p": 11,
+        "gf": 18,
+        "gc": 33,
+        "pts": 18,
+        "ultimos": []
+      },
+      {
+        "equipo": "deportivo-pereira",
+        "pj": 19,
+        "g": 3,
+        "e": 8,
+        "p": 8,
+        "gf": 16,
+        "gc": 28,
+        "pts": 17,
+        "ultimos": []
+      },
+      {
+        "equipo": "deportivo-pasto",
+        "pj": 19,
+        "g": 4,
+        "e": 3,
+        "p": 12,
+        "gf": 13,
+        "gc": 30,
+        "pts": 15,
+        "ultimos": []
+      },
+      {
+        "nombre": "Jaguares de Córdoba",
+        "pj": 19,
+        "g": 3,
+        "e": 4,
+        "p": 12,
+        "gf": 17,
+        "gc": 37,
+        "pts": 13,
+        "ultimos": []
+      },
+      {
+        "equipo": "fortaleza-ceif",
+        "pj": 19,
+        "g": 1,
+        "e": 9,
+        "p": 9,
+        "gf": 17,
+        "gc": 29,
+        "pts": 12,
+        "ultimos": []
+      }
+    ],
+    "grupos": [
+      {
+        "nombre": "Grupo A",
+        "filas": [
+          {
+            "equipo": "independiente-santa-fe",
+            "pj": 6,
+            "g": 3,
+            "e": 2,
+            "p": 1,
+            "gf": 8,
+            "gc": 3,
+            "pts": 11,
+            "ultimos": []
+          },
+          {
+            "equipo": "independiente-medellin",
+            "pj": 6,
+            "g": 3,
+            "e": 0,
+            "p": 3,
+            "gf": 6,
+            "gc": 7,
+            "pts": 9,
+            "ultimos": []
+          },
+          {
+            "equipo": "atletico-nacional",
+            "pj": 6,
+            "g": 1,
+            "e": 4,
+            "p": 1,
+            "gf": 7,
+            "gc": 7,
+            "pts": 7,
+            "ultimos": []
+          },
+          {
+            "equipo": "once-caldas",
+            "pj": 6,
+            "g": 1,
+            "e": 2,
+            "p": 3,
+            "gf": 4,
+            "gc": 8,
+            "pts": 5,
+            "ultimos": []
+          }
+        ]
+      },
+      {
+        "nombre": "Grupo B",
+        "filas": [
+          {
+            "equipo": "atletico-bucaramanga",
+            "pj": 6,
+            "g": 3,
+            "e": 2,
+            "p": 1,
+            "gf": 11,
+            "gc": 9,
+            "pts": 11,
+            "ultimos": []
+          },
+          {
+            "equipo": "millonarios",
+            "pj": 6,
+            "g": 2,
+            "e": 3,
+            "p": 1,
+            "gf": 7,
+            "gc": 4,
+            "pts": 9,
+            "ultimos": []
+          },
+          {
+            "equipo": "america-de-cali",
+            "pj": 6,
+            "g": 1,
+            "e": 3,
+            "p": 2,
+            "gf": 7,
+            "gc": 8,
+            "pts": 6,
+            "ultimos": []
+          },
+          {
+            "equipo": "deportivo-cali",
+            "pj": 6,
+            "g": 0,
+            "e": 4,
+            "p": 2,
+            "gf": 7,
+            "gc": 11,
+            "pts": 4,
+            "ultimos": []
+          }
+        ]
+      }
+    ],
+    "fuentes": [
+      {
+        "nombre": "ESPN",
+        "url": "https://www.espn.com.co/futbol/posiciones/_/liga/col.1"
+      },
+      {
+        "nombre": "Gol Caracol",
+        "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/asi-quedo-la-tabla-de-posiciones-de-la-liga-betplay-ii-2026-estos-son-los-clasificados-so35"
+      }
+    ]
+  }
 }

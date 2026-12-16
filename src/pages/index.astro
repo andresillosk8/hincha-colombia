@@ -160,10 +160,19 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
         <h2 id="t-tabla" class="sec">Tabla de posiciones</h2>
         {
           aviso || !din.tabla ? (
+            <>
             <div class="card mt-4 p-5">
               <p class="m-0 font-extrabold">Ahora no hay torneo en juego.</p>
               <p class="mt-1.5 mb-0 text-[15px] leading-normal text-ink2">{aviso}</p>
             </div>
+            {din.tablaAnterior && (
+              <>
+                <p class="sub mt-6">Así terminó la {din.tablaAnterior.torneo}</p>
+                <TablaPosiciones filas={din.tablaAnterior.filas} porSlug={porSlug} clasifican={din.tablaAnterior.clasifican} limite={8} titulo={`Tabla final resumida, ${din.tablaAnterior.torneo}`} leyenda="Clasificaron a los cuadrangulares." />
+                <a href="/tabla" class="btn-o mt-4.5">Ver la tabla final</a>
+              </>
+            )}
+            </>
           ) : (
             <>
               <p class="sub">{din.tabla.torneo}</p>

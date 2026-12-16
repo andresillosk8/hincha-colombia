@@ -40,6 +40,30 @@ export const Tabla = z.object({
 });
 export type Tabla = z.infer<typeof Tabla>;
 
+/**
+ * Tabla de un torneo ya terminado (p. ej. la fase de todos contra todos de la 2026-II), que se muestra entre torneos.
+ * A diferencia de la tabla en juego, puede incluir equipos sin ficha (descendidos): van con `nombre` y sin `equipo`.
+ * La carga una persona con fuentes verificadas; el agente no la toca.
+ */
+export const FilaCerrada = FilaTabla.extend({
+  equipo: SlugEquipo.optional(),
+  nombre: z.string().min(1).optional(),
+  ultimos: z.array(Resultado).max(5).default([]),
+}).refine((f) => f.equipo || f.nombre, 'Cada fila necesita "equipo" o "nombre".');
+export type FilaCerrada = z.infer<typeof FilaCerrada>;
+
+export const TablaCerrada = z.object({
+  torneo: z.string().min(1),
+  /** "Todos contra todos (fecha 19, final)". */
+  fase: z.string().min(1),
+  clasifican: z.number().int().min(0),
+  filas: z.array(FilaCerrada).length(20),
+  /** Grupos de la fase final (cuadrangulares), si los hubo. */
+  grupos: z.array(z.object({ nombre: z.string().min(1), filas: z.array(FilaCerrada).min(2) })).default([]),
+  fuentes: z.array(z.object({ nombre: z.string().min(1), url: z.url() })).min(1),
+});
+export type TablaCerrada = z.infer<typeof TablaCerrada>;
+
 /* ------------------------------------------------------------- Partidos */
 
 /**
@@ -132,6 +156,8 @@ export const DatosDinamicos = z.object({
   /** null entre torneos (entonces entreTorneos es obligatorio). */
   tabla: Tabla.nullable(),
   entreTorneos: EntreTorneos.nullable().default(null),
+  /** Tabla final del último torneo, para mostrar entre torneos. */
+  tablaAnterior: TablaCerrada.nullable().default(null),
   partidos: z.array(Partido),
   noticias: z.array(Noticia),
 });
