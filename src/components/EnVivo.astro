@@ -1,0 +1,32 @@
+---
+/**
+ * Botón "En vivo" al minuto a minuto de un medio de la lista blanca.
+ * Solo aparece si el partido tiene enlace y todavía no termina (CLAUDE.md 14.6).
+ */
+import type { Partido } from '../lib/esquemas';
+import { medio } from '../lib/datos';
+
+interface Props { p: Partido; class?: string }
+const { p, class: clase } = Astro.props;
+const ver = !!p.enVivo && p.estado !== 'finalizado' && p.estado !== 'aplazado';
+---
+{
+  ver && (
+    <a
+      href={p.enVivo}
+      target="_blank"
+      rel="noopener"
+      class:list={['inline-flex items-center gap-1.5 rounded-full bg-[#C8102E] px-3 py-1 text-[13px] font-bold text-white no-underline hover:bg-[#A50D26] focus-visible:outline-2 focus-visible:outline-offset-2', clase]}
+      aria-label={`Minuto a minuto en vivo en ${medio(p.enVivo!)} (abre otro sitio)`}
+    >
+      <span class="en-vivo-punto h-2 w-2 rounded-full bg-white" aria-hidden="true"></span>
+      En vivo · {medio(p.enVivo!)}
+      <span aria-hidden="true">↗</span>
+    </a>
+  )
+}
+<style>
+  .en-vivo-punto { animation: latido 1.6s ease-in-out infinite; }
+  @keyframes latido { 50% { opacity: 0.35; } }
+  @media (prefers-reduced-motion: reduce) { .en-vivo-punto { animation: none; } }
+</style>

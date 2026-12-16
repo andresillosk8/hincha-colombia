@@ -156,6 +156,19 @@ export function hace(iso: string, referencia: string) {
 }
 
 /** "Fecha 15" -> "fecha 15"; respeta siglas y letras de grupo ("Grupo C" -> "grupo C"). */
+/** Nombre legible del medio a partir de un enlace (para el botón "En vivo"). */
+const MEDIOS: Record<string, string> = {
+  'winsports.co': 'Win Sports', 'futbolred.com': 'Futbolred', 'noticiascaracol.com': 'Gol Caracol', 'deportesrcn.com': 'Deportes RCN',
+  'eltiempo.com': 'El Tiempo', 'elespectador.com': 'El Espectador', 'semana.com': 'Semana', 'as.com': 'AS', 'espn.com.co': 'ESPN',
+  'espndeportes.espn.com': 'ESPN', 'elcolombiano.com': 'El Colombiano', 'elpais.com.co': 'El País', 'elheraldo.co': 'El Heraldo',
+  'vanguardia.com': 'Vanguardia', 'laopinion.com': 'La Opinión', 'dimayor.com.co': 'Dimayor', 'fcf.com.co': 'FCF', 'conmebol.com': 'Conmebol',
+};
+export function medio(url: string): string {
+  const host = new URL(url).hostname.replace(/^www\./, '');
+  const d = Object.keys(MEDIOS).find((k) => host === k || host.endsWith(`.${k}`));
+  return d ? MEDIOS[d] : host;
+}
+
 export const fase = (f: string) => (/^[A-ZÁÉÍÓÚ][a-záéíóúñ]/.test(f) ? f.charAt(0).toLowerCase() + f.slice(1) : f);
 
 /** Nombre del torneo de liga en juego, o del próximo si estamos entre torneos. */

@@ -55,6 +55,7 @@ export interface SalidaPartidos {
     local: LadoSalida;
     visitante: LadoSalida;
     fuente: string;
+    enVivo: string | null;
   }[];
   notas: string;
 }
@@ -130,8 +131,9 @@ export const HERRAMIENTAS: Record<Tarea, Anthropic.Beta.BetaTool> = {
               local: lado,
               visitante: lado,
               fuente: { ...texto, description: 'Enlace de donde salió el dato.' },
+              enVivo: { ...textoONulo, description: 'Solo partidos de HOY no terminados: enlace a la página de minuto a minuto en vivo de un medio permitido. null si no hay.' },
             },
-            required: ['torneo', 'fase', 'fecha', 'internacional', 'fechaHora', 'estadio', 'ciudad', 'estado', 'local', 'visitante', 'fuente'],
+            required: ['torneo', 'fase', 'fecha', 'internacional', 'fechaHora', 'estadio', 'ciudad', 'estado', 'local', 'visitante', 'fuente', 'enVivo'],
             additionalProperties: false,
           },
         },

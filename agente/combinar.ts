@@ -76,6 +76,7 @@ export function convertirPartidos(s: SalidaPartidos, avisos: string[]): Partido[
       estado: p.estado,
       local,
       visitante,
+      ...(p.enVivo && p.estado !== 'finalizado' && dominioPermitido(p.enVivo) ? { enVivo: p.enVivo } : {}),
     } as Partido;
   });
 }
@@ -136,8 +137,10 @@ function quitarChoques(porId: Map<string, Partido>, deEstaCorrida: Set<string>, 
 
 export function mezclarPartidos(anteriores: Partido[], nuevos: Partido[], ahora: Date, avisos: string[]): Partido[] {
   const porId = new Map(anteriores.map((p) => [p.id, p]));
-  for (const p of nuevos) {
+  for (let p of nuevos) {
     const viejo = porId.get(p.id);
+    // El enlace en vivo (del agente o puesto a mano) no se pierde si la corrida nueva no lo trae.
+    if (viejo?.enVivo && !p.enVivo) p = { ...p, enVivo: viejo.enVivo };
     if (viejo?.estado === 'finalizado' && p.estado === 'finalizado' && (viejo.local.goles !== p.local.goles || viejo.visitante.goles !== p.visitante.goles)) {
       avisos.push(`Marcador distinto entre corridas en ${p.id}: antes ${viejo.local.goles}-${viejo.visitante.goles}, ahora ${p.local.goles}-${p.visitante.goles}. Se conserva el anterior; revisar a mano.`);
       continue;

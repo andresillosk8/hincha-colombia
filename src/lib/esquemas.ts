@@ -96,6 +96,11 @@ export const Partido = z.object({
   estado: EstadoPartido,
   local: Lado,
   visitante: Lado,
+  /**
+   * Minuto a minuto en vivo de un medio de la lista blanca (botón "En vivo" mientras no termine).
+   * Lo pone el agente el día del partido o una persona a mano; se conserva entre corridas.
+   */
+  enVivo: z.url().optional(),
 });
 export type Partido = z.infer<typeof Partido>;
 

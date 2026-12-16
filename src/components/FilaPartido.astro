@@ -4,6 +4,7 @@ import type { Partido } from '../lib/esquemas';
 import type { Equipo } from '../lib/datos';
 import { nombreLado, hora, fase } from '../lib/datos';
 import Escudo from './Escudo.astro';
+import EnVivo from './EnVivo.astro';
 
 interface Props {
   p: Partido;
@@ -60,4 +61,5 @@ const detalle = [mostrarTorneo ? `${p.torneo}, ${fase(p.fase)}` : null, p.estadi
     </div>
   </div>
   {detalle && <p class="mt-1.5 mb-0 text-center text-[13px] text-mute">{detalle}</p>}
+  {p.enVivo && !fin && p.estado !== 'aplazado' && <div class="mt-2 text-center"><EnVivo p={p} /></div>}
 </div>

@@ -4,6 +4,7 @@ import type { Partido } from '../lib/esquemas';
 import type { Equipo } from '../lib/datos';
 import { nombreLado, hora, diaCorto, fase } from '../lib/datos';
 import Escudo from './Escudo.astro';
+import EnVivo from './EnVivo.astro';
 
 interface Props { p: Partido; porSlug: Map<string, Equipo> }
 const { p, porSlug } = Astro.props;
@@ -27,4 +28,5 @@ const nv = nombreLado(p.visitante, porSlug, true);
     {p.estadio && <>{p.estadio}<br /></>}
     {fin ? `Finalizado, ${diaCorto(p.fechaHora)}` : p.estado === 'en_juego' ? 'En juego' : p.estado === 'aplazado' ? 'Aplazado' : `${diaCorto(p.fechaHora)}, ${hora(p.fechaHora)}`}
   </p>
+  <EnVivo p={p} class="mt-3" />
 </article>

@@ -565,5 +565,9 @@ Decisiones de construcción:
   páginas con caché de 5 min (`firebase.json`). Falta: registrar el sitio en Google Search Console y enviar el sitemap (lo hace el dueño).
 - **Tabla del torneo anterior** (`tablaAnterior` en `dinamico.json`, esquema `TablaCerrada`): entre torneos, `/tabla` y la portada muestran la tabla final de la 2026-II
   (todos contra todos y cuadrangulares; ESPN y Gol Caracol coinciden). Admite equipos sin ficha con `nombre`. La carga una persona; el agente la conserva.
+- **Botón "En vivo" (16 dic 2026, decidido por el dueño)**: un partido puede llevar `enVivo` (enlace al minuto a minuto de un medio de la lista blanca).
+  Se ve en la portada, el calendario y las fichas mientras el partido no termine, y abre el medio en otra pestaña. El agente lo busca solo para partidos de
+  hoy (gasta búsquedas solo en finales, clásicos y la Selección); también se puede poner a mano. Se conserva entre corridas. **Siguiente etapa**, cuando el
+  sitio sea público (Liga 2027-I): minuto a minuto propio para 1 o 2 partidos grandes (alineaciones, goles, cambios, cada ~10 min), con el enlace de respaldo.
 - La foto `atletico-nacional-libertadores` tiene **permiso pendiente**: no subirla ni publicarla hasta confirmar autor y licencia.
 - Pendiente: las webs oficiales de los clubes en la lista blanca (el dueño las verifica); el segundo ascendido necesita ficha para entrar en la tabla.

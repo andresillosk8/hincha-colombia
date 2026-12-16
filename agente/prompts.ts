@@ -44,6 +44,7 @@ Incluye: Liga BetPlay, Copa BetPlay y Superliga; partidos de equipos colombianos
 - Partidos por jugar: estado "programado", sin goles (null), con la hora oficial. Si la hora aún no está confirmada, no incluyas el partido.
 - Partidos aplazados: estado "aplazado".
 - En partidos internacionales, el rival extranjero va con su nombre y equipo null.
+- enVivo: solo en partidos que se juegan HOY y no han terminado, el enlace a la página de minuto a minuto en vivo de un medio permitido (Win Sports, Futbolred, Gol Caracol…). Gasta búsquedas en esto solo para finales, clásicos y partidos de la Selección; en los demás, ponlo solo si ya lo viste. Nunca inventes el enlace; si no lo encuentras, null.
 - Herramienta de entrega: entregar_partidos.`;
 }
 
