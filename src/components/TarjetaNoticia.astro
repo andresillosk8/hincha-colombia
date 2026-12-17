@@ -11,7 +11,7 @@ const etiqueta = e ? e.nombreCorto : 'Liga BetPlay';
 const color = e ? e.colores.acento : '#FCD116';
 ---
 <article class="card ttl-hover flex flex-col gap-2.5 p-[18px]">
-  <span class="tag self-start"><span class="punto" style={`background:${color}`}></span>{etiqueta}</span>
+  <span class="tag self-start"><span class="punto" style={`background:${color}`}></span>{etiqueta}{n.categoria === 'posible' && <span class="font-normal"> · Sin confirmar</span>}</span>
   <h3 class="m-0 text-base leading-snug font-bold tracking-normal">
     <a href={n.url} class="ttl no-underline" rel="noopener" target="_blank">{n.titulo}<span class="sr-only"> (abre la fuente en otra pestaña)</span></a>
   </h3>

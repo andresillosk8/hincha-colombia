@@ -99,7 +99,13 @@ export async function torneosDe(slug: string) {
 
 export async function noticiasDe(slug: string, n = 6): Promise<Noticia[]> {
   const { din } = await datos();
-  return din.noticias.filter((x) => x.equipos.includes(slug)).slice(0, n);
+  return din.noticias.filter((x) => x.categoria !== 'posible' && x.equipos.includes(slug)).slice(0, n);
+}
+
+/** Fichajes y salidas sin confirmar (de un equipo o de todos): siempre se muestran aparte de las noticias. */
+export async function posiblesFichajes(slug?: string, n = 6): Promise<Noticia[]> {
+  const { din } = await datos();
+  return din.noticias.filter((x) => x.categoria === 'posible' && (!slug || x.equipos.includes(slug))).slice(0, n);
 }
 
 /** Fecha de la liga que se está jugando: la primera con partidos pendientes. Null si no hay fechas numeradas (fases finales, copas). */

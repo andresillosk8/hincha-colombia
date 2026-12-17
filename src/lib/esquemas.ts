@@ -110,6 +110,8 @@ export const CategoriaNoticia = z.enum([
   'general',
   'fichaje',
   'salida',
+  /** Fichaje o salida SIN confirmar, atribuido a un medio de la lista blanca. Solo lo pone una persona; va en bloque aparte. */
+  'posible',
   'convocatoria',
   'copas',
   'seleccion',

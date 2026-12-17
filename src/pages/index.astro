@@ -6,7 +6,7 @@ import Escudo from '../components/Escudo.astro';
 import TarjetaPartido from '../components/TarjetaPartido.astro';
 import TarjetaNoticia from '../components/TarjetaNoticia.astro';
 import TablaPosiciones from '../components/TablaPosiciones.astro';
-import { avisoEntreTorneos, torneoActual, datos, clubes, fechaActual, partidosSinFecha, deLaFecha, proximosPartidos, nombreLado, diaLargo, hora, hace } from '../lib/datos';
+import { avisoEntreTorneos, torneoActual, datos, clubes, fechaActual, partidosSinFecha, deLaFecha, proximosPartidos, posiblesFichajes, nombreLado, diaLargo, hora, hace } from '../lib/datos';
 import { foto } from '../lib/fotos';
 
 const { din, porSlug } = await datos();
@@ -18,7 +18,8 @@ const sinFecha = nFecha !== null ? [] : await partidosSinFecha();
 const partidosFecha = nFecha !== null ? din.partidos.filter((p) => deLaFecha(p, din) && p.fecha === nFecha) : sinFecha.filter((p) => p.estado !== 'finalizado');
 // Entre torneos, los resultados ya jugados van aparte (del más reciente al más antiguo), no en "Próximos partidos".
 const recientes = sinFecha.filter((p) => p.estado === 'finalizado').reverse().slice(0, 6);
-const [principal, ...resto] = din.noticias;
+const [principal, ...resto] = din.noticias.filter((n) => n.categoria !== 'posible');
+const posibles = await posiblesFichajes();
 const destacadas = resto.slice(0, 3);
 const ultimas = resto.slice(3, 9);
 // La foto grande es la de la noticia principal si tiene una propia; si no, la de su equipo, para no ilustrarla con la hinchada de otro club.
@@ -157,6 +158,15 @@ const grupo = (c: string) => (c === 'fichaje' || c === 'salida' ? 'fichajes' : c
         {ultimas.length === 0 && <p class="mt-4 mb-0 text-[15px] text-ink2">Las noticias confirmadas de hoy están arriba. Cuando haya más, aparecerán aquí.</p>}
         <p id="sin-noticias" class="mt-4 hidden text-sm text-mute">No hay noticias recientes en esta categoría.</p>
         <p class="mt-4.5 mb-0 text-[13px] text-mute">Solo noticias confirmadas por los clubes o por medios confiables, siempre con su fuente.</p>
+        {posibles.length > 0 && (
+          <div class="mt-12">
+            <h2 class="sec">Posibles fichajes</h2>
+            <p class="sub">Sin confirmar. Lo que informan medios reconocidos, hasta que los clubes lo anuncien o lo descarten.</p>
+            <div class="grid grid-cols-[repeat(auto-fill,minmax(250px,1fr))] gap-5">
+              {posibles.map((n) => <TarjetaNoticia n={n} porSlug={porSlug} referencia={din.meta.actualizado} resumen />)}
+            </div>
+          </div>
+        )}
       </section>
       <section id="tabla" class="min-w-0 flex-[1_1_320px]" aria-labelledby="t-tabla">
         <h2 id="t-tabla" class="sec">Tabla de posiciones</h2>

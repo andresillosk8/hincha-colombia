@@ -569,5 +569,9 @@ Decisiones de construcción:
   Se ve en la portada, el calendario y las fichas mientras el partido no termine, y abre el medio en otra pestaña. El agente lo busca solo para partidos de
   hoy (gasta búsquedas solo en finales, clásicos y la Selección); también se puede poner a mano. Se conserva entre corridas. **Siguiente etapa**, cuando el
   sitio sea público (Liga 2027-I): minuto a minuto propio para 1 o 2 partidos grandes (alineaciones, goles, cambios, cada ~10 min), con el enlace de respaldo.
+- **Posibles fichajes (17 dic 2026, pedidos por el dueño)**: categoría `posible` en `noticias`. Salen en un bloque aparte ("Posibles fichajes", portada y fichas) marcados "Sin confirmar",
+  nunca entre las noticias ni como principal. Solo medios de la lista blanca, con el periodista o medio que lo informa. Los pone una persona; el agente sigue descartando rumores.
+  Al actualizar: quitar los que se confirmen (pasan a `fichaje`) o se descarten.
+- **Campeón 2026-II (16 dic 2026)**: Santa Fe, 1-3 en Bucaramanga (global 3-3) y 4-3 en penales; liga 11 sumada a su ficha. Falta la vuelta de la Copa BetPlay (19 dic) y sumar el título al ganador.
 - La foto `atletico-nacional-libertadores` tiene **permiso pendiente**: no subirla ni publicarla hasta confirmar autor y licencia.
 - Pendiente: las webs oficiales de los clubes en la lista blanca (el dueño las verifica); el segundo ascendido necesita ficha para entrar en la tabla.

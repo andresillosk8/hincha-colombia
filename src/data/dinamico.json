@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-16T13:42:33Z",
+    "actualizado": "2026-12-17T18:24:51Z",
     "muestra": false,
     "temporada": "2027"
   },
@@ -1369,17 +1369,19 @@
     {
       "id": "liga-betplay-2026-ii-2026-12-16-atletico-bucaramanga-independiente-santa-fe",
       "torneo": "Liga BetPlay 2026-II",
-      "fase": "Final, vuelta",
+      "fase": "Final, vuelta (Santa Fe ganó 4-3 en penales)",
       "internacional": false,
       "fechaHora": "2026-12-16T19:30:00-05:00",
       "estadio": "Américo Montanini",
       "ciudad": "Bucaramanga",
-      "estado": "programado",
+      "estado": "finalizado",
       "local": {
-        "equipo": "atletico-bucaramanga"
+        "equipo": "atletico-bucaramanga",
+        "goles": 1
       },
       "visitante": {
-        "equipo": "independiente-santa-fe"
+        "equipo": "independiente-santa-fe",
+        "goles": 3
       }
     },
     {
@@ -1401,6 +1403,98 @@
   ],
   "noticias": [
     {
+      "id": "n-53ed96c3bbbe",
+      "titulo": "Santa Fe remontó en Bucaramanga y es campeón de la Liga BetPlay 2026-II",
+      "resumen": "Perdía la serie 3-0, ganó 3-1 en el Américo Montanini con goles de Nahuel Bustos, Franco Fagúndez y Hugo Rodallega, y se impuso 4-3 en los penales. Andrés Mosquera Marmolejo atajó tres cobros. Es la liga número 11 del club.",
+      "fuente": "Gol Caracol",
+      "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/santa-fe-remonto-y-vencio-4-3-por-penaltis-a-bucaramanga-para-ganar-el-titulo-de-la-liga-ii-2026-rg10",
+      "fecha": "2026-12-16T21:53:45-05:00",
+      "categoria": "general",
+      "equipos": [
+        "independiente-santa-fe",
+        "atletico-bucaramanga"
+      ]
+    },
+    {
+      "id": "n-e0aa6469401b",
+      "titulo": "Nacional y América ya conocen sus rivales en la fase previa de la Libertadores 2027",
+      "resumen": "Nacional jugará contra Sport Huancayo, de Perú, y América contra Coquimbo Unido, de Chile. Los dos cierran la serie en casa. América entró gracias al título de Santa Fe.",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/deportes/futbol-internacional/nacional-y-america-ya-tienen-rivales-en-la-fase-previa-de-la-copa-libertadores-asi-quedaron-los-cruces-de-colombianos-en-la-sudamericana-3610045",
+      "fecha": "2026-12-17T10:55:08-05:00",
+      "categoria": "copas",
+      "equipos": [
+        "atletico-nacional",
+        "america-de-cali"
+      ]
+    },
+    {
+      "id": "n-4ad26d24de5c",
+      "titulo": "Sudamericana 2027: Cali contra Bucaramanga y Medellín contra Once Caldas",
+      "resumen": "El sorteo dejó dos llaves entre colombianos en la primera fase, que vuelve a jugarse a ida y vuelta en marzo. Los ganadores pasan a la fase de grupos.",
+      "fuente": "Vanguardia",
+      "url": "https://www.vanguardia.com/deportes/futbol/2026/12/17/bucaramanga-ya-tiene-rival-en-la-copa-sudamericana-2027-se-medira-con-deportivo-cali/",
+      "fecha": "2026-12-17T10:31:54-05:00",
+      "categoria": "copas",
+      "equipos": [
+        "deportivo-cali",
+        "atletico-bucaramanga",
+        "independiente-medellin",
+        "once-caldas"
+      ]
+    },
+    {
+      "id": "n-29e038ca2bc1",
+      "titulo": "Santa Fe y Junior jugarán la Superliga 2027",
+      "resumen": "La disputan los dos campeones de liga de 2026, a ida y vuelta. Dimayor todavía no ha anunciado las fechas ni los horarios.",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/asi-se-jugara-la-superliga-betplay-2027-entre-santa-fe-y-junior-de-barranquilla-3610074",
+      "fecha": "2026-12-17T11:08:54-05:00",
+      "categoria": "copas",
+      "equipos": [
+        "independiente-santa-fe",
+        "junior"
+      ]
+    },
+    {
+      "id": "n-e9051da6ec79",
+      "titulo": "Deportivo Cali confirma que Steven «Tití» Rodríguez no sigue",
+      "resumen": "El club anunció el fin del préstamo del delantero, que debe regresar a Junior, dueño de sus derechos deportivos.",
+      "fuente": "Win Sports",
+      "url": "https://www.winsports.co/futbol-colombiano/noticias/deportivo-cali-anuncio-decision-final-con-titi-rodriguez-486452",
+      "fecha": "2026-12-17T12:07:37-05:00",
+      "categoria": "salida",
+      "equipos": [
+        "deportivo-cali",
+        "junior"
+      ]
+    },
+    {
+      "id": "n-8073298af5ad",
+      "titulo": "Julián Angulo es la quinta salida confirmada de Millonarios",
+      "resumen": "El extremo de 24 años estuvo una temporada en el equipo azul y debe volver a Independiente Medellín, dueño de sus derechos deportivos.",
+      "fuente": "El Espectador",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-sigue-renovando-su-plantilla-confirmo-su-quinta-salida-para-2027/",
+      "fecha": "2026-12-16T18:52:24-05:00",
+      "categoria": "salida",
+      "equipos": [
+        "millonarios",
+        "independiente-medellin"
+      ]
+    },
+    {
+      "id": "n-41af6d8ad1e2",
+      "titulo": "Hugo Rodallega quiere seguir en Santa Fe",
+      "resumen": "Tras ganar el título, el delantero dijo que espera continuar en el club. Su contrato termina en diciembre y el futuro se define con la dirigencia.",
+      "fuente": "Win Sports",
+      "url": "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-o-quindio-hugo-rodallega-hablo-de-su-futuro-486429",
+      "fecha": "2026-12-17T11:30:26-05:00",
+      "categoria": "general",
+      "equipos": [
+        "independiente-santa-fe"
+      ]
+    },
+    {
       "id": "n-america-once-caldas-ida-copa-2026",
       "titulo": "América le ganó 1-0 a Once Caldas en la ida de la final de la Copa BetPlay",
       "resumen": "Rafael Carrascal marcó el único gol en un Pascual Guerrero lleno. Los arqueros Jean Fernandes y Joan Parra evitaron más goles. La vuelta es el sábado 19 a las 6:00 p. m. en el Palogrande de Manizales.",
@@ -1414,6 +1508,31 @@
       ]
     },
     {
+      "id": "n-435b73f6789b",
+      "titulo": "Jackson Martínez continuará en el Medellín en el primer semestre de 2027",
+      "resumen": "El presidente del club, Daniel Ossa, confirmó la continuidad del delantero de 40 años, que volvió al fútbol profesional este semestre.",
+      "fuente": "El Colombiano",
+      "url": "https://www.elcolombiano.com/deportes/futbol/jackson-martinez-continuara-independiente-medellin-primer-semestre-2027-CJ44819931",
+      "fecha": "2026-12-14T17:25:00-05:00",
+      "categoria": "general",
+      "equipos": [
+        "independiente-medellin"
+      ]
+    },
+    {
+      "id": "n-b69b6657c8ed",
+      "titulo": "Deportivo Pasto anuncia a Frank Castañeda para 2027",
+      "resumen": "El extremo de 32 años llega desde Llaneros para reforzar el ataque del equipo nariñense.",
+      "fuente": "Win Sports",
+      "url": "https://www.winsports.co/futbol-colombiano/noticias/frank-castaneda-firmo-como-fichaje-de-equipo-campeon-del-fpc-484946",
+      "fecha": "2026-12-11T07:26:14-05:00",
+      "categoria": "fichaje",
+      "equipos": [
+        "deportivo-pasto",
+        "llaneros"
+      ]
+    },
+    {
       "id": "n-8f156eb8e1bb",
       "titulo": "David González: América no irá a defender el 1-0 en Manizales",
       "resumen": "El técnico escarlata dijo que su equipo buscará el arco rival en la vuelta de la final de la Copa BetPlay, el sábado 19 a las 6:00 p. m. en el Palogrande.",
@@ -1424,19 +1543,6 @@
       "equipos": [
         "america-de-cali",
         "once-caldas"
-      ]
-    },
-    {
-      "id": "n-e1a5cd8fc409",
-      "titulo": "Bucaramanga define el título ante Santa Fe este miércoles con ventaja de 2-0",
-      "resumen": "La vuelta de la final se juega este miércoles 16 de diciembre a las 7:30 p. m. en el estadio Américo Montanini. Bucaramanga es campeón si gana, empata o pierde por un gol; Santa Fe necesita ganar por dos para forzar los penales.",
-      "fuente": "Vanguardia",
-      "url": "https://www.vanguardia.com/deportes/futbol/2026/12/15/hinestroza-zarate-o-jose-garcia-el-probable-once-del-bucaramanga-para-ser-campeon-ante-santa-fe/",
-      "fecha": "2026-12-15T16:46:00-05:00",
-      "categoria": "general",
-      "equipos": [
-        "atletico-bucaramanga",
-        "independiente-santa-fe"
       ]
     },
     {
@@ -1464,29 +1570,16 @@
       ]
     },
     {
-      "id": "n-49013ec68eb3",
-      "titulo": "América llega a la final de Copa sin Adrián Ramos, Ómar Bertel ni Jan Lucumí",
-      "resumen": "Los tres están lesionados y no estarán en la ida ante Once Caldas en el Pascual Guerrero. El resto de la plantilla está disponible para el técnico.",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-y-once-caldas-primer-sorbo-por-el-consuelo-de-la-temporada-el-titulo-de-la-copa-colombia-3609379",
-      "fecha": "2026-12-14T22:15:45-05:00",
-      "categoria": "copas",
-      "equipos": [
-        "america-de-cali",
-        "once-caldas"
-      ]
-    },
-    {
-      "id": "n-8a49f67b092d",
-      "titulo": "Santa Fe confirma lesión de Omar Fernández Frasica tras la final de ida",
-      "resumen": "El club informó un golpe muscular en el isquiotibial izquierdo, sin dar tiempo de recuperación. Es duda para la vuelta en Bucaramanga, luego de la derrota 0-2 en El Campín.",
-      "fuente": "Win Sports",
-      "url": "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-anuncio-la-lesion-de-una-de-sus-figuras-tras-la-final-485730",
-      "fecha": "2026-12-14T12:14:08-05:00",
+      "id": "n-84cdc9285b44",
+      "titulo": "Federico Spada será el director deportivo de Santa Fe desde enero",
+      "resumen": "El presidente Eduardo Méndez confirmó la llegada del italiano, que trabajó tres años y medio en Independiente Medellín.",
+      "fuente": "Semana",
+      "url": "https://www.semana.com/deportes/articulo/presidente-de-santa-fe-anuncia-el-fichaje-de-un-italiano-en-medio-de-la-final-de-liga-betplay/202625/",
+      "fecha": "2026-12-14T20:45:25-05:00",
       "categoria": "general",
       "equipos": [
         "independiente-santa-fe",
-        "atletico-bucaramanga"
+        "independiente-medellin"
       ]
     },
     {
@@ -1587,6 +1680,92 @@
       "categoria": "general",
       "equipos": [
         "millonarios"
+      ]
+    },
+    {
+      "id": "n-69a49987594b",
+      "titulo": "Deportivo Pasto ficha al arquero Víctor Cabezas",
+      "resumen": "El guardameta pastuso, de 29 años, llega desde Unión Magdalena para la temporada 2027.",
+      "fuente": "Win Sports",
+      "url": "https://www.winsports.co/futbol-colombiano/noticias/equipo-del-fpc-oficializo-la-llegada-de-un-refuerzo-para-2027-484319",
+      "fecha": "2026-12-08T18:04:34-05:00",
+      "categoria": "fichaje",
+      "equipos": [
+        "deportivo-pasto"
+      ]
+    },
+    {
+      "id": "n-aaa76a8e28bc",
+      "titulo": "Juan Pablo «Tatay» Torres estaría a una firma de Junior",
+      "resumen": "El volante de 22 años llegaría a préstamo desde Necaxa, con opción de compra. Según el periodista Felipe Sierra, ya está en Barranquilla para los exámenes médicos.",
+      "fuente": "Semana",
+      "url": "https://www.semana.com/deportes/articulo/proximo-fichaje-del-junior-ya-esta-en-barranquilla-inminente-firma-para-jugar-en-2027/202618/",
+      "fecha": "2026-12-17T12:50:18-05:00",
+      "categoria": "posible",
+      "equipos": [
+        "junior"
+      ]
+    },
+    {
+      "id": "n-8797df37cca3",
+      "titulo": "Jhon Largacha estaría cerca de Independiente Medellín",
+      "resumen": "El extremo de 22 años viene de jugar en Deportivo Pereira y pasó por Millonarios. Lo informó el periodista Mariano Olsen; el club no se ha pronunciado.",
+      "fuente": "Win Sports",
+      "url": "https://www.winsports.co/futbol-colombiano/noticias/independiente-medellin-estaria-cerca-de-fichar-a-un-ex-millonarios-486451",
+      "fecha": "2026-12-17T12:06:31-05:00",
+      "categoria": "posible",
+      "equipos": [
+        "independiente-medellin",
+        "deportivo-pereira"
+      ]
+    },
+    {
+      "id": "n-5f41eb3e30c7",
+      "titulo": "Universitario de Perú busca a Rodrigo Ureña, de Millonarios",
+      "resumen": "Según el periodista Gustavo Peralta, el club peruano envió una carta formal y Millonarios rechazó la propuesta. El volante tiene contrato hasta diciembre de 2027.",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/fabian-bustos-quiere-sacar-a-rodrigo-urena-de-millonarios-para-reencontrarse-en-peru-universitario-iria-con-todo-por-su-fichaje-3609990",
+      "fecha": "2026-12-17T09:09:10-05:00",
+      "categoria": "posible",
+      "equipos": [
+        "millonarios"
+      ]
+    },
+    {
+      "id": "n-e6f8bc92dcf5",
+      "titulo": "Nicolás Chiesa sería el nuevo técnico del Deportivo Cali",
+      "resumen": "Habría un preacuerdo con el argentino, que hoy dirige a Cúcuta Deportivo y tiene contrato hasta junio de 2027.",
+      "fuente": "El País",
+      "url": "https://www.elpais.com.co/deportes/quien-es-nicolas-chiesa-el-argentino-con-el-que-habria-un-preacuerdo-para-ser-el-nuevo-director-tecnico-del-deportivo-cali-1619.html",
+      "fecha": "2026-12-17T06:58:29-05:00",
+      "categoria": "posible",
+      "equipos": [
+        "deportivo-cali",
+        "cucuta-deportivo"
+      ]
+    },
+    {
+      "id": "n-fd52534879a0",
+      "titulo": "Jean Fernandes podría irse de América a Necaxa",
+      "resumen": "Varios periodistas dan por acordada la salida del arquero brasileño, cuyo contrato vence el 31 de diciembre. Ninguno de los dos clubes lo ha confirmado.",
+      "fuente": "El Espectador",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/america-de-cali/jean-fernandes-bromea-sobre-su-salida-de-america-y-apunta-al-titulo-de-copa/",
+      "fecha": "2026-12-16T15:53:10-05:00",
+      "categoria": "posible",
+      "equipos": [
+        "america-de-cali"
+      ]
+    },
+    {
+      "id": "n-43a316f71f55",
+      "titulo": "Alejandro Oñate tendría un principio de acuerdo con Deportes Tolima",
+      "resumen": "El delantero de 23 años se destacó en el Torneo BetPlay con Atlético FC. Según el periodista Julián Capera, faltaban los exámenes médicos.",
+      "fuente": "Win Sports",
+      "url": "https://www.winsports.co/futbol-colombiano/noticias/deportes-tolima-estaria-a-detalles-de-sumar-un-nuevo-delantero-485990",
+      "fecha": "2026-12-15T16:39:15-05:00",
+      "categoria": "posible",
+      "equipos": [
+        "deportes-tolima"
       ]
     }
   ],

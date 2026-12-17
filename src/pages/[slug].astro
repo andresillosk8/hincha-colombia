@@ -14,6 +14,7 @@ import {
   ultimosPartidos,
   proximosPartidos,
   noticiasDe,
+  posiblesFichajes,
   torneosDe,
   nombreLado,
   resultadoPara,
@@ -39,6 +40,7 @@ const c = e.colores;
 const ultimos = await ultimosPartidos(e.slug, 5);
 const proximos = await proximosPartidos(e.slug, 3);
 const noticias = await noticiasDe(e.slug, 6);
+const posibles = await posiblesFichajes(e.slug, 6);
 const torneos = await torneosDe(e.slug);
 const filaTabla = din.tabla ? din.tabla.filas.findIndex((f) => f.equipo === e.slug) : -1;
 // Entre torneos no se muestra la posición ni la tabla (solo el aviso en /tabla y la portada).
@@ -239,6 +241,17 @@ const vars = `--club:${c.principal};--club-oscuro:${c.oscuro};--club-sec:${c.sec
             </div>
           ) : (
             <p class="card m-0 p-5 text-sm text-mute">No hay noticias confirmadas recientes.</p>
+          )}
+          {posibles.length > 0 && (
+            <>
+              <h2 class="sec mt-12">Posibles fichajes</h2>
+              <p class="sub">Sin confirmar. Lo que informan medios reconocidos, hasta que el club lo anuncie o lo descarte.</p>
+              <div class="grid grid-cols-[repeat(auto-fill,minmax(250px,1fr))] gap-5">
+                {posibles.map((n) => (
+                  <TarjetaNoticia n={n} porSlug={porSlug} referencia={din.meta.actualizado} resumen />
+                ))}
+              </div>
+            </>
           )}
         </section>
       )
