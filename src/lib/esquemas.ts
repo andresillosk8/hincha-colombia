@@ -91,6 +91,11 @@ export const Partido = z.object({
   fecha: z.number().int().positive().optional(),
   internacional: z.boolean().default(false),
   fechaHora: FechaISO,
+  /**
+   * Si el organizador solo anunció un rango de días (p. ej. Conmebol: "entre el 16 y el 18 de febrero"), fechaHora es el primer día
+   * a las 00:00 y fechaHasta el último. La web muestra el rango y "Hora por confirmar" en vez de una hora inventada.
+   */
+  fechaHasta: FechaISO.optional(),
   estadio: z.string().optional(),
   ciudad: z.string().optional(),
   estado: EstadoPartido,
@@ -158,6 +163,19 @@ export const EntreTorneos = z.object({
 });
 export type EntreTorneos = z.infer<typeof EntreTorneos>;
 
+/**
+ * Torneo al que un equipo ya clasificó, aunque todavía no tenga partidos (p. ej. directo a la fase de grupos de la Libertadores).
+ * La pone una persona con fuente; el agente la conserva. Se quita cuando el equipo ya tiene partidos de ese torneo.
+ */
+export const Clasificacion = z.object({
+  equipo: SlugEquipo,
+  torneo: z.string().min(1),
+  /** "Clasificado directo a la fase de grupos." */
+  detalle: z.string().min(1).max(200),
+  fuente: z.object({ nombre: z.string().min(1), url: z.url() }),
+});
+export type Clasificacion = z.infer<typeof Clasificacion>;
+
 export const DatosDinamicos = z.object({
   meta: Meta,
   /** null entre torneos (entonces entreTorneos es obligatorio). */
@@ -166,6 +184,7 @@ export const DatosDinamicos = z.object({
   /** Tabla final del último torneo, para mostrar entre torneos. */
   tablaAnterior: TablaCerrada.nullable().default(null),
   partidos: z.array(Partido),
+  clasificaciones: z.array(Clasificacion).default([]),
   noticias: z.array(Noticia),
 });
 export type DatosDinamicos = z.infer<typeof DatosDinamicos>;

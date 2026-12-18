@@ -178,7 +178,7 @@ if (fuente !== 'grabado') {
 const anterior = leerJSON<DatosDinamicos>(ruta('src/data/dinamico.json'));
 // Los datos de muestra nunca se mezclan con datos reales: se parte de cero.
 const base: DatosDinamicos = anterior.meta.muestra
-  ? { meta: anterior.meta, tabla: null, entreTorneos: null, tablaAnterior: null, partidos: [], noticias: [] }
+  ? { meta: anterior.meta, tabla: null, entreTorneos: null, tablaAnterior: null, partidos: [], clasificaciones: [], noticias: [] }
   : { ...anterior, entreTorneos: anterior.entreTorneos ?? null, tablaAnterior: anterior.tablaAnterior ?? null };
 const slugs = new Set(readdirSync(ruta('src/content/equipos/')).map((f) => f.replace('.json', '')));
 const registro: Registro = { aplicadas: [], rechazadas: [], avisos: [] };

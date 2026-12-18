@@ -54,7 +54,7 @@ const detalle = [mostrarTorneo ? `${p.torneo}, ${fase(p.fase)}` : null, p.estadi
           </span>
         ) : (
           <span class="inline-block rounded-md bg-soft px-2 py-1 text-[13px] font-bold whitespace-nowrap tabular-nums">
-            {p.estado === 'aplazado' ? 'Aplazado' : p.estado === 'en_juego' ? 'En juego' : hora(p.fechaHora)}
+            {p.estado === 'aplazado' ? 'Aplazado' : p.estado === 'en_juego' ? 'En juego' : p.fechaHasta ? 'Por confirmar' : hora(p.fechaHora)}
           </span>
         )
       }

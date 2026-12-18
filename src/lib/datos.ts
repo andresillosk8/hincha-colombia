@@ -87,14 +87,22 @@ export async function proximosPartidos(slug: string, n = 3) {
     .slice(0, n);
 }
 
-/** Torneos que juega un equipo según sus partidos recientes y próximos. */
+/** Torneos a los que el equipo ya clasificó y de los que aún no tiene partidos. */
+export async function clasificacionesDe(slug: string) {
+  const { din } = await datos();
+  const conPartidos = new Set(din.partidos.filter((p) => juega(p, slug)).map((p) => p.torneo));
+  return din.clasificaciones.filter((c) => c.equipo === slug && !conPartidos.has(c.torneo));
+}
+
+/** Torneos que juega un equipo según sus partidos recientes y próximos (y los que ya tiene asegurados). */
 export async function torneosDe(slug: string) {
   // Solo cuenta lo jugado en los últimos 30 días: un torneo que el equipo terminó hace semanas ya no es "actual".
   const { din } = await datos();
   const desde = new Date(din.meta.actualizado).getTime() - 30 * 864e5;
   const recientes = (await ultimosPartidos(slug, 10)).filter((p) => new Date(p.fechaHora).getTime() >= desde);
   const ps = [...recientes, ...(await proximosPartidos(slug, 10))];
-  return [...new Set(ps.map((p) => (p.internacional && p.fase.startsWith('Grupo') ? `${p.torneo}, ${fase(p.fase.split(',')[0])}` : p.torneo)))];
+  const clas = (await clasificacionesDe(slug)).map((c) => c.torneo);
+  return [...new Set([...ps.map((p) => (p.internacional && p.fase.startsWith('Grupo') ? `${p.torneo}, ${fase(p.fase.split(',')[0])}` : p.torneo)), ...clas])];
 }
 
 export async function noticiasDe(slug: string, n = 6): Promise<Noticia[]> {
@@ -144,6 +152,14 @@ export const diaLargo = (iso: string) => fmt({ weekday: 'long', day: 'numeric', 
 export const diaCorto = (iso: string) => fmt({ day: 'numeric', month: 'short' }).format(new Date(iso));
 export const diaNumero = (iso: string) => fmt({ day: 'numeric' }).format(new Date(iso));
 export const mesCorto = (iso: string) => fmt({ month: 'short' }).format(new Date(iso)).replace('.', '');
+/** "entre el 16 y el 18 de febrero": rango de días de un partido sin fecha exacta. */
+export const rango = (p: { fechaHora: string; fechaHasta?: string }) => {
+  const d = fmt({ day: 'numeric' }), dm = fmt({ day: 'numeric', month: 'long' });
+  return `entre el ${d.format(new Date(p.fechaHora))} y el ${dm.format(new Date(p.fechaHasta!))}`;
+};
+/** Cuándo se juega, en una línea: "19 dic., 6:00 p. m." o "Entre el 16 y el 18 de febrero, hora por confirmar". */
+export const cuando = (p: { fechaHora: string; fechaHasta?: string }) =>
+  p.fechaHasta ? `${rango(p).replace(/^e/, 'E')}, hora por confirmar` : `${diaCorto(p.fechaHora)}, ${hora(p.fechaHora)}`;
 /** Clave de agrupación por día en hora de Colombia: "2026-12-12". */
 export const claveDia = (iso: string) => fmt({ year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date(iso))
   .filter((p) => p.type !== 'literal').map((p) => p.value).reverse().join('-');

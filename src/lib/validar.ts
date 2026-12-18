@@ -49,6 +49,7 @@ export function validarCoherencia(d: DatosDinamicos, slugsValidos: Set<string>):
 
     const conMarcador = p.local.goles !== undefined && p.visitante.goles !== undefined;
     if (p.estado === 'finalizado' && !conMarcador) errores.push(`Partido ${p.id}: finalizado sin marcador.`);
+    if (p.fechaHasta && p.fechaHasta < p.fechaHora) errores.push(`Partido ${p.id}: fechaHasta es anterior a fechaHora.`);
     if (p.estado === 'programado' && conMarcador) errores.push(`Partido ${p.id}: programado pero con marcador.`);
     if (p.estado === 'programado' && new Date(p.fechaHora) < new Date(d.meta.actualizado))
       errores.push(`Partido ${p.id}: figura como programado pero su fecha ya pasó.`);
@@ -57,6 +58,8 @@ export function validarCoherencia(d: DatosDinamicos, slugsValidos: Set<string>):
     if (!p.internacional && (sinFicha.length > 1 || (sinFicha.length === 1 && (p.estado !== 'finalizado' || !sinFicha[0].nombre))))
       errores.push(`Partido ${p.id}: un partido nacional debe usar slugs de equipo (salvo un rival sin ficha, con nombre, en un partido ya jugado).`);
   }
+
+  for (const c of d.clasificaciones ?? []) if (!slugsValidos.has(c.equipo)) errores.push(`Clasificación a ${c.torneo}: equipo desconocido "${c.equipo}".`);
 
   // Tabla del torneo anterior (y sus grupos): las mismas cuentas que la tabla en juego.
   const ta = d.tablaAnterior;

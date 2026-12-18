@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import FilaPartido from '../components/FilaPartido.astro';
-import { datos, fechaActual, claveDia, diaLargo, torneoActual, partidosSinFecha, deLaFecha } from '../lib/datos';
+import { datos, fechaActual, claveDia, diaLargo, rango, torneoActual, partidosSinFecha, deLaFecha } from '../lib/datos';
 import type { Partido } from '../lib/esquemas';
 
 const { din, porSlug } = await datos();
@@ -10,11 +10,13 @@ const actual = await fechaActual();
 const porDia = (ps: Partido[]) => {
   const g = new Map<string, Partido[]>();
   for (const p of [...ps].sort((a, b) => a.fechaHora.localeCompare(b.fechaHora))) {
-    const k = claveDia(p.fechaHora);
+    const k = claveDia(p.fechaHora) + (p.fechaHasta ? `/${claveDia(p.fechaHasta)}` : '');
     g.set(k, [...(g.get(k) ?? []), p]);
   }
   return [...g.values()];
 };
+// Título de un grupo de partidos: el día, o el rango si el organizador aún no fija la fecha exacta.
+const tituloDia = (p: Partido) => (p.fechaHasta ? `${rango(p)} (fecha por confirmar)` : diaLargo(p.fechaHora));
 
 const liga = din.partidos.filter((p) => deLaFecha(p, din));
 const numeros = [...new Set(liga.map((p) => p.fecha!))].sort((a, b) => a - b);
@@ -45,7 +47,7 @@ const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finaliza
           <div class="flex flex-col gap-5">
             {b.dias.map((ps) => (
               <div>
-                <h3 class="mt-0 mb-2.5 text-[15px] font-bold tracking-normal text-ink2 first-letter:uppercase">{diaLargo(ps[0].fechaHora)}</h3>
+                <h3 class="mt-0 mb-2.5 text-[15px] font-bold tracking-normal text-ink2 first-letter:uppercase">{tituloDia(ps[0])}</h3>
                 <div class="card">
                   {ps.map((p) => (
                     <FilaPartido p={p} porSlug={porSlug} mostrarTorneo />
@@ -82,7 +84,7 @@ const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finaliza
             <div class="flex flex-col gap-5">
               {f.dias.map((ps) => (
                 <div>
-                  <h3 class="mt-0 mb-2.5 text-[15px] font-bold tracking-normal text-ink2 first-letter:uppercase">{diaLargo(ps[0].fechaHora)}</h3>
+                  <h3 class="mt-0 mb-2.5 text-[15px] font-bold tracking-normal text-ink2 first-letter:uppercase">{tituloDia(ps[0])}</h3>
                   <div class="card">
                     {ps.map((p) => (
                       <FilaPartido p={p} porSlug={porSlug} />
@@ -116,7 +118,7 @@ const intRecientes = porDia(internacionales.filter((p) => p.estado === 'finaliza
                   <div class="flex flex-col gap-4">
                     {b.g.map((ps) => (
                       <div>
-                        <h4 class="mt-0 mb-2 text-sm font-bold text-ink2 first-letter:uppercase">{diaLargo(ps[0].fechaHora)}</h4>
+                        <h4 class="mt-0 mb-2 text-sm font-bold text-ink2 first-letter:uppercase">{tituloDia(ps[0])}</h4>
                         <div class="card">
                           {ps.map((p) => (
                             <FilaPartido p={p} porSlug={porSlug} mostrarTorneo />

@@ -573,5 +573,8 @@ Decisiones de construcción:
   nunca entre las noticias ni como principal. Solo medios de la lista blanca, con el periodista o medio que lo informa. Los pone una persona; el agente sigue descartando rumores.
   Al actualizar: quitar los que se confirmen (pasan a `fichaje`) o se descarten.
 - **Campeón 2026-II (16 dic 2026)**: Santa Fe, 1-3 en Bucaramanga (global 3-3) y 4-3 en penales; liga 11 sumada a su ficha. Falta la vuelta de la Copa BetPlay (19 dic) y sumar el título al ganador.
+- **Torneos internacionales 2027 (18 dic 2026)**: los partidos de las fases previas llevan `fechaHasta` (Conmebol solo dio rangos: Libertadores fase 2, 16-18 y 23-25 feb;
+  Sudamericana primera fase, 2-4 y 9-11 mar). La web muestra el rango y "por confirmar". Cuando Conmebol fije día y hora: poner la `fechaHora` real y quitar `fechaHasta`.
+  Junior y Santa Fe (directo a grupos) y la Superliga 2027 van en `clasificaciones` de `dinamico.json` (se ven en la ficha y como etiqueta de torneo) hasta que tengan partidos.
 - La foto `atletico-nacional-libertadores` tiene **permiso pendiente**: no subirla ni publicarla hasta confirmar autor y licencia.
 - Pendiente: las webs oficiales de los clubes en la lista blanca (el dueño las verifica); el segundo ascendido necesita ficha para entrar en la tabla.

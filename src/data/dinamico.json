@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-17T18:24:51Z",
+    "actualizado": "2026-12-18T12:33:42Z",
     "muestra": false,
     "temporada": "2027"
   },
@@ -1399,6 +1399,178 @@
       "visitante": {
         "equipo": "america-de-cali"
       }
+    },
+    {
+      "id": "copa-libertadores-2027-2027-02-16-sport-huancayo-atletico-nacional",
+      "torneo": "Copa Libertadores 2027",
+      "fase": "Fase 2, ida",
+      "internacional": true,
+      "fechaHora": "2027-02-16T00:00:00-05:00",
+      "fechaHasta": "2027-02-18T00:00:00-05:00",
+      "ciudad": "Huancayo",
+      "estado": "programado",
+      "local": {
+        "nombre": "Sport Huancayo"
+      },
+      "visitante": {
+        "equipo": "atletico-nacional"
+      }
+    },
+    {
+      "id": "copa-libertadores-2027-2027-02-16-coquimbo-unido-america-de-cali",
+      "torneo": "Copa Libertadores 2027",
+      "fase": "Fase 2, ida",
+      "internacional": true,
+      "fechaHora": "2027-02-16T00:00:00-05:00",
+      "fechaHasta": "2027-02-18T00:00:00-05:00",
+      "ciudad": "Coquimbo",
+      "estado": "programado",
+      "local": {
+        "nombre": "Coquimbo Unido"
+      },
+      "visitante": {
+        "equipo": "america-de-cali"
+      }
+    },
+    {
+      "id": "copa-libertadores-2027-2027-02-23-atletico-nacional-sport-huancayo",
+      "torneo": "Copa Libertadores 2027",
+      "fase": "Fase 2, vuelta",
+      "internacional": true,
+      "fechaHora": "2027-02-23T00:00:00-05:00",
+      "fechaHasta": "2027-02-25T00:00:00-05:00",
+      "estadio": "Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-nacional"
+      },
+      "visitante": {
+        "nombre": "Sport Huancayo"
+      }
+    },
+    {
+      "id": "copa-libertadores-2027-2027-02-23-america-de-cali-coquimbo-unido",
+      "torneo": "Copa Libertadores 2027",
+      "fase": "Fase 2, vuelta",
+      "internacional": true,
+      "fechaHora": "2027-02-23T00:00:00-05:00",
+      "fechaHasta": "2027-02-25T00:00:00-05:00",
+      "estadio": "Pascual Guerrero",
+      "ciudad": "Cali",
+      "estado": "programado",
+      "local": {
+        "equipo": "america-de-cali"
+      },
+      "visitante": {
+        "nombre": "Coquimbo Unido"
+      }
+    },
+    {
+      "id": "copa-sudamericana-2027-2027-03-02-independiente-medellin-once-caldas",
+      "torneo": "Copa Sudamericana 2027",
+      "fase": "Primera fase, ida",
+      "internacional": true,
+      "fechaHora": "2027-03-02T00:00:00-05:00",
+      "fechaHasta": "2027-03-04T00:00:00-05:00",
+      "estadio": "Atanasio Girardot",
+      "ciudad": "Medellín",
+      "estado": "programado",
+      "local": {
+        "equipo": "independiente-medellin"
+      },
+      "visitante": {
+        "equipo": "once-caldas"
+      }
+    },
+    {
+      "id": "copa-sudamericana-2027-2027-03-02-deportivo-cali-atletico-bucaramanga",
+      "torneo": "Copa Sudamericana 2027",
+      "fase": "Primera fase, ida",
+      "internacional": true,
+      "fechaHora": "2027-03-02T00:00:00-05:00",
+      "fechaHasta": "2027-03-04T00:00:00-05:00",
+      "estadio": "Palmaseca",
+      "ciudad": "Palmira",
+      "estado": "programado",
+      "local": {
+        "equipo": "deportivo-cali"
+      },
+      "visitante": {
+        "equipo": "atletico-bucaramanga"
+      }
+    },
+    {
+      "id": "copa-sudamericana-2027-2027-03-09-once-caldas-independiente-medellin",
+      "torneo": "Copa Sudamericana 2027",
+      "fase": "Primera fase, vuelta",
+      "internacional": true,
+      "fechaHora": "2027-03-09T00:00:00-05:00",
+      "fechaHasta": "2027-03-11T00:00:00-05:00",
+      "estadio": "Palogrande",
+      "ciudad": "Manizales",
+      "estado": "programado",
+      "local": {
+        "equipo": "once-caldas"
+      },
+      "visitante": {
+        "equipo": "independiente-medellin"
+      }
+    },
+    {
+      "id": "copa-sudamericana-2027-2027-03-09-atletico-bucaramanga-deportivo-cali",
+      "torneo": "Copa Sudamericana 2027",
+      "fase": "Primera fase, vuelta",
+      "internacional": true,
+      "fechaHora": "2027-03-09T00:00:00-05:00",
+      "fechaHasta": "2027-03-11T00:00:00-05:00",
+      "estadio": "Américo Montanini",
+      "ciudad": "Bucaramanga",
+      "estado": "programado",
+      "local": {
+        "equipo": "atletico-bucaramanga"
+      },
+      "visitante": {
+        "equipo": "deportivo-cali"
+      }
+    }
+  ],
+  "clasificaciones": [
+    {
+      "equipo": "junior",
+      "torneo": "Copa Libertadores 2027",
+      "detalle": "Clasificado directo a la fase de grupos como campeón de la Liga 2026-I. Los grupos aún no se sortean.",
+      "fuente": {
+        "nombre": "El Tiempo",
+        "url": "https://www.eltiempo.com/deportes/futbol-internacional/nacional-y-america-ya-tienen-rivales-en-la-fase-previa-de-la-copa-libertadores-asi-quedaron-los-cruces-de-colombianos-en-la-sudamericana-3610045"
+      }
+    },
+    {
+      "equipo": "independiente-santa-fe",
+      "torneo": "Copa Libertadores 2027",
+      "detalle": "Clasificado directo a la fase de grupos como campeón de la Liga 2026-II. Los grupos aún no se sortean.",
+      "fuente": {
+        "nombre": "El Tiempo",
+        "url": "https://www.eltiempo.com/deportes/futbol-internacional/nacional-y-america-ya-tienen-rivales-en-la-fase-previa-de-la-copa-libertadores-asi-quedaron-los-cruces-de-colombianos-en-la-sudamericana-3610045"
+      }
+    },
+    {
+      "equipo": "junior",
+      "torneo": "Superliga BetPlay 2027",
+      "detalle": "Contra Santa Fe, a ida y vuelta: la ida en Barranquilla y la vuelta en El Campín. Dimayor aún no anuncia las fechas.",
+      "fuente": {
+        "nombre": "El Tiempo",
+        "url": "https://www.eltiempo.com/deportes/futbol-colombiano/asi-se-jugara-la-superliga-betplay-2027-entre-santa-fe-y-junior-de-barranquilla-3610074"
+      }
+    },
+    {
+      "equipo": "independiente-santa-fe",
+      "torneo": "Superliga BetPlay 2027",
+      "detalle": "Contra Junior, a ida y vuelta: la ida en Barranquilla y la vuelta en El Campín. Dimayor aún no anuncia las fechas.",
+      "fuente": {
+        "nombre": "El Tiempo",
+        "url": "https://www.eltiempo.com/deportes/futbol-colombiano/asi-se-jugara-la-superliga-betplay-2027-entre-santa-fe-y-junior-de-barranquilla-3610074"
+      }
     }
   ],
   "noticias": [
@@ -1413,6 +1585,21 @@
       "equipos": [
         "independiente-santa-fe",
         "atletico-bucaramanga"
+      ]
+    },
+    {
+      "id": "n-d7bbde251511",
+      "titulo": "Las fechas de Nacional, América y los cuatro de la Sudamericana",
+      "resumen": "Nacional y América abren su serie de la Libertadores como visitantes entre el 16 y el 18 de febrero y la cierran en casa la semana siguiente. En la Sudamericana, Medellín y Cali son locales entre el 2 y el 4 de marzo. Conmebol aún no fija días ni horas.",
+      "fuente": "El Colombiano",
+      "url": "https://www.elcolombiano.com/deportes/futbol/rivales-de-nacional-y-medellin-en-torneos-internacionales-HO44976001",
+      "fecha": "2026-12-17T10:46:00-05:00",
+      "categoria": "copas",
+      "equipos": [
+        "atletico-nacional",
+        "america-de-cali",
+        "independiente-medellin",
+        "deportivo-cali"
       ]
     },
     {
@@ -1453,6 +1640,42 @@
       "categoria": "copas",
       "equipos": [
         "independiente-santa-fe",
+        "junior"
+      ]
+    },
+    {
+      "id": "n-6fde944d19d4",
+      "titulo": "David González seguirá como técnico de América",
+      "resumen": "La clasificación a la Copa Libertadores activó la cláusula de renovación de su contrato, que vencía el 31 de diciembre.",
+      "fuente": "El País",
+      "url": "https://www.elpais.com.co/deportes/david-gonzalez-seguira-en-el-america-de-cali-esta-es-la-clausula-que-se-cumplio-y-lo-ratifica-como-tecnico-del-rojo-1754.html",
+      "fecha": "2026-12-17T15:23:20-05:00",
+      "categoria": "general",
+      "equipos": [
+        "america-de-cali"
+      ]
+    },
+    {
+      "id": "n-4a44f6d5dfd8",
+      "titulo": "Juan Carlos Pereira, sexta salida confirmada de Millonarios",
+      "resumen": "El volante, que ganó tres títulos con el club, se va tras siete temporadas. En 2026 no jugó por una lesión grave.",
+      "fuente": "El Espectador",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/",
+      "fecha": "2026-12-18T06:50:00-05:00",
+      "categoria": "salida",
+      "equipos": [
+        "millonarios"
+      ]
+    },
+    {
+      "id": "n-013a2e246ff5",
+      "titulo": "Francisco Fydriszewski se despide de Junior",
+      "resumen": "El delantero confirmó su salida tras un semestre en el club. Todavía no se sabe dónde jugará en 2027.",
+      "fuente": "Semana",
+      "url": "https://www.semana.com/deportes/articulo/delantero-se-va-de-junior-de-barranquilla-anuncio-oficial-y-es-baja-para-jorge-bava/202608/",
+      "fecha": "2026-12-17T21:23:19-05:00",
+      "categoria": "salida",
+      "equipos": [
         "junior"
       ]
     },
@@ -1695,12 +1918,12 @@
       ]
     },
     {
-      "id": "n-aaa76a8e28bc",
-      "titulo": "Juan Pablo «Tatay» Torres estaría a una firma de Junior",
-      "resumen": "El volante de 22 años llegaría a préstamo desde Necaxa, con opción de compra. Según el periodista Felipe Sierra, ya está en Barranquilla para los exámenes médicos.",
-      "fuente": "Semana",
-      "url": "https://www.semana.com/deportes/articulo/proximo-fichaje-del-junior-ya-esta-en-barranquilla-inminente-firma-para-jugar-en-2027/202618/",
-      "fecha": "2026-12-17T12:50:18-05:00",
+      "id": "n-4e20d867ee50",
+      "titulo": "Juan Pablo «Tatay» Torres, a un paso de Junior",
+      "resumen": "El presidente Antonio Char confirmó que hay acuerdo para un préstamo de un año con opción de compra desde Necaxa. Solo falta que el volante pase los exámenes médicos.",
+      "fuente": "El Heraldo",
+      "url": "https://www.elheraldo.co/deportes/rincon-juniorista/2026/12/17/juan-pablo-tatay-torres-llega-a-barranquilla-para-incorporarse-a-junior-soy-un-jugador-diferente/",
+      "fecha": "2026-12-17T15:51:03-05:00",
       "categoria": "posible",
       "equipos": [
         "junior"
@@ -1722,7 +1945,7 @@
     {
       "id": "n-5f41eb3e30c7",
       "titulo": "Universitario de Perú busca a Rodrigo Ureña, de Millonarios",
-      "resumen": "Según el periodista Gustavo Peralta, el club peruano envió una carta formal y Millonarios rechazó la propuesta. El volante tiene contrato hasta diciembre de 2027.",
+      "resumen": "El club peruano hizo una oferta y Millonarios la rechazó. Según el periodista Gustavo Peralta, Universitario podría pagar la cláusula de salida a partir del 1 de enero. El volante tiene contrato hasta diciembre de 2027.",
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/fabian-bustos-quiere-sacar-a-rodrigo-urena-de-millonarios-para-reencontrarse-en-peru-universitario-iria-con-todo-por-su-fichaje-3609990",
       "fecha": "2026-12-17T09:09:10-05:00",

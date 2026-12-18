@@ -2,7 +2,7 @@
 /** Tarjeta blanca de partido para la franja azul "Partidos de la fecha" de la portada. */
 import type { Partido } from '../lib/esquemas';
 import type { Equipo } from '../lib/datos';
-import { nombreLado, hora, diaCorto, fase } from '../lib/datos';
+import { nombreLado, diaCorto, fase, cuando } from '../lib/datos';
 import Escudo from './Escudo.astro';
 import EnVivo from './EnVivo.astro';
 
@@ -26,7 +26,7 @@ const nv = nombreLado(p.visitante, porSlug, true);
   <p class="m-0 text-[13px] text-mute">{p.torneo}, {fase(p.fase)}</p>
   <p class="mt-3 mb-0 text-[13px] leading-normal text-ink2">
     {p.estadio && <>{p.estadio}<br /></>}
-    {fin ? `Finalizado, ${diaCorto(p.fechaHora)}` : p.estado === 'en_juego' ? 'En juego' : p.estado === 'aplazado' ? 'Aplazado' : `${diaCorto(p.fechaHora)}, ${hora(p.fechaHora)}`}
+    {fin ? `Finalizado, ${diaCorto(p.fechaHora)}` : p.estado === 'en_juego' ? 'En juego' : p.estado === 'aplazado' ? 'Aplazado' : cuando(p)}
   </p>
   <EnVivo p={p} class="mt-3" />
 </article>
